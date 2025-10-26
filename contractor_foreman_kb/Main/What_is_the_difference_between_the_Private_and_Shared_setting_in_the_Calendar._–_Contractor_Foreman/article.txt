@@ -1,0 +1,99 @@
+Title: What is the difference between the Private and Shared setting in the Calendar. – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-difference-between-the-private-and-shared-setting-in-the-calendar/
+Module: Main
+================================================================================
+
+What is the difference between the Private and Shared setting in the Calendar.
+< All Topics
+Main Calendar What is the difference between the Private and Shared setting in the Calendar.
+
+What is the difference between the Private and Shared setting in the Calendar.
+< All Topics
+Main Calendar What is the difference between the Private and Shared setting in the Calendar.
+
+What is the difference between the Private and Shared setting in the Calendar.
+< All Topics
+Main Calendar What is the difference between the Private and Shared setting in the Calendar.
+
+What is the difference between the Private and Shared setting in the Calendar.
+
+What is the difference between the Private and Shared setting in the Calendar.
+
+Main Calendar What is the difference between the Private and Shared setting in the Calendar.
+
+Main Calendar What is the difference between the Private and Shared setting in the Calendar.
+
+What is the difference between the Private and Shared setting in the Calendar.
+
+What is the difference between the Private and Shared setting in the Calendar.
+
+What is the difference between the Private and Shared setting in the Calendar.
+
+You have the option of allowing your company to share the same calendar among all users or allowing each user to have their own calendar within Contractor Foreman. Shared is default. This means if one user enters an activity, then all users will see that activity. Private, means that the users will only see those activities assigned to them.
+
+To change your calendar from Shared to Private, do so from Menu > Settings > Integrations > Calendar and change from Shared to Private.
+
+Once the calendar has been set to Private, each user can connect to their own Google or Outlook calendar by going to Settings > My Profile.
+
+If you decide to change back to a Shared calendar, you can do by changing Settings > Integration > Calendar from Private back to Shared.
+
+You have the option of allowing your company to share the same calendar among all users or allowing each user to have their own calendar within Contractor Foreman. Shared is default. This means if one user enters an activity, then all users will see that activity. Private, means that the users will only see those activities assigned to them.
+
+To change your calendar from Shared to Private, do so from Menu > Settings > Integrations > Calendar and change from Shared to Private.
+
+Once the calendar has been set to Private, each user can connect to their own Google or Outlook calendar by going to Settings > My Profile.
+
+If you decide to change back to a Shared calendar, you can do by changing Settings > Integration > Calendar from Private back to Shared.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

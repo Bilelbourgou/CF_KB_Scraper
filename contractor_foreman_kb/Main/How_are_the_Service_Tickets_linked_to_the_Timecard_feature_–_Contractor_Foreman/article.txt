@@ -1,0 +1,126 @@
+Title: How are the Service Tickets linked to the Timecard feature? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-are-the-service-tickets-linked-to-the-timecard-feature/
+Module: Main
+================================================================================
+
+How are the Service Tickets linked to the Timecard feature?
+< All Topics
+Main Service Tickets How are the Service Tickets linked to the Timecard feature?
+
+How are the Service Tickets linked to the Timecard feature?
+< All Topics
+Main Service Tickets How are the Service Tickets linked to the Timecard feature?
+
+How are the Service Tickets linked to the Timecard feature?
+< All Topics
+Main Service Tickets How are the Service Tickets linked to the Timecard feature?
+
+How are the Service Tickets linked to the Timecard feature?
+
+How are the Service Tickets linked to the Timecard feature?
+
+Main Service Tickets How are the Service Tickets linked to the Timecard feature?
+
+Main Service Tickets How are the Service Tickets linked to the Timecard feature?
+
+How are the Service Tickets linked to the Timecard feature?
+
+How are the Service Tickets linked to the Timecard feature?
+
+How are the Service Tickets linked to the Timecard feature?
+
+Service Tickets can be linked directly to Timecards, allowing your team to clock in straight from a Service Ticket once the feature is enabled.
+
+To enable this:
+
+Go to Time Cards Module from the main menu.
+
+Click the gear icon to open settings (or go to System Settings → Time Cards).
+
+Under General Settings, click the green pencil to unlock editing.
+
+Scroll down to “Clock into Service Tickets.” Select Yes and save.
+
+From now on, team members can clock in directly from the Service Ticket instead of going to the Time Card module first.
+
+Why use this?
+
+Saves time by clocking in on the spot.
+Hours stay tied to the exact service ticket for easy tracking.
+
+Service Tickets can be linked directly to Timecards, allowing your team to clock in straight from a Service Ticket once the feature is enabled.
+
+Go to Time Cards Module from the main menu.
+
+Go to Time Cards Module from the main menu.
+
+Click the gear icon to open settings (or go to System Settings → Time Cards).
+
+Click the gear icon to open settings (or go to System Settings → Time Cards).
+
+Under General Settings, click the green pencil to unlock editing.
+
+Under General Settings, click the green pencil to unlock editing.
+
+Scroll down to “Clock into Service Tickets.” Select Yes and save.
+
+Scroll down to “Clock into Service Tickets.” Select Yes and save.
+
+From now on, team members can clock in directly from the Service Ticket instead of going to the Time Card module first.
+
+Saves time by clocking in on the spot.
+
+Hours stay tied to the exact service ticket for easy tracking.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

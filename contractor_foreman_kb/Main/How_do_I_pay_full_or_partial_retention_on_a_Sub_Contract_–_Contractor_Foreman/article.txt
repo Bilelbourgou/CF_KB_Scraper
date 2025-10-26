@@ -1,0 +1,176 @@
+Title: How do I pay full or partial retention on a Sub Contract? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-pay-full-or-partial-retention-on-a-sub-contract/?seq_no=2
+Module: Main
+================================================================================
+
+How do I pay full or partial retention on a Sub Contract?
+< All Topics
+Main Sub-Contracts How do I pay full or partial retention on a Sub Contract?
+
+How do I pay full or partial retention on a Sub Contract?
+< All Topics
+Main Sub-Contracts How do I pay full or partial retention on a Sub Contract?
+
+How do I pay full or partial retention on a Sub Contract?
+< All Topics
+Main Sub-Contracts How do I pay full or partial retention on a Sub Contract?
+
+How do I pay full or partial retention on a Sub Contract?
+
+How do I pay full or partial retention on a Sub Contract?
+
+Main Sub-Contracts How do I pay full or partial retention on a Sub Contract?
+
+Main Sub-Contracts How do I pay full or partial retention on a Sub Contract?
+
+How do I pay full or partial retention on a Sub Contract?
+
+How do I pay full or partial retention on a Sub Contract?
+
+How do I pay full or partial retention on a Sub Contract?
+
+Retention is a widely used financial mechanism in construction contracts that ensures subcontractors complete their work to the agreed standard before receiving the full payment. Contractor Foreman allows you to not only hold retention through subcontracts but also manage and release it efficiently—whether partially during the project or fully at the end.
+
+This article explains how to release and pay retention on a Sub Contract after generating a bill.
+
+Click here to see how to set up retention for a sub-contract.
+
+How to Release and Pay Retention
+
+Once you’re ready to release either a portion or the full amount of retention for a subcontractor, the process is handled directly through the Subcontracts Module.
+
+Step 1: Generate a Bill from the Sub Contract
+
+Go to the Subcontracts module from the main menu.
+Open the specific Sub Contract you want to work with.
+Click on the three-dot menu (top right) and select “Create Bill”.
+You will automatically be redirected to the newly created bill.
+
+Step 2: Add Retainage for Payment
+
+Inside the new bill, click on “Add Item to Bill”.
+From the dropdown options, choose “Add Retainage (Partial or Full) for Payment”.
+A new window will appear prompting you to enter the amount of retention you want to release.
+
+You can release the entire retainage amount if the work is completed, or just a portion if only part of the scope has been fulfilled.
+
+Step 3: Save and Close
+
+After entering the retainage amount, click “Save & Close”.
+This action will add the retainage release as a line item to the bill, making it part of the amount that will be processed and paid.
+
+Contractor Foreman makes it easy to manage retention at every stage of a subcontract. By allowing you to designate retention during the creation of a Sub Contract and release it as needed through the billing process, you maintain control over payments while ensuring contractual obligations are met.
+
+Retention is a widely used financial mechanism in construction contracts that ensures subcontractors complete their work to the agreed standard before receiving the full payment. Contractor Foreman allows you to not only hold retention through subcontracts but also manage and release it efficiently—whether partially during the project or fully at the end.
+
+This article explains how to release and pay retention on a Sub Contract after generating a bill.
+
+Click here to see how to set up retention for a sub-contract.
+
+How to Release and Pay Retention
+
+Once you’re ready to release either a portion or the full amount of retention for a subcontractor, the process is handled directly through the Subcontracts Module.
+
+Step 1: Generate a Bill from the Sub Contract
+
+Go to the Subcontracts module from the main menu.
+
+Open the specific Sub Contract you want to work with.
+
+Click on the three-dot menu (top right) and select “Create Bill”.
+
+You will automatically be redirected to the newly created bill.
+
+Step 2: Add Retainage for Payment
+
+Inside the new bill, click on “Add Item to Bill”.
+
+From the dropdown options, choose “Add Retainage (Partial or Full) for Payment”.
+
+A new window will appear prompting you to enter the amount of retention you want to release.
+
+You can release the entire retainage amount if the work is completed, or just a portion if only part of the scope has been fulfilled.
+
+Step 3: Save and Close
+
+After entering the retainage amount, click “Save & Close”.
+
+This action will add the retainage release as a line item to the bill, making it part of the amount that will be processed and paid.
+
+Contractor Foreman makes it easy to manage retention at every stage of a subcontract. By allowing you to designate retention during the creation of a Sub Contract and release it as needed through the billing process, you maintain control over payments while ensuring contractual obligations are met.
+
+Was this article helpful?
+    
+Tags:
+Bills
+Holdback
+Paying Contractors
+Paying subcontractors
+Paying Subs
+Retainage
+Retention
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.1 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						25%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						25%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Bills
+Holdback
+Paying Contractors
+Paying subcontractors
+Paying Subs
+Retainage
+Retention
+
+Paying Contractors
+
+Paying subcontractors
+

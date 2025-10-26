@@ -1,0 +1,119 @@
+Title: Adding a Equipment Log – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/adding-a-equipment-log/
+Module: Main
+================================================================================
+
+Adding a Equipment Log
+< All Topics
+Main Equipment Logs Adding a Equipment Log
+
+Adding a Equipment Log
+< All Topics
+Main Equipment Logs Adding a Equipment Log
+
+Adding a Equipment Log
+< All Topics
+Main Equipment Logs Adding a Equipment Log
+
+Adding a Equipment Log
+
+Adding a Equipment Log
+
+Main Equipment Logs Adding a Equipment Log
+
+Main Equipment Logs Adding a Equipment Log
+
+Adding a Equipment Log
+
+Adding a Equipment Log
+
+Adding a Equipment Log
+
+For companies that have pieces of Equipment that needs hours and maintenance tracked, Contractor Foreman provides you with Equipment Logs. Operators can quickly and easily track hours and report maintenance issues directly to the office.
+
+To create a new Equipment Log, go to main menu and select Equipment Log Then select either the small New button to the right of Equipment Log or select Create a New Equipment Log from the top of middle pane (List View.)
+
+Required fields are marked with and Asterisk (*.)
+
+Equipment: Select the piece of Equipment used from the drop down. Note: To Add Equipment go to Settings.
+
+Location: From the Drop Down box select the project/location the equipment was used at.
+
+Used date and Hours: Enter the date the Equipment was used and number of total hours.
+
+Oil Changed: Enter the date and hours reading for when Oil was Changed.
+
+Scheduled Maintenance: Enter the Date and Hours Scheduled Maintenance was done.
+
+Needs Repair or Maintenance: Use this field to document any Repairs or Maintenance items needed. Also can be used for general notes.
+
+To save the record click Submit.
+
+To Edit the record, click the green pencil icon in the upper right corner of screen.
+
+Was this article helpful?
+    
+Tags:
+Adding a Equipment Log
+Equipment Hours
+Equipment Logs
+Maintenance
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Adding a Equipment Log
+Equipment Hours
+Equipment Logs
+Maintenance
+
+Adding a Equipment Log
+

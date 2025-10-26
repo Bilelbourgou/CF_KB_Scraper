@@ -1,0 +1,112 @@
+Title: What is the purpose of Optional Items and how to create one? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-purpose-of-optional-items-and-how-to-create-one/
+Module: Main
+================================================================================
+
+What is the purpose of Optional Items and how to create one?
+< All Topics
+Main Estimates What is the purpose of Optional Items and how to create one?
+
+What is the purpose of Optional Items and how to create one?
+< All Topics
+Main Estimates What is the purpose of Optional Items and how to create one?
+
+What is the purpose of Optional Items and how to create one?
+< All Topics
+Main Estimates What is the purpose of Optional Items and how to create one?
+
+What is the purpose of Optional Items and how to create one?
+
+What is the purpose of Optional Items and how to create one?
+
+Main Estimates What is the purpose of Optional Items and how to create one?
+
+Main Estimates What is the purpose of Optional Items and how to create one?
+
+What is the purpose of Optional Items and how to create one?
+
+What is the purpose of Optional Items and how to create one?
+
+What is the purpose of Optional Items and how to create one?
+
+Optional Items in an Estimate provide flexibility by allowing the customer to choose whether they want certain items included in the final approval. This feature is particularly useful when offering additional services or components that may or may not be necessary for the customer, depending on their preferences or budget. Instead of committing to the item upfront, the customer can decide during the approval process if they would like to include the optional item, giving them more control over the scope and cost of the project.
+
+To Create an Optional Item, navigate to the Estimates Module by going to the main Menu and selecting the Estimates module. If you want to create a new estimate, click the +Estimate button to begin. If you’re editing an existing estimate, find and select the estimate you wish to modify.
+
+Click here to view more on how to create an Estimate
+
+Once inside the estimate, locate the Items tab on the left panel. This is where you can see the list of items included in the estimate.
+
+Next, find the specific line item you want to make optional. Click the preview button (represented by an eyeball icon) to the right of the item. A pop-up window will appear on the side.
+
+At the bottom of this window, you will see a checkbox labelled “Make Item Optional.” Check this box to mark the item as optional. Once you’ve marked the item as optional, click Save to ensure the changes are applied.
+
+Now, when the customer is reviewing the estimate for approval, they will see the optional items and can decide whether to include them in the final estimate. Please note that the optional item cost is not added to the Estimate, it shows it as a $0 dollar amount, but if the customers adds it to the Estimate, the cost of the optional item is added to the total value of the Estimate. This enhances flexibility, enabling customers to customize their estimates according to their needs and preferences.
+
+Optional Items in an Estimate provide flexibility by allowing the customer to choose whether they want certain items included in the final approval. This feature is particularly useful when offering additional services or components that may or may not be necessary for the customer, depending on their preferences or budget. Instead of committing to the item upfront, the customer can decide during the approval process if they would like to include the optional item, giving them more control over the scope and cost of the project.
+
+To Create an Optional Item, navigate to the Estimates Module by going to the main Menu and selecting the Estimates module. If you want to create a new estimate, click the +Estimate button to begin. If you’re editing an existing estimate, find and select the estimate you wish to modify.
+
+Click here to view more on how to create an Estimate
+
+Once inside the estimate, locate the Items tab on the left panel. This is where you can see the list of items included in the estimate.
+
+Next, find the specific line item you want to make optional. Click the preview button (represented by an eyeball icon) to the right of the item. A pop-up window will appear on the side.
+
+At the bottom of this window, you will see a checkbox labelled “Make Item Optional.” Check this box to mark the item as optional. Once you’ve marked the item as optional, click Save to ensure the changes are applied.
+
+Now, when the customer is reviewing the estimate for approval, they will see the optional items and can decide whether to include them in the final estimate. Please note that the optional item cost is not added to the Estimate, it shows it as a $0 dollar amount, but if the customers adds it to the Estimate, the cost of the optional item is added to the total value of the Estimate. This enhances flexibility, enabling customers to customize their estimates according to their needs and preferences.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.2 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						33%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

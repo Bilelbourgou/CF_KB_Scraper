@@ -1,0 +1,88 @@
+Title: How do I remove the Sample Data that is initially installed with the software? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-remove-the-sample-data-that-is-initially-installed-with-the-software/
+Module: Main
+================================================================================
+
+How do I remove the Sample Data that is initially installed with the software?
+< All Topics
+Main Getting Started How do I remove the Sample Data that is initially installed with the software?
+
+How do I remove the Sample Data that is initially installed with the software?
+< All Topics
+Main Getting Started How do I remove the Sample Data that is initially installed with the software?
+
+How do I remove the Sample Data that is initially installed with the software?
+< All Topics
+Main Getting Started How do I remove the Sample Data that is initially installed with the software?
+
+How do I remove the Sample Data that is initially installed with the software?
+
+How do I remove the Sample Data that is initially installed with the software?
+
+Main Getting Started How do I remove the Sample Data that is initially installed with the software?
+
+Main Getting Started How do I remove the Sample Data that is initially installed with the software?
+
+How do I remove the Sample Data that is initially installed with the software?
+
+How do I remove the Sample Data that is initially installed with the software?
+
+How do I remove the Sample Data that is initially installed with the software?
+
+To remove the Sample Data that is present with the software, go to the Dashboard and on the right you will find a red button that says Remove Demo Data. Select that and confirm and it should be removed completely.
+
+To remove the Sample Data that is present with the software, go to the Dashboard and on the right you will find a red button that says Remove Demo Data. Select that and confirm and it should be removed completely.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						50%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

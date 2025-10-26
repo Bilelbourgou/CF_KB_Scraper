@@ -1,0 +1,204 @@
+Title: How do I record bid numbers that were given to us offline? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-record-bid-numbers-that-were-given-to-us-offline/
+Module: Main
+================================================================================
+
+How do I record bid numbers that were given to us offline?
+< All Topics
+Main Bid Manager How do I record bid numbers that were given to us offline?
+
+How do I record bid numbers that were given to us offline?
+< All Topics
+Main Bid Manager How do I record bid numbers that were given to us offline?
+
+How do I record bid numbers that were given to us offline?
+< All Topics
+Main Bid Manager How do I record bid numbers that were given to us offline?
+
+How do I record bid numbers that were given to us offline?
+
+How do I record bid numbers that were given to us offline?
+
+Main Bid Manager How do I record bid numbers that were given to us offline?
+
+Main Bid Manager How do I record bid numbers that were given to us offline?
+
+How do I record bid numbers that were given to us offline?
+
+How do I record bid numbers that were given to us offline?
+
+How do I record bid numbers that were given to us offline?
+
+How Do I Record Bid Numbers That Were Given to Us Offline?
+Subcontractor Bids
+Purpose
+
+This article explains how to record and manage subcontractor bid numbers received offline (by email, phone, or paper) in Contractor Foreman, along with current limitations and available workarounds.
+
+Background
+
+While Contractor Foreman allows you to create and manage subcontractor bids, subcontractors currently cannot receive bid requests directly through the system. However, you can still manually record bid numbers and pricing information within the platform to ensure all data stays centralized and easy to track.
+
+Steps to Record Offline Bid Numbers
+1. Using the Bid Manager (Before Estimate Approval)
+
+Open the Bid Manager module.
+
+Select the appropriate Bid Package.
+
+Enter the subcontractor’s bid number and details into the system before the estimate is approved.
+
+This ensures all bids, including those received offline, are visible and properly stored within the project.
+
+
+
+
+2. After Estimate Approval
+
+If the estimate has already been approved through a subcontract:
+
+Bid requests cannot be sent at this stage.
+
+Instead, manually enter the prices or bid numbers your subcontractors provided directly into the Estimate.
+
+Workarounds to Keep Track of Bids
+
+To ensure consistent tracking and communication:
+
+Add the Estimator as a recipient when inviting bids so all responses go directly to them.
+
+Manually enter all subcontractor line items and bid numbers into Contractor Foreman for recordkeeping.
+
+Add the estimator’s email under Notification Settings → Bid Request so that all bid-related communications are automatically copied to them. 
+
+Notes
+
+ 
+
+Sending bid requests is currently available only for Purchase Orders (POs), not for subcontractor bids.
+
+You can manually enter any subcontractor bids to keep records accurate and up to date.
+
+If full integration for subcontractor bid requests is important for your workflow, we encourage you to submit a Suggestion so it can be considered for a future update.
+
+How Do I Record Bid Numbers That Were Given to Us Offline?
+
+Subcontractor Bids
+
+This article explains how to record and manage subcontractor bid numbers received offline (by email, phone, or paper) in Contractor Foreman, along with current limitations and available workarounds.
+
+While Contractor Foreman allows you to create and manage subcontractor bids, subcontractors currently cannot receive bid requests directly through the system. However, you can still manually record bid numbers and pricing information within the platform to ensure all data stays centralized and easy to track.
+
+Steps to Record Offline Bid Numbers
+
+1. Using the Bid Manager (Before Estimate Approval)
+
+Open the Bid Manager module.
+
+Open the Bid Manager module.
+
+Select the appropriate Bid Package.
+
+Select the appropriate Bid Package.
+
+Enter the subcontractor’s bid number and details into the system before the estimate is approved.
+
+Enter the subcontractor’s bid number and details into the system before the estimate is approved.
+
+This ensures all bids, including those received offline, are visible and properly stored within the project.
+
+This ensures all bids, including those received offline, are visible and properly stored within the project.
+
+2. After Estimate Approval
+
+If the estimate has already been approved through a subcontract:
+
+Bid requests cannot be sent at this stage.
+
+Bid requests cannot be sent at this stage.
+
+Instead, manually enter the prices or bid numbers your subcontractors provided directly into the Estimate.
+
+Instead, manually enter the prices or bid numbers your subcontractors provided directly into the Estimate.
+
+Workarounds to Keep Track of Bids
+
+To ensure consistent tracking and communication:
+
+Add the Estimator as a recipient when inviting bids so all responses go directly to them.
+
+Add the Estimator as a recipient when inviting bids so all responses go directly to them.
+
+Manually enter all subcontractor line items and bid numbers into Contractor Foreman for recordkeeping.
+
+Manually enter all subcontractor line items and bid numbers into Contractor Foreman for recordkeeping.
+
+Add the estimator’s email under Notification Settings → Bid Request so that all bid-related communications are automatically copied to them.
+
+Add the estimator’s email under Notification Settings → Bid Request so that all bid-related communications are automatically copied to them.
+
+Sending bid requests is currently available only for Purchase Orders (POs), not for subcontractor bids.
+
+Sending bid requests is currently available only for Purchase Orders (POs), not for subcontractor bids.
+
+You can manually enter any subcontractor bids to keep records accurate and up to date.
+
+You can manually enter any subcontractor bids to keep records accurate and up to date.
+
+If full integration for subcontractor bid requests is important for your workflow, we encourage you to submit a Suggestion so it can be considered for a future update.
+
+If full integration for subcontractor bid requests is important for your workflow, we encourage you to submit a Suggestion so it can be considered for a future update.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.3 out of 5 stars
+			18 ratings		 					
+						5 Stars
+						 							
+						
+						11%
+					 					
+						4 Stars
+						 							
+						
+						6%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						83%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

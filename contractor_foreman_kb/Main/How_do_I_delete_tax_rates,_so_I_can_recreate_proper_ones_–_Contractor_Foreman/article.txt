@@ -1,0 +1,108 @@
+Title: How do I delete tax rates, so I can recreate proper ones? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-delete-tax-rates-so-i-can-recreate-proper-ones/
+Module: Main
+================================================================================
+
+How do I delete tax rates, so I can recreate proper ones?
+< All Topics
+Main Invoicing How do I delete tax rates, so I can recreate proper ones?
+
+How do I delete tax rates, so I can recreate proper ones?
+< All Topics
+Main Invoicing How do I delete tax rates, so I can recreate proper ones?
+
+How do I delete tax rates, so I can recreate proper ones?
+< All Topics
+Main Invoicing How do I delete tax rates, so I can recreate proper ones?
+
+How do I delete tax rates, so I can recreate proper ones?
+
+How do I delete tax rates, so I can recreate proper ones?
+
+Main Invoicing How do I delete tax rates, so I can recreate proper ones?
+
+Main Invoicing How do I delete tax rates, so I can recreate proper ones?
+
+How do I delete tax rates, so I can recreate proper ones?
+
+How do I delete tax rates, so I can recreate proper ones?
+
+How do I delete tax rates, so I can recreate proper ones?
+
+You cannot Delete Tax Rates, but you can Archive them. To configure your tax rates, from the Main Menu, go to Settings. Under the System Settings heading, click on Financial. There you will see a setting field called Tax Rates.
+
+Click the Archive icon to the right of the existing tax rate to remove it from the active list.
+
+Once done, Click on Add Tax Rate + to add a new tax rate.
+
+Provide a name for the tax rate (e.g., “Sales Tax” or “VAT”) and input the appropriate percentage for the tax. After entering the necessary details, click Save to store the new tax rate.
+
+Now that you have created your tax rate, you can use that tax rate on your invoices.
+
+Click here to see more on how to apply tax to your invoice items.
+
+You cannot Delete Tax Rates, but you can Archive them. To configure your tax rates, from the Main Menu, go to Settings. Under the System Settings heading, click on Financial. There you will see a setting field called Tax Rates.
+
+Click the Archive icon to the right of the existing tax rate to remove it from the active list.
+
+Once done, Click on Add Tax Rate + to add a new tax rate.
+
+Provide a name for the tax rate (e.g., “Sales Tax” or “VAT”) and input the appropriate percentage for the tax. After entering the necessary details, click Save to store the new tax rate.
+
+Now that you have created your tax rate, you can use that tax rate on your invoices.
+
+Click here to see more on how to apply tax to your invoice items.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

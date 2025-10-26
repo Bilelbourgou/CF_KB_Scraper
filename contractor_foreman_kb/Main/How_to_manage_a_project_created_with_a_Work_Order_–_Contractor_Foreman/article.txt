@@ -1,0 +1,103 @@
+Title: How to manage a project created with a Work Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-manage-a-project-created-with-a-work-order/
+Module: Main
+================================================================================
+
+How to manage a project created with a Work Order?
+< All Topics
+Main Projects How to manage a project created with a Work Order?
+
+How to manage a project created with a Work Order?
+< All Topics
+Main Projects How to manage a project created with a Work Order?
+
+How to manage a project created with a Work Order?
+< All Topics
+Main Projects How to manage a project created with a Work Order?
+
+How to manage a project created with a Work Order?
+
+How to manage a project created with a Work Order?
+
+Main Projects How to manage a project created with a Work Order?
+
+Main Projects How to manage a project created with a Work Order?
+
+How to manage a project created with a Work Order?
+
+How to manage a project created with a Work Order?
+
+How to manage a project created with a Work Order?
+
+In Contractor Foreman, it is important to understand that a Work Order is always associated with an existing project. You cannot create a Work Order without first having a project in place, nor can you convert a Work Order into a standalone project. However, Contractor Foreman provides easy ways to manage and navigate between Work Orders and their associated projects.
+
+Navigating Between a Work Order and its Project
+
+When you open a Work Order in Contractor Foreman, you will notice that the project associated with that Work Order is displayed at the top of the Work Order screen. This allows you to quickly see which project the Work Order belongs to. Additionally, an icon next to the project name enables you to directly open the project in a new tab. This quick navigation feature is particularly useful for project managers who need to switch between detailed Work Orders and the broader project overview.
+
+Viewing Work Orders Within a Project
+
+If you are working within a project and want to view the Work Orders associated with it, you can do so under the Financial Tab of the project. Here, you will find a list of all Work Orders linked to that particular project. This centralized view allows you to monitor the financial aspects of the project, including the Work Orders that contribute to the overall budget and expenses.
+
+In Contractor Foreman, it is important to understand that a Work Order is always associated with an existing project. You cannot create a Work Order without first having a project in place, nor can you convert a Work Order into a standalone project. However, Contractor Foreman provides easy ways to manage and navigate between Work Orders and their associated projects.
+
+Navigating Between a Work Order and its Project
+
+When you open a Work Order in Contractor Foreman, you will notice that the project associated with that Work Order is displayed at the top of the Work Order screen. This allows you to quickly see which project the Work Order belongs to. Additionally, an icon next to the project name enables you to directly open the project in a new tab. This quick navigation feature is particularly useful for project managers who need to switch between detailed Work Orders and the broader project overview.
+
+Viewing Work Orders Within a Project
+
+If you are working within a project and want to view the Work Orders associated with it, you can do so under the Financial Tab of the project. Here, you will find a list of all Work Orders linked to that particular project. This centralized view allows you to monitor the financial aspects of the project, including the Work Orders that contribute to the overall budget and expenses.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,118 @@
+Title: Does a Service Ticket have to be associated and linked to a Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/does-a-service-ticket-have-to-be-associated-and-linked-to-a-project/
+Module: Main
+================================================================================
+
+Does a Service Ticket have to be associated and linked to a Project?
+< All Topics
+Main Service Tickets Does a Service Ticket have to be associated and linked to a Project?
+
+Does a Service Ticket have to be associated and linked to a Project?
+< All Topics
+Main Service Tickets Does a Service Ticket have to be associated and linked to a Project?
+
+Does a Service Ticket have to be associated and linked to a Project?
+< All Topics
+Main Service Tickets Does a Service Ticket have to be associated and linked to a Project?
+
+Does a Service Ticket have to be associated and linked to a Project?
+
+Does a Service Ticket have to be associated and linked to a Project?
+
+Main Service Tickets Does a Service Ticket have to be associated and linked to a Project?
+
+Main Service Tickets Does a Service Ticket have to be associated and linked to a Project?
+
+Does a Service Ticket have to be associated and linked to a Project?
+
+Does a Service Ticket have to be associated and linked to a Project?
+
+Does a Service Ticket have to be associated and linked to a Project?
+
+No — a Service Ticket does not have to be associated or linked with a Project in Contractor Foreman.
+
+This is because Service Tickets are designed to capture smaller, standalone jobs or tasks that don’t necessarily require the full scope of project management. For example, fixing a leaky faucet, repairing a small patch of drywall, installing a light fixture, or performing routine maintenance doesn’t need to be tied to a larger construction project.
+
+By keeping Service Tickets independent, you gain flexibility to:
+
+Track small jobs for existing customers without creating a full project.
+
+Serve leads or new customers who may not have an active project but need quick service.
+
+Avoid cluttering your project list with minor tasks that don’t require project-level management.
+
+In short, projects are best used for larger, ongoing scopes of work, while Service Tickets are ideal for one-off, quick-turn, or specialized services. This separation keeps your system organized and ensures each workflow is used for the right purpose.
+
+No — a Service Ticket does not have to be associated or linked with a Project in Contractor Foreman.
+
+This is because Service Tickets are designed to capture smaller, standalone jobs or tasks that don’t necessarily require the full scope of project management. For example, fixing a leaky faucet, repairing a small patch of drywall, installing a light fixture, or performing routine maintenance doesn’t need to be tied to a larger construction project.
+
+By keeping Service Tickets independent, you gain flexibility to:
+
+Track small jobs for existing customers without creating a full project.
+
+Track small jobs for existing customers without creating a full project.
+
+Serve leads or new customers who may not have an active project but need quick service.
+
+Serve leads or new customers who may not have an active project but need quick service.
+
+Avoid cluttering your project list with minor tasks that don’t require project-level management.
+
+Avoid cluttering your project list with minor tasks that don’t require project-level management.
+
+In short, projects are best used for larger, ongoing scopes of work, while Service Tickets are ideal for one-off, quick-turn, or specialized services. This separation keeps your system organized and ensures each workflow is used for the right purpose.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

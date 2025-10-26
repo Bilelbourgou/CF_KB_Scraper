@@ -1,0 +1,146 @@
+Title: How to Downgrade Your Plan in Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-downgrade-your-plan-in-contractor-foreman/
+Module: Main
+================================================================================
+
+How to Downgrade Your Plan in Contractor Foreman
+< All Topics
+Main Settings How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+< All Topics
+Main Settings How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+< All Topics
+Main Settings How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+
+Main Settings How to Downgrade Your Plan in Contractor Foreman
+
+Main Settings How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+
+How to Downgrade Your Plan in Contractor Foreman
+
+If you’re considering switching to a quarterly billing cycle or downgrading your Contractor Foreman plan, for example, moving from the Unlimited plan to the Standard plan—here’s what you need to know.
+
+Downgrading Your Plan
+
+To request a downgrade:
+
+Go to Menu > Settings > Subscription Details.
+
+Click on Upgrade (yes, this is also where downgrades are handled).
+
+Submit your request.
+
+These requests are usually processed within a few hours.
+
+Important: Downgrading your plan may result in the loss of features and access to data associated with higher-tier plans.
+For example, if you move from the Unlimited plan to the Standard plan, you will lose access to any tools or features exclusive to the Unlimited plan. Any data tied to those features may also become inaccessible.
+
+If you’ve already submitted a request and the downgrade hasn’t gone through you can contact Contractor Foreman Support, either:
+
+By using the Live Chat function.
+
+By emailing support@contractorforeman.com
+Recommendation
+
+Before downgrading, we strongly recommend confirming the feature differences between plans and understanding how your current data may be affected. Contractor Foreman Support is the best option to clarify any specific concerns about data retention and feature loss during a plan change.
+
+How to Downgrade Your Plan in Contractor Foreman
+
+If you’re considering switching to a quarterly billing cycle or downgrading your Contractor Foreman plan, for example, moving from the Unlimited plan to the Standard plan—here’s what you need to know.
+
+Downgrading Your Plan
+
+To request a downgrade:
+
+Go to Menu > Settings > Subscription Details.
+
+Go to Menu > Settings > Subscription Details.
+
+Click on Upgrade (yes, this is also where downgrades are handled).
+
+Click on Upgrade (yes, this is also where downgrades are handled).
+
+Submit your request.
+
+Submit your request.
+
+These requests are usually processed within a few hours.
+
+Important: Downgrading your plan may result in the loss of features and access to data associated with higher-tier plans.
+For example, if you move from the Unlimited plan to the Standard plan, you will lose access to any tools or features exclusive to the Unlimited plan. Any data tied to those features may also become inaccessible.
+
+If you’ve already submitted a request and the downgrade hasn’t gone through you can contact Contractor Foreman Support, either:
+
+By using the Live Chat function.
+
+By using the Live Chat function.
+
+By emailing support@contractorforeman.com
+
+Before downgrading, we strongly recommend confirming the feature differences between plans and understanding how your current data may be affected. Contractor Foreman Support is the best option to clarify any specific concerns about data retention and feature loss during a plan change.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,136 @@
+Title: When to use Expense or Bills? How does this impact job costing? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/when-to-use-expense-or-bills-how-does-this-impact-job-costing/?seq_no=2
+Module: Main
+================================================================================
+
+When to use Expense or Bills? How does this impact job costing?
+< All Topics
+Main Expenses When to use Expense or Bills? How does this impact job costing?
+
+When to use Expense or Bills? How does this impact job costing?
+< All Topics
+Main Expenses When to use Expense or Bills? How does this impact job costing?
+
+When to use Expense or Bills? How does this impact job costing?
+< All Topics
+Main Expenses When to use Expense or Bills? How does this impact job costing?
+
+When to use Expense or Bills? How does this impact job costing?
+
+When to use Expense or Bills? How does this impact job costing?
+
+Main Expenses When to use Expense or Bills? How does this impact job costing?
+
+Main Expenses When to use Expense or Bills? How does this impact job costing?
+
+When to use Expense or Bills? How does this impact job costing?
+
+When to use Expense or Bills? How does this impact job costing?
+
+When to use Expense or Bills? How does this impact job costing?
+
+When to Use Bills
+
+Use Bills for quantified, planned purchases tied to the project estimate. These typically come from vendors (via Purchase Orders) or subcontractors (via Subcontracts).
+Examples include:
+
+10 cubic yards of concrete.
+Furnish and Install 15 windows.
+500 square feet of vinyl plank flooring.
+When to Use Expenses
+
+Use Expenses for incidental or unplanned costs that are not explicitly listed in the project estimate. These are often smaller, immediate purchases needed to keep the project running smoothly.
+Examples include:
+
+Fuel for equipment.
+Replacing a broken tool.
+Buying lunch for the crew.
+Impact on Job Costing
+
+Bills: Since they relate to estimated and planned items, Bills directly affect the budgeted costs and help track whether the project stays within the planned budget according the use of Cost Codes in your Project. They can be associated typically to Material, Equipment and Subcontractor items.
+Expenses: These capture the unplanned costs, providing a complete picture of actual spending. They help identify areas where additional funds are being used, mapping this cost with the use of Cost Codes, enabling better forecasting and management for future projects.They can be associated to any item type.
+
+Clear distinction and proper categorization ensure accurate job costing, improved budgeting, and better financial oversight in residential construction.
+
+When to Use Bills
+
+Use Bills for quantified, planned purchases tied to the project estimate. These typically come from vendors (via Purchase Orders) or subcontractors (via Subcontracts).
+Examples include:
+
+10 cubic yards of concrete.
+
+Furnish and Install 15 windows.
+
+500 square feet of vinyl plank flooring.
+
+When to Use Expenses
+
+Use Expenses for incidental or unplanned costs that are not explicitly listed in the project estimate. These are often smaller, immediate purchases needed to keep the project running smoothly.
+Examples include:
+
+Fuel for equipment.
+
+Replacing a broken tool.
+
+Buying lunch for the crew.
+
+Impact on Job Costing
+
+Bills: Since they relate to estimated and planned items, Bills directly affect the budgeted costs and help track whether the project stays within the planned budget according the use of Cost Codes in your Project. They can be associated typically to Material, Equipment and Subcontractor items.
+Expenses: These capture the unplanned costs, providing a complete picture of actual spending. They help identify areas where additional funds are being used, mapping this cost with the use of Cost Codes, enabling better forecasting and management for future projects.They can be associated to any item type.
+
+Clear distinction and proper categorization ensure accurate job costing, improved budgeting, and better financial oversight in residential construction.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						25%
+					 					
+						3 Stars
+						 							
+						
+						25%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

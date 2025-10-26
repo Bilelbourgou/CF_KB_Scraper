@@ -1,0 +1,173 @@
+Title: Basic of User Settings – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basic-of-user-settings/
+Module: Main
+================================================================================
+
+Basic of User Settings
+< All Topics
+Main Settings Basic of User Settings
+
+Basic of User Settings
+< All Topics
+Main Settings Basic of User Settings
+
+Basic of User Settings
+< All Topics
+Main Settings Basic of User Settings
+
+Basic of User Settings
+
+Basic of User Settings
+
+Main Settings Basic of User Settings
+
+Main Settings Basic of User Settings
+
+Basic of User Settings
+
+Basic of User Settings
+
+Basic of User Settings
+
+Purpose:
+
+To Get the User Setup.
+
+Background:
+
+This tool is used to setup the software with all your personal information.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click the blue Submit button.
+
+Steps to Modify a Contact:
+Navigate to Main Menu.
+Click on User Settings.
+Click the Blue Button To Change Password
+Enter the following information:
+Details Tab:
+First Name: (Mandatory)
+Last Name: (Mandatory)
+Username: (Mandatory)
+Email: (Mandatory)
+Phone:
+Cell:
+Title:
+Weather Zip Code:
+Email Signature:
+Preferences Tab:
+Default Vehicle: Select from Drop-down.
+Directory Contact Sort Method: Select one.
+Project Sort Method: Select one.
+Task Notification Via:
+Temperature Scale:
+Dashboard Widgets:
+Select the Widgets that you want to be displayed on your Dashboard. Drag & drop to change the display order.
+App Menu:
+Drag the tiles to customize your menu. Use the same feature over & over “ move them to the top. (Note: Changes are per-User and apply to all of your devices. If you do not see your revised menu, log out & back in)
+
+To Get the User Setup.
+
+This tool is used to setup the software with all your personal information.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click the blue Submit button.
+
+Steps to Modify a Contact:
+
+Navigate to Main Menu.
+
+Click on User Settings.
+
+Click the Blue Button To Change Password
+
+Enter the following information:
+
+First Name: (Mandatory)
+
+Last Name: (Mandatory)
+
+Username: (Mandatory)
+
+Email: (Mandatory)
+
+Weather Zip Code:
+
+Email Signature:
+
+Preferences Tab:
+
+Default Vehicle: Select from Drop-down.
+
+Directory Contact Sort Method: Select one.
+
+Project Sort Method: Select one.
+
+Task Notification Via:
+
+Temperature Scale:
+
+Dashboard Widgets:
+
+Select the Widgets that you want to be displayed on your Dashboard. Drag & drop to change the display order.
+
+Drag the tiles to customize your menu. Use the same feature over & over “ move them to the top. (Note: Changes are per-User and apply to all of your devices. If you do not see your revised menu, log out & back in)
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

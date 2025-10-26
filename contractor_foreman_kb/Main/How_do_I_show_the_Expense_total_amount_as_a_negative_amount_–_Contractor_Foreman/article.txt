@@ -1,0 +1,100 @@
+Title: How do I show the Expense total amount as a negative amount? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-show-the-expense-total-amount-as-a-negative-amount/
+Module: Main
+================================================================================
+
+How do I show the Expense total amount as a negative amount?
+< All Topics
+Main Expenses How do I show the Expense total amount as a negative amount?
+
+How do I show the Expense total amount as a negative amount?
+< All Topics
+Main Expenses How do I show the Expense total amount as a negative amount?
+
+How do I show the Expense total amount as a negative amount?
+< All Topics
+Main Expenses How do I show the Expense total amount as a negative amount?
+
+How do I show the Expense total amount as a negative amount?
+
+How do I show the Expense total amount as a negative amount?
+
+Main Expenses How do I show the Expense total amount as a negative amount?
+
+Main Expenses How do I show the Expense total amount as a negative amount?
+
+How do I show the Expense total amount as a negative amount?
+
+How do I show the Expense total amount as a negative amount?
+
+How do I show the Expense total amount as a negative amount?
+
+A credit in an expense refers to a negative entry that offsets or reduces the total cost of a project or account. This typically happens when there’s a refund, rebate, or an adjustment to a previously logged expense.
+
+For example, if you return a purchased item like extra paint or unused materials, the refunded amount is entered as a credit (negative number) in the expense record. This ensures that the total project costs are accurate and reflect the actual money spent.
+
+Using credits properly helps maintain precise financial records and ensures accountability in project budgets, especially in residential construction where small adjustments can impact overall costs.
+
+To show an Expense in negative amount, enter the Expense and place a – (negative sign) in front of the amount.
+
+A credit in an expense refers to a negative entry that offsets or reduces the total cost of a project or account. This typically happens when there’s a refund, rebate, or an adjustment to a previously logged expense.
+
+For example, if you return a purchased item like extra paint or unused materials, the refunded amount is entered as a credit (negative number) in the expense record. This ensures that the total project costs are accurate and reflect the actual money spent.
+
+Using credits properly helps maintain precise financial records and ensures accountability in project budgets, especially in residential construction where small adjustments can impact overall costs.
+
+To show an Expense in negative amount, enter the Expense and place a – (negative sign) in front of the amount.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

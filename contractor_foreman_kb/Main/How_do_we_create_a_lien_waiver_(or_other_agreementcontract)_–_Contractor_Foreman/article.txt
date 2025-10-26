@@ -1,0 +1,143 @@
+Title: How do we create a lien waiver (or other agreement/contract)? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-we-create-a-lien-waiver-or-other-agreement-contract/
+Module: Main
+================================================================================
+
+How do we create a lien waiver (or other agreement/contract)?
+< All Topics
+Main Document Writer How do we create a lien waiver (or other agreement/contract)?
+
+How do we create a lien waiver (or other agreement/contract)?
+< All Topics
+Main Document Writer How do we create a lien waiver (or other agreement/contract)?
+
+How do we create a lien waiver (or other agreement/contract)?
+< All Topics
+Main Document Writer How do we create a lien waiver (or other agreement/contract)?
+
+How do we create a lien waiver (or other agreement/contract)?
+
+How do we create a lien waiver (or other agreement/contract)?
+
+Main Document Writer How do we create a lien waiver (or other agreement/contract)?
+
+Main Document Writer How do we create a lien waiver (or other agreement/contract)?
+
+How do we create a lien waiver (or other agreement/contract)?
+
+How do we create a lien waiver (or other agreement/contract)?
+
+How do we create a lien waiver (or other agreement/contract)?
+
+A lien waiver is treated like any other document within the Document Writer.  You will first create your document, add the merge fields, and download or email the document as needed.
+
+Refer to the KB “How do I create or edit a document?”
+
+When creating a Lien Waiver, you will assign it to the Sub-Contract module and insert merge fields that are associated with the Sub-Contracts, Project and Contractor module.
+
+Once the document has been saved and published, it is ready to use.
+Within the Document Writer, find the Lien Waiver within the list of created templates.
+
+Click the “Use This Document” button.
+The next screen will show the document that is to be used as well as providing you an option to select the Sub Contract that is to be used. You will also be asked to select the Project and Contact but in most all cases this will be automatically pulled from the Sub Contract.
+
+Now would be a good time to Save the changes.
+Once the changes have been saved, you can download the merged PDF or you can click to Email the PDF (This options are at the top right of the screen)
+
+Unlike the Estimate Proposal package, there is not an opportunity to have a final review of the document during this step of the email process.  If a change needs to be made, go to the Document Writer and open the document to edit it.
+
+Also, read “Basics of Sub-Contracts”
+
+A lien waiver is treated like any other document within the Document Writer.  You will first create your document, add the merge fields, and download or email the document as needed.
+
+Refer to the KB “How do I create or edit a document?”
+
+When creating a Lien Waiver, you will assign it to the Sub-Contract module and insert merge fields that are associated with the Sub-Contracts, Project and Contractor module.
+
+Once the document has been saved and published, it is ready to use.
+
+Within the Document Writer, find the Lien Waiver within the list of created templates.
+
+Click the “Use This Document” button.
+
+The next screen will show the document that is to be used as well as providing you an option to select the Sub Contract that is to be used. You will also be asked to select the Project and Contact but in most all cases this will be automatically pulled from the Sub Contract.
+
+Now would be a good time to Save the changes.
+
+Once the changes have been saved, you can download the merged PDF or you can click to Email the PDF (This options are at the top right of the screen)
+
+Unlike the Estimate Proposal package, there is not an opportunity to have a final review of the document during this step of the email process.  If a change needs to be made, go to the Document Writer and open the document to edit it.
+
+Also, read “Basics of Sub-Contracts”
+
+Was this article helpful?
+    
+Tags:
+Document Writer
+GC and Sub Documents
+Legal Documents
+Lien Waiver
+Subcontract Documents
+
+Was this article helpful?
+
+Was this article helpful?
+
+4 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						50%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Document Writer
+GC and Sub Documents
+Legal Documents
+Lien Waiver
+Subcontract Documents
+
+GC and Sub Documents
+
+Subcontract Documents
+

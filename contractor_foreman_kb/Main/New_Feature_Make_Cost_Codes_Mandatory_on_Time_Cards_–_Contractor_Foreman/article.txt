@@ -1,0 +1,144 @@
+Title: New Feature: Make Cost Codes Mandatory on Time Cards – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/new-feature-make-cost-codes-mandatory-on-time-cards/
+Module: Main
+================================================================================
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+< All Topics
+Main Time Cards New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+< All Topics
+Main Time Cards New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+< All Topics
+Main Time Cards New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+
+Main Time Cards New Feature: Make Cost Codes Mandatory on Time Cards
+
+Main Time Cards New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+
+We’re excited to introduce a new feature for our Time Card administrators: the ability to make Cost Codes mandatory on all time cards.
+
+This update helps reduce manual entry from the office by ensuring that employees select the correct cost code when filling out their time cards. With this feature, you can improve accuracy, reduce administrative work, and streamline reporting.
+
+ How to Enable Mandatory Cost Codes
+
+Navigate to Time Card Administration in your system settings.
+
+
+
+
+
+
+
+Look for the Cost Code Requirement option.
+
+
+
+
+Enable the setting to require a cost code on all submitted time cards.
+Save your changes.
+
+Once enabled, all users will need to select a cost code before submitting their time card entries.
+
+Benefits of this Feature
+
+Ensures consistent and accurate reporting.
+Reduces the need for manual adjustments by admins.
+Saves time for office staff by preventing incomplete submissions.
+Helps align labor tracking with project budgets.
+
+New Feature: Make Cost Codes Mandatory on Time Cards
+
+We’re excited to introduce a new feature for our Time Card administrators: the ability to make Cost Codes mandatory on all time cards.
+
+This update helps reduce manual entry from the office by ensuring that employees select the correct cost code when filling out their time cards. With this feature, you can improve accuracy, reduce administrative work, and streamline reporting.
+
+How to Enable Mandatory Cost Codes
+
+Navigate to Time Card Administration in your system settings.
+
+Look for the Cost Code Requirement option.
+
+Enable the setting to require a cost code on all submitted time cards.
+
+Save your changes.
+
+Once enabled, all users will need to select a cost code before submitting their time card entries.
+
+Benefits of this Feature
+
+Ensures consistent and accurate reporting.
+
+Reduces the need for manual adjustments by admins.
+
+Saves time for office staff by preventing incomplete submissions.
+
+Helps align labor tracking with project budgets.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

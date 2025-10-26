@@ -1,0 +1,166 @@
+Title: If a bidder needs to rebid, what do I need to do? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/if-a-bidder-needs-to-rebid-what-do-i-need-to-do/
+Module: Main
+================================================================================
+
+If a bidder needs to rebid, what do I need to do?
+< All Topics
+Main Bid Manager If a bidder needs to rebid, what do I need to do?
+
+If a bidder needs to rebid, what do I need to do?
+< All Topics
+Main Bid Manager If a bidder needs to rebid, what do I need to do?
+
+If a bidder needs to rebid, what do I need to do?
+< All Topics
+Main Bid Manager If a bidder needs to rebid, what do I need to do?
+
+If a bidder needs to rebid, what do I need to do?
+
+If a bidder needs to rebid, what do I need to do?
+
+Main Bid Manager If a bidder needs to rebid, what do I need to do?
+
+Main Bid Manager If a bidder needs to rebid, what do I need to do?
+
+If a bidder needs to rebid, what do I need to do?
+
+If a bidder needs to rebid, what do I need to do?
+
+If a bidder needs to rebid, what do I need to do?
+
+If a Bidder Needs to Rebid
+
+If a bidder needs to submit a new or updated bid, you can easily resend the bid invitation within Contractor Foreman. Follow the steps below to manage a rebid.
+
+Steps to Rebid
+
+Open the Bid Package
+Navigate to the Bid Package in question from the Main Bid Manager.
+
+Select the Bidders Tab
+Click on the Bidders tab to view all bidders associated with the selected package.
+
+Add the Bidder Again
+Add the bidder back into the package to allow them to submit a new bid.
+
+Resend the Bid Invitation
+Once the bidder is added, click the Email Icon next to the bidder’s name to resend the bid request.
+
+Summary
+
+If a bidder needs to rebid:
+
+Reopen the relevant Bid Package
+
+Go to the Bidders tab
+
+Re-add the bidder
+
+Resend the bid invitation using the Email Icon
+
+ 
+
+This process ensures the bidder receives a fresh invitation and can submit an updated proposal
+
+If a Bidder Needs to Rebid
+
+If a bidder needs to submit a new or updated bid, you can easily resend the bid invitation within Contractor Foreman. Follow the steps below to manage a rebid.
+
+Open the Bid Package
+Navigate to the Bid Package in question from the Main Bid Manager.
+
+Open the Bid Package
+Navigate to the Bid Package in question from the Main Bid Manager.
+
+Select the Bidders Tab
+Click on the Bidders tab to view all bidders associated with the selected package.
+
+Select the Bidders Tab
+Click on the Bidders tab to view all bidders associated with the selected package.
+
+Add the Bidder Again
+Add the bidder back into the package to allow them to submit a new bid.
+
+Add the Bidder Again
+Add the bidder back into the package to allow them to submit a new bid.
+
+Resend the Bid Invitation
+Once the bidder is added, click the Email Icon next to the bidder’s name to resend the bid request.
+
+Resend the Bid Invitation
+Once the bidder is added, click the Email Icon next to the bidder’s name to resend the bid request.
+
+If a bidder needs to rebid:
+
+Reopen the relevant Bid Package
+
+Reopen the relevant Bid Package
+
+Go to the Bidders tab
+
+Go to the Bidders tab
+
+Re-add the bidder
+
+Re-add the bidder
+
+Resend the bid invitation using the Email Icon
+
+Resend the bid invitation using the Email Icon
+
+This process ensures the bidder receives a fresh invitation and can submit an updated proposal
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

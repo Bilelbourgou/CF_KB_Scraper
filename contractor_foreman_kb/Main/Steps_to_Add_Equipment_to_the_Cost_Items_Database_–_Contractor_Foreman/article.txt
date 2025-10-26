@@ -1,0 +1,242 @@
+Title: Steps to Add Equipment to the Cost Items Database – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/steps-to-add-equipment-to-the-cost-items-database/
+Module: Main
+================================================================================
+
+Steps to Add Equipment to the Cost Items Database
+< All Topics
+Main Equipment Logs Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+< All Topics
+Main Equipment Logs Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+< All Topics
+Main Equipment Logs Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+
+Main Equipment Logs Steps to Add Equipment to the Cost Items Database
+
+Main Equipment Logs Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+
+Navigation Path
+
+Menu > Cost Items Database > Equipment Tab
+
+Option 1: Add Equipment Manually
+
+From the Main Menu, go to Cost Items Database.
+
+Click on the Equipment tab.
+
+Click on “Add Equipment”.
+
+Fill in required fields such as:
+Item Name
+Item Type: Equipment
+Assigned To
+Unit, Quantity, Unit Cost
+Cost Code (optional)
+Maintenance details, notes, etc.
+Click Save to complete the entry.
+
+Option 2: Bulk Import Equipment (CSV Upload)
+
+Go to the Equipment Tab inside the Cost Items Database.
+Click View Import Template to download the sample CSV file.
+
+              
+
+Open the CSV and enter your equipment data:
+Equipment name
+Category
+Units
+Cost
+Notes or maintenance info (optional)
+Save the file on your device.
+Return to Contractor Foreman and click Upload & Preview CSV.
+Review the preview, then click Import to finalize.
+
+Once Equipment Is Added…
+
+You can now begin creating equipment logs!
+
+Steps to Create an Equipment Log
+
+Go to Menu > Equipment Logs.
+
+Click Create a New Log.
+
+Select the equipment from the dropdown (you can search by name or ID).
+Enter all necessary info:
+Log Date
+Project
+Operator
+Beginning/Ending Hours
+Fuel, Water, Lube Inspections
+Maintenance Notes or Flags
+
+Click Submit to save the log.
+
+Important Notes
+
+If your equipment doesn’t appear in the Equipment Log dropdown, double-check that it was successfully added to the Cost Items Database under the Equipment tab.
+Be sure to assign correct units and cost codes during equipment setup to enable accurate cost reporting.
+
+Summary Workflow
+
+Menu > Cost Items Database > Equipment > Add or Import Equipment → Menu > Equipment Logs > Create Log
+
+Steps to Add Equipment to the Cost Items Database
+
+Steps to Add Equipment to the Cost Items Database
+
+Menu > Cost Items Database > Equipment Tab
+
+Option 1: Add Equipment Manually
+
+From the Main Menu, go to Cost Items Database.
+
+Click on the Equipment tab.
+
+Click on “Add Equipment”.
+
+Fill in required fields such as:
+Item Name
+Item Type: Equipment
+Assigned To
+Unit, Quantity, Unit Cost
+Cost Code (optional)
+Maintenance details, notes, etc.
+
+Item Type: Equipment
+
+Unit, Quantity, Unit Cost
+
+Cost Code (optional)
+
+Maintenance details, notes, etc.
+
+Click Save to complete the entry.
+
+Option 2: Bulk Import Equipment (CSV Upload)
+
+Go to the Equipment Tab inside the Cost Items Database.
+
+Click View Import Template to download the sample CSV file.
+
+Open the CSV and enter your equipment data:
+Equipment name
+Category
+Units
+Cost
+Notes or maintenance info (optional)
+
+Notes or maintenance info (optional)
+
+Save the file on your device.
+
+Return to Contractor Foreman and click Upload & Preview CSV.
+
+Review the preview, then click Import to finalize.
+
+Once Equipment Is Added…
+
+You can now begin creating equipment logs!
+
+Steps to Create an Equipment Log
+
+Go to Menu > Equipment Logs.
+
+Click Create a New Log.
+
+Select the equipment from the dropdown (you can search by name or ID).
+
+Enter all necessary info:
+Log Date
+Project
+Operator
+Beginning/Ending Hours
+Fuel, Water, Lube Inspections
+Maintenance Notes or Flags
+
+Beginning/Ending Hours
+
+Fuel, Water, Lube Inspections
+
+Maintenance Notes or Flags
+
+Click Submit to save the log.
+
+If your equipment doesn’t appear in the Equipment Log dropdown, double-check that it was successfully added to the Cost Items Database under the Equipment tab.
+
+Be sure to assign correct units and cost codes during equipment setup to enable accurate cost reporting.
+
+Summary Workflow
+
+Menu > Cost Items Database > Equipment > Add or Import Equipment → Menu > Equipment Logs > Create Log
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

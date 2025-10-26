@@ -1,0 +1,102 @@
+Title: How do I change the status of a Change Order from Hold to Billed? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-change-the-status-of-a-change-order-from-hold-to-billed/
+Module: Main
+================================================================================
+
+How do I change the status of a Change Order from Hold to Billed?
+< All Topics
+Main Change Orders How do I change the status of a Change Order from Hold to Billed?
+
+How do I change the status of a Change Order from Hold to Billed?
+< All Topics
+Main Change Orders How do I change the status of a Change Order from Hold to Billed?
+
+How do I change the status of a Change Order from Hold to Billed?
+< All Topics
+Main Change Orders How do I change the status of a Change Order from Hold to Billed?
+
+How do I change the status of a Change Order from Hold to Billed?
+
+How do I change the status of a Change Order from Hold to Billed?
+
+Main Change Orders How do I change the status of a Change Order from Hold to Billed?
+
+Main Change Orders How do I change the status of a Change Order from Hold to Billed?
+
+How do I change the status of a Change Order from Hold to Billed?
+
+How do I change the status of a Change Order from Hold to Billed?
+
+How do I change the status of a Change Order from Hold to Billed?
+
+When you open a Change Order record, you will see a set of circles with different Stages or Status at the top of the page. These stages represent different statuses that a Change Order can have throughout its lifecycle, such as “On Hold”, “Open”, “Pending Approval”, “Unbilled/Approved”, and “Billed”. These stages will automatically update when you perform certain actions:
+
+When you submit the Change Order to the Customer, the status of the Change Order will go from “On-Hold” or “Open” to “Pending Approval”
+When the customers receives and approves (signs electronically) the Change Order, the Status of the Change Order will change or move to “Unbilled/Approved”
+When you generate an Invoice, and you import (use) the Change Order items at 100% from the SOV, then you submit the invoice to the Customer, at this point in time is when the Change Order will change its status to Billed.
+
+To manually change the Change Order status from “On Hold” to “Billed,” click on the “Billed” circle.
+
+When you open a Change Order record, you will see a set of circles with different Stages or Status at the top of the page. These stages represent different statuses that a Change Order can have throughout its lifecycle, such as “On Hold”, “Open”, “Pending Approval”, “Unbilled/Approved”, and “Billed”. These stages will automatically update when you perform certain actions:
+
+When you submit the Change Order to the Customer, the status of the Change Order will go from “On-Hold” or “Open” to “Pending Approval”
+
+When the customers receives and approves (signs electronically) the Change Order, the Status of the Change Order will change or move to “Unbilled/Approved”
+
+When you generate an Invoice, and you import (use) the Change Order items at 100% from the SOV, then you submit the invoice to the Customer, at this point in time is when the Change Order will change its status to Billed.
+
+To manually change the Change Order status from “On Hold” to “Billed,” click on the “Billed” circle.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

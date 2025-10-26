@@ -1,0 +1,91 @@
+Title: How do I limit or restrict Project Access to some Employees? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-limit-or-restrict-project-access-to-some-employees/
+Module: Main
+================================================================================
+
+How do I limit or restrict Project Access to some Employees?
+< All Topics
+Main Projects How do I limit or restrict Project Access to some Employees?
+
+How do I limit or restrict Project Access to some Employees?
+< All Topics
+Main Projects How do I limit or restrict Project Access to some Employees?
+
+How do I limit or restrict Project Access to some Employees?
+< All Topics
+Main Projects How do I limit or restrict Project Access to some Employees?
+
+How do I limit or restrict Project Access to some Employees?
+
+How do I limit or restrict Project Access to some Employees?
+
+Main Projects How do I limit or restrict Project Access to some Employees?
+
+Main Projects How do I limit or restrict Project Access to some Employees?
+
+How do I limit or restrict Project Access to some Employees?
+
+How do I limit or restrict Project Access to some Employees?
+
+How do I limit or restrict Project Access to some Employees?
+
+From the main menu, click on Directory and locate the employee you want to give login access to. Open the employee’s profile. On the left-hand panel of their profile, click on the Details tab. Find the section called Access Details.
+
+In the Access Details section, you’ll find the field labeled Viewable Projects, which controls which projects the employee can access. By default, this field is set to All, meaning the employee has access to all the projects within Contractor Foreman.
+
+To limit access, switch the setting from All to Some. Once you select Some, you will be prompted to choose which specific projects the employee can view. You can now manually select the projects that you want the employee to have access to.
+
+In Contractor Foreman, project access works on a permissive model. This means you can allow access to specific projects rather than outright restrict access to certain ones. You cannot block an employee from accessing certain projects while allowing others by default. Instead, you can select the specific projects they can view.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

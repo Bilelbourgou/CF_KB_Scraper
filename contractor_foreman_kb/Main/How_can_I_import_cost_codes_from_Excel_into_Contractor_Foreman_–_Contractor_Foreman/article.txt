@@ -1,0 +1,99 @@
+Title: How can I import cost codes from Excel into Contractor Foreman? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-import-cost-codes-from-excel-into-contractor-foreman/
+Module: Main
+================================================================================
+
+How can I import cost codes from Excel into Contractor Foreman?
+< All Topics
+Main Settings How can I import cost codes from Excel into Contractor Foreman?
+
+How can I import cost codes from Excel into Contractor Foreman?
+< All Topics
+Main Settings How can I import cost codes from Excel into Contractor Foreman?
+
+How can I import cost codes from Excel into Contractor Foreman?
+< All Topics
+Main Settings How can I import cost codes from Excel into Contractor Foreman?
+
+How can I import cost codes from Excel into Contractor Foreman?
+
+How can I import cost codes from Excel into Contractor Foreman?
+
+Main Settings How can I import cost codes from Excel into Contractor Foreman?
+
+Main Settings How can I import cost codes from Excel into Contractor Foreman?
+
+How can I import cost codes from Excel into Contractor Foreman?
+
+How can I import cost codes from Excel into Contractor Foreman?
+
+How can I import cost codes from Excel into Contractor Foreman?
+
+To import cost codes into Contractor Foreman by Excel, please go to the Menu and choose Settings. From here choose Cost Codes.
+
+You will see an Action drop down on the top left. Click it and then choose Import Cost Codes (From File). The template header that exists within the Template should also exists within your uploaded document. We do not require your codes to have a Parent or Child #, but the column must exists (even if blank values are within it).
+
+If the value already exists, it will be ignored and a duplicate will not be created.
+
+In the event that an import was later found to have errors or needed to be deleted, you can click on the Action menu within the Cost Codes page and click on Previous Imports. You will then see a list of imports that can be deleted to undo the recent import.
+
+To import cost codes into Contractor Foreman by Excel, please go to the Menu and choose Settings. From here choose Cost Codes.
+
+You will see an Action drop down on the top left. Click it and then choose Import Cost Codes (From File). The template header that exists within the Template should also exists within your uploaded document. We do not require your codes to have a Parent or Child #, but the column must exists (even if blank values are within it).
+
+If the value already exists, it will be ignored and a duplicate will not be created.
+
+In the event that an import was later found to have errors or needed to be deleted, you can click on the Action menu within the Cost Codes page and click on Previous Imports. You will then see a list of imports that can be deleted to undo the recent import.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

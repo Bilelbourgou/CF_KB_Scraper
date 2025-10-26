@@ -1,0 +1,116 @@
+Title: Can a customer or vendor credit be added? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-a-customer-or-vendor-credit-be-added/?seq_no=3
+Module: Main
+================================================================================
+
+Can a customer or vendor credit be added?
+< All Topics
+Main Payments Can a customer or vendor credit be added?
+
+Can a customer or vendor credit be added?
+< All Topics
+Main Payments Can a customer or vendor credit be added?
+
+Can a customer or vendor credit be added?
+< All Topics
+Main Payments Can a customer or vendor credit be added?
+
+Can a customer or vendor credit be added?
+
+Can a customer or vendor credit be added?
+
+Main Payments Can a customer or vendor credit be added?
+
+Main Payments Can a customer or vendor credit be added?
+
+Can a customer or vendor credit be added?
+
+Can a customer or vendor credit be added?
+
+Can a customer or vendor credit be added?
+
+At this time, Contractor Foreman does not support the ability to track customer or vendor credits directly within the system. This means that if there is an overpayment or refund involved—whether from a customer or a vendor—it cannot be recorded as a credit that can be automatically applied to another invoice or bill within Contractor Foreman.
+
+How to Handle Overpayments and Credits
+
+The system currently does not offer native credit functionality.
+
+QuickBooks Integration Note
+
+If you are using QuickBooks Online and have it integrated with Contractor Foreman, it’s important to understand how overpayments are treated in that environment.
+
+QuickBooks allows overpayments: You can post a payment in QuickBooks that exceeds the amount of the invoice or bill, and QuickBooks will recognize and hold that extra amount as a credit.
+
+Contractor Foreman does not: If you try to do the same thing in Contractor Foreman (i.e., enter a payment greater than the invoice or bill total), the system will allow you to enter it, but QuickBooks will reject the sync due to the mismatch in expected amounts.
+
+For this reason, any customer or vendor credit should be handled directly in QuickBooks if you rely on QuickBooks for accounting purposes. Then you can manually account for that credit when reconciling with Contractor Foreman.
+
+At this time, Contractor Foreman does not support the ability to track customer or vendor credits directly within the system. This means that if there is an overpayment or refund involved—whether from a customer or a vendor—it cannot be recorded as a credit that can be automatically applied to another invoice or bill within Contractor Foreman.
+
+How to Handle Overpayments and Credits
+
+The system currently does not offer native credit functionality.
+
+QuickBooks Integration Note
+
+If you are using QuickBooks Online and have it integrated with Contractor Foreman, it’s important to understand how overpayments are treated in that environment.
+
+QuickBooks allows overpayments: You can post a payment in QuickBooks that exceeds the amount of the invoice or bill, and QuickBooks will recognize and hold that extra amount as a credit.
+
+Contractor Foreman does not: If you try to do the same thing in Contractor Foreman (i.e., enter a payment greater than the invoice or bill total), the system will allow you to enter it, but QuickBooks will reject the sync due to the mismatch in expected amounts.
+
+For this reason, any customer or vendor credit should be handled directly in QuickBooks if you rely on QuickBooks for accounting purposes. Then you can manually account for that credit when reconciling with Contractor Foreman.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.9 out of 5 stars
+			8 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						13%
+					 					
+						3 Stars
+						 							
+						
+						25%
+					 					
+						2 Stars
+						 							
+						
+						13%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

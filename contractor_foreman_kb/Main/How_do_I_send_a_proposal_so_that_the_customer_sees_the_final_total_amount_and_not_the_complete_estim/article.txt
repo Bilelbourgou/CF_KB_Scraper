@@ -1,0 +1,267 @@
+Title: How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-send-a-proposal-so-that-the-customer-sees-the-final-total-amount-and-not-the-complete-estimate-breakdown/
+Module: Main
+================================================================================
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+< All Topics
+Main Estimates How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+< All Topics
+Main Estimates How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+< All Topics
+Main Estimates How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+Main Estimates How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+Main Estimates How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How do I send a proposal so that the customer sees the final total amount and not the complete estimate breakdown?
+
+How to Send a Proposal Showing Only the Final Total (Without the Full Estimate Breakdown)
+Overview
+
+In Contractor Foreman, you can control what level of detail your client sees when you send a proposal. Some clients prefer to view only the final total amount, while others may want to see a full breakdown of all line items.
+
+If you want to send a proposal that displays only the total amount—without showing individual material, labor, or itemized details—you can do so by selecting the Lump Sum Total Only template before sending or viewing your Estimate as a PDF.
+
+This article explains how to use that feature, along with important notes and best practices.
+
+Steps to Send a Proposal Showing Only the Final Total
+
+Open the Estimates Module
+
+From the main Menu, select Estimates under the Financial section.
+
+This will open the list of all Estimates created in your account.
+
+Locate and Open the Desired Estimate
+
+Use the search bar or filters to find the Estimate you want to send as a proposal.
+
+Click the Estimate to open its details page.
+
+Access the PDF View Options
+
+Once inside the Estimate, click the 3-dot icon on the right and select View/Email PDF.
+
+Choose the “Lump Sum Total Only” Template
+
+After selecting “View PDF,” a new dropdown will appear with available Estimate templates.
+
+From this dropdown, choose the Lump Sum Total Only template.
+
+This template displays just the final total amount, omitting all line-item details from the Estimate.
+
+Review and Send the Proposal
+
+Review the generated PDF to confirm it shows only the total amount and all relevant company and client information.
+
+Click Send to email the proposal directly to your client, or download the PDF for manual sharing.
+
+Important Notes
+
+Template Selection: The “Lump Sum Total Only” template must be chosen before generating or sending the proposal; otherwise, the default detailed template will display all line items.
+
+Client Clarity: This format is ideal when clients only need to see the total cost, such as during early project discussions or fixed-bid scenarios.
+
+Internal Use: Even if you send a lump sum proposal to the client, your internal Estimate in Contractor Foreman will still retain the full itemized details for recordkeeping and analysis.
+
+Consistency: Make sure all team members follow the same process when sending proposals to avoid confusion or inconsistent client communications.
+
+Best Practices
+
+Use Naming Conventions: When saving different Estimate versions, clearly label which one is “Lump Sum” to distinguish it from detailed versions.
+
+Preview Before Sending: Always preview the PDF before sending it to ensure only the total is visible.
+
+Client Expectations: Inform your client that the proposal is a summarized version and that a full breakdown can be provided upon request.
+
+Template Customization: If your company often uses lump sum proposals, consider setting the Lump Sum Total Only template as the default under your Estimate Template Settings.
+
+How to Send a Proposal Showing Only the Final Total (Without the Full Estimate Breakdown)
+
+In Contractor Foreman, you can control what level of detail your client sees when you send a proposal. Some clients prefer to view only the final total amount, while others may want to see a full breakdown of all line items.
+
+If you want to send a proposal that displays only the total amount—without showing individual material, labor, or itemized details—you can do so by selecting the Lump Sum Total Only template before sending or viewing your Estimate as a PDF.
+
+This article explains how to use that feature, along with important notes and best practices.
+
+Steps to Send a Proposal Showing Only the Final Total
+
+Open the Estimates Module
+
+From the main Menu, select Estimates under the Financial section.
+
+This will open the list of all Estimates created in your account.
+
+Open the Estimates Module
+
+From the main Menu, select Estimates under the Financial section.
+
+From the main Menu, select Estimates under the Financial section.
+
+This will open the list of all Estimates created in your account.
+
+This will open the list of all Estimates created in your account.
+
+Locate and Open the Desired Estimate
+
+Use the search bar or filters to find the Estimate you want to send as a proposal.
+
+Click the Estimate to open its details page.
+
+Locate and Open the Desired Estimate
+
+Use the search bar or filters to find the Estimate you want to send as a proposal.
+
+Use the search bar or filters to find the Estimate you want to send as a proposal.
+
+Click the Estimate to open its details page.
+
+Click the Estimate to open its details page.
+
+Access the PDF View Options
+
+Once inside the Estimate, click the 3-dot icon on the right and select View/Email PDF.
+
+Access the PDF View Options
+
+Once inside the Estimate, click the 3-dot icon on the right and select View/Email PDF.
+
+Once inside the Estimate, click the 3-dot icon on the right and select View/Email PDF.
+
+Choose the “Lump Sum Total Only” Template
+
+After selecting “View PDF,” a new dropdown will appear with available Estimate templates.
+
+From this dropdown, choose the Lump Sum Total Only template.
+
+This template displays just the final total amount, omitting all line-item details from the Estimate.
+
+Choose the “Lump Sum Total Only” Template
+
+After selecting “View PDF,” a new dropdown will appear with available Estimate templates.
+
+After selecting “View PDF,” a new dropdown will appear with available Estimate templates.
+
+From this dropdown, choose the Lump Sum Total Only template.
+
+From this dropdown, choose the Lump Sum Total Only template.
+
+This template displays just the final total amount, omitting all line-item details from the Estimate.
+
+This template displays just the final total amount, omitting all line-item details from the Estimate.
+
+Review and Send the Proposal
+
+Review the generated PDF to confirm it shows only the total amount and all relevant company and client information.
+
+Click Send to email the proposal directly to your client, or download the PDF for manual sharing.
+
+Review and Send the Proposal
+
+Review the generated PDF to confirm it shows only the total amount and all relevant company and client information.
+
+Review the generated PDF to confirm it shows only the total amount and all relevant company and client information.
+
+Click Send to email the proposal directly to your client, or download the PDF for manual sharing.
+
+Click Send to email the proposal directly to your client, or download the PDF for manual sharing.
+
+Template Selection: The “Lump Sum Total Only” template must be chosen before generating or sending the proposal; otherwise, the default detailed template will display all line items.
+
+Template Selection: The “Lump Sum Total Only” template must be chosen before generating or sending the proposal; otherwise, the default detailed template will display all line items.
+
+Client Clarity: This format is ideal when clients only need to see the total cost, such as during early project discussions or fixed-bid scenarios.
+
+Client Clarity: This format is ideal when clients only need to see the total cost, such as during early project discussions or fixed-bid scenarios.
+
+Internal Use: Even if you send a lump sum proposal to the client, your internal Estimate in Contractor Foreman will still retain the full itemized details for recordkeeping and analysis.
+
+Internal Use: Even if you send a lump sum proposal to the client, your internal Estimate in Contractor Foreman will still retain the full itemized details for recordkeeping and analysis.
+
+Consistency: Make sure all team members follow the same process when sending proposals to avoid confusion or inconsistent client communications.
+
+Consistency: Make sure all team members follow the same process when sending proposals to avoid confusion or inconsistent client communications.
+
+Use Naming Conventions: When saving different Estimate versions, clearly label which one is “Lump Sum” to distinguish it from detailed versions.
+
+Use Naming Conventions: When saving different Estimate versions, clearly label which one is “Lump Sum” to distinguish it from detailed versions.
+
+Preview Before Sending: Always preview the PDF before sending it to ensure only the total is visible.
+
+Preview Before Sending: Always preview the PDF before sending it to ensure only the total is visible.
+
+Client Expectations: Inform your client that the proposal is a summarized version and that a full breakdown can be provided upon request.
+
+Client Expectations: Inform your client that the proposal is a summarized version and that a full breakdown can be provided upon request.
+
+Template Customization: If your company often uses lump sum proposals, consider setting the Lump Sum Total Only template as the default under your Estimate Template Settings.
+
+Template Customization: If your company often uses lump sum proposals, consider setting the Lump Sum Total Only template as the default under your Estimate Template Settings.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

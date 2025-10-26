@@ -1,0 +1,145 @@
+Title: How do I review the payment history for a Bill? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-review-the-payment-history-for-a-bill/
+Module: Main
+================================================================================
+
+How do I review the payment history for a Bill?
+< All Topics
+Main Bills How do I review the payment history for a Bill?
+
+How do I review the payment history for a Bill?
+< All Topics
+Main Bills How do I review the payment history for a Bill?
+
+How do I review the payment history for a Bill?
+< All Topics
+Main Bills How do I review the payment history for a Bill?
+
+How do I review the payment history for a Bill?
+
+How do I review the payment history for a Bill?
+
+Main Bills How do I review the payment history for a Bill?
+
+Main Bills How do I review the payment history for a Bill?
+
+How do I review the payment history for a Bill?
+
+How do I review the payment history for a Bill?
+
+How do I review the payment history for a Bill?
+
+Contractor Foreman makes it easy to review all payments associated with a bill, so you can see what’s been paid, what’s outstanding, and maintain clear financial oversight. Whether you’re verifying past payments, checking the remaining balance, or preparing records for accounting purposes, viewing payment history is just a few clicks away.
+
+Start by going to the Main Menu and selecting Bills Module. This will take you to the list of all bills that have been created in your system.
+
+Select the Bill You Want to Review
+
+From the list, locate and click on the specific Bill you want to review. You can use the search or filters at the top of the page to quickly find the bill.
+
+View the Details
+
+When the bill opens, you will automatically be taken to the Details tab. This tab provides a complete overview of the bill, including the vendor name, bill amount, line items, and important financial data.
+
+Scroll Down to the Payment History Section
+
+Select the Payments option on the left side bar. This is where all the payments that have been posted against this bill are listed.
+
+What You Will See in the Payment History Section
+
+The Payment History section provides a clear and organized summary of all payments made toward the bill. It includes:
+
+Payment Date – The exact date the payment was recorded.
+Payment Amount – The amount that was paid.
+Note – Any notes that were entered when the payment was posted.
+Preview Icon – An icon that allows you to view more detailed information about each individual payment.
+
+Additionally, right above the list of payments, you’ll also find the Balance Due to the right. This field shows the outstanding amount that still needs to be paid on the bill, based on the original bill amount and all payments made so far.
+
+Reviewing the payment history for a bill in Contractor Foreman is quick, clear, and informative. By navigating to the Bills module, selecting your desired bill, and scrolling through the Details tab, you gain complete visibility into all payments made—including dates, amounts, notes, and remaining balance. This feature is key to maintaining financial accuracy, transparency, and confidence throughout your construction project.
+
+Contractor Foreman makes it easy to review all payments associated with a bill, so you can see what’s been paid, what’s outstanding, and maintain clear financial oversight. Whether you’re verifying past payments, checking the remaining balance, or preparing records for accounting purposes, viewing payment history is just a few clicks away.
+
+Start by going to the Main Menu and selecting Bills Module. This will take you to the list of all bills that have been created in your system.
+
+Select the Bill You Want to Review
+
+From the list, locate and click on the specific Bill you want to review. You can use the search or filters at the top of the page to quickly find the bill.
+
+View the Details
+
+When the bill opens, you will automatically be taken to the Details tab. This tab provides a complete overview of the bill, including the vendor name, bill amount, line items, and important financial data.
+
+Scroll Down to the Payment History Section
+
+Select the Payments option on the left side bar. This is where all the payments that have been posted against this bill are listed.
+
+What You Will See in the Payment History Section
+
+The Payment History section provides a clear and organized summary of all payments made toward the bill. It includes:
+
+Payment Date – The exact date the payment was recorded.
+
+Payment Amount – The amount that was paid.
+
+Note – Any notes that were entered when the payment was posted.
+
+Preview Icon – An icon that allows you to view more detailed information about each individual payment.
+
+Additionally, right above the list of payments, you’ll also find the Balance Due to the right. This field shows the outstanding amount that still needs to be paid on the bill, based on the original bill amount and all payments made so far.
+
+Reviewing the payment history for a bill in Contractor Foreman is quick, clear, and informative. By navigating to the Bills module, selecting your desired bill, and scrolling through the Details tab, you gain complete visibility into all payments made—including dates, amounts, notes, and remaining balance. This feature is key to maintaining financial accuracy, transparency, and confidence throughout your construction project.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,124 @@
+Title: How can I use a Work Order as a project – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-use-a-work-order-as-a-project/
+Module: Main
+================================================================================
+
+How can I use a Work Order as a project
+< All Topics
+Main Work Orders How can I use a Work Order as a project
+
+How can I use a Work Order as a project
+< All Topics
+Main Work Orders How can I use a Work Order as a project
+
+How can I use a Work Order as a project
+< All Topics
+Main Work Orders How can I use a Work Order as a project
+
+How can I use a Work Order as a project
+
+How can I use a Work Order as a project
+
+Main Work Orders How can I use a Work Order as a project
+
+Main Work Orders How can I use a Work Order as a project
+
+How can I use a Work Order as a project
+
+How can I use a Work Order as a project
+
+How can I use a Work Order as a project
+
+In Contractor Foreman, a Work Order cannot be used as a standalone project. Every Work Order must be tied to an existing project in order to function properly within the system. This ensures that costs, labor, materials, and other items are tracked consistently across all reports.
+
+What can you do instead?
+
+If you want to manage a small job, for example, repairing a fence, installing a single window, or completing a minor service request, you should use a Service Ticket or still create a Project first. Once the project is created, you can then add a Work Order to capture the specific scope of work.
+
+This way you get:
+
+Accurate cost tracking tied back to the project.
+
+Flexibility to add more Work Orders later if the client requests additional work.
+
+Consistent reporting across all projects, big or small.
+
+ 
+
+Think of the Project as the container, and the Work Orders as the tasks or scopes of work inside that container. Even if it’s just a small project, setting it up properly will keep your records clean and your reports accurate.
+
+In Contractor Foreman, a Work Order cannot be used as a standalone project. Every Work Order must be tied to an existing project in order to function properly within the system. This ensures that costs, labor, materials, and other items are tracked consistently across all reports.
+
+What can you do instead?
+
+If you want to manage a small job, for example, repairing a fence, installing a single window, or completing a minor service request, you should use a Service Ticket or still create a Project first. Once the project is created, you can then add a Work Order to capture the specific scope of work.
+
+This way you get:
+
+Accurate cost tracking tied back to the project.
+
+Accurate cost tracking tied back to the project.
+
+Flexibility to add more Work Orders later if the client requests additional work.
+
+Flexibility to add more Work Orders later if the client requests additional work.
+
+Consistent reporting across all projects, big or small.
+
+Consistent reporting across all projects, big or small.
+
+Think of the Project as the container, and the Work Orders as the tasks or scopes of work inside that container. Even if it’s just a small project, setting it up properly will keep your records clean and your reports accurate.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.8 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

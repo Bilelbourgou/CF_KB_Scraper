@@ -1,0 +1,114 @@
+Title: What is Dispatch: Map & Calendar used for? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-dispatch-map-calendar-used-for/
+Module: Main
+================================================================================
+
+What is Dispatch: Map & Calendar used for?
+< All Topics
+Main Service Tickets What is Dispatch: Map & Calendar used for?
+
+What is Dispatch: Map & Calendar used for?
+< All Topics
+Main Service Tickets What is Dispatch: Map & Calendar used for?
+
+What is Dispatch: Map & Calendar used for?
+< All Topics
+Main Service Tickets What is Dispatch: Map & Calendar used for?
+
+What is Dispatch: Map & Calendar used for?
+
+What is Dispatch: Map & Calendar used for?
+
+Main Service Tickets What is Dispatch: Map & Calendar used for?
+
+Main Service Tickets What is Dispatch: Map & Calendar used for?
+
+What is Dispatch: Map & Calendar used for?
+
+What is Dispatch: Map & Calendar used for?
+
+What is Dispatch: Map & Calendar used for?
+
+The Dispatch: Map & Calendar feature in Contractor Foreman is designed to give you a visual, geographic perspective of your Service Tickets. Instead of only seeing tickets as a list, you can view them plotted on a map, making it easier to:
+
+Understand the proximity of service calls to one another.
+
+Plan daily routes more efficiently.
+
+Reduce travel time by scheduling nearby tickets in sequence.
+
+Think of it as a different lens on the same information you already have in the Service Tickets module. While the module provides all the details in list form, the Dispatch: Map & Calendar allows you to see where those tickets are located and when they’re scheduled, making it a powerful tool for day-to-day planning and coordination.
+
+This way, your team not only knows what needs to be done, but also the most efficient path to get it done.
+
+The Dispatch: Map & Calendar feature in Contractor Foreman is designed to give you a visual, geographic perspective of your Service Tickets. Instead of only seeing tickets as a list, you can view them plotted on a map, making it easier to:
+
+Understand the proximity of service calls to one another.
+
+Understand the proximity of service calls to one another.
+
+Plan daily routes more efficiently.
+
+Plan daily routes more efficiently.
+
+Reduce travel time by scheduling nearby tickets in sequence.
+
+Reduce travel time by scheduling nearby tickets in sequence.
+
+Think of it as a different lens on the same information you already have in the Service Tickets module. While the module provides all the details in list form, the Dispatch: Map & Calendar allows you to see where those tickets are located and when they’re scheduled, making it a powerful tool for day-to-day planning and coordination.
+
+This way, your team not only knows what needs to be done, but also the most efficient path to get it done.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

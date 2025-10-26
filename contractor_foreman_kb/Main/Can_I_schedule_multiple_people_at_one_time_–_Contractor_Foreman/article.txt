@@ -1,0 +1,154 @@
+Title: Can I schedule multiple people at one time? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-i-schedule-multiple-people-at-one-time/
+Module: Main
+================================================================================
+
+Can I schedule multiple people at one time?
+< All Topics
+Main Crew Schedule Can I schedule multiple people at one time?
+
+Can I schedule multiple people at one time?
+< All Topics
+Main Crew Schedule Can I schedule multiple people at one time?
+
+Can I schedule multiple people at one time?
+< All Topics
+Main Crew Schedule Can I schedule multiple people at one time?
+
+Can I schedule multiple people at one time?
+
+Can I schedule multiple people at one time?
+
+Main Crew Schedule Can I schedule multiple people at one time?
+
+Main Crew Schedule Can I schedule multiple people at one time?
+
+Can I schedule multiple people at one time?
+
+Can I schedule multiple people at one time?
+
+Can I schedule multiple people at one time?
+
+Yes, you can schedule multiple people at once in the Crew Schedule Module. This feature saves time by allowing you to assign the same task or project to several employees or an entire crew in just a few clicks.
+
+There are two main ways to schedule multiple people at one time:
+
+Option 1: Use the New Shift Icon
+Click on the New Shift Icon  in the Crew Schedule.
+
+In the pop-up window:
+Project: Select the project you want to schedule. (This is a mandatory field.)
+Description: Add details about the work or task your team needs to complete.
+Members: Choose the employees from the list of users previously added to your Crew Schedule.
+Make sure the option to Link Tasks is enabled.
+When tasks are linked, any change you make to one person’s schedule (time, date, or description) will automatically apply to everyone assigned to that same task.
+Set the Date and Time Range for the shift — from the start time and date to the end time and date.
+Click Save.
+The task will now be assigned to all selected employees.
+Option 2: Drag and Drop a Project onto a Crew
+From the left-hand panel, locate the project you want to schedule.
+Drag the project and drop it over the name of the crew on the schedule.
+The job will automatically be assigned to all members within that crew.
+Benefits of Scheduling Multiple People at Once
+Saves time when assigning tasks to large teams.
+Ensures consistency — all team members receive the same instructions and timeframes.
+Simplifies crew management and reduces scheduling errors.
+
+Yes, you can schedule multiple people at once in the Crew Schedule Module. This feature saves time by allowing you to assign the same task or project to several employees or an entire crew in just a few clicks.
+
+There are two main ways to schedule multiple people at one time:
+
+Option 1: Use the New Shift Icon
+
+Click on the New Shift Icon  in the Crew Schedule.
+
+In the pop-up window:
+Project: Select the project you want to schedule. (This is a mandatory field.)
+Description: Add details about the work or task your team needs to complete.
+Members: Choose the employees from the list of users previously added to your Crew Schedule.
+
+Project: Select the project you want to schedule. (This is a mandatory field.)
+
+Description: Add details about the work or task your team needs to complete.
+
+Members: Choose the employees from the list of users previously added to your Crew Schedule.
+
+Make sure the option to Link Tasks is enabled.
+When tasks are linked, any change you make to one person’s schedule (time, date, or description) will automatically apply to everyone assigned to that same task.
+
+When tasks are linked, any change you make to one person’s schedule (time, date, or description) will automatically apply to everyone assigned to that same task.
+
+Set the Date and Time Range for the shift — from the start time and date to the end time and date.
+
+Click Save.
+The task will now be assigned to all selected employees.
+
+Option 2: Drag and Drop a Project onto a Crew
+
+From the left-hand panel, locate the project you want to schedule.
+
+Drag the project and drop it over the name of the crew on the schedule.
+
+The job will automatically be assigned to all members within that crew.
+
+Benefits of Scheduling Multiple People at Once
+
+Saves time when assigning tasks to large teams.
+
+Ensures consistency — all team members receive the same instructions and timeframes.
+
+Simplifies crew management and reduces scheduling errors.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

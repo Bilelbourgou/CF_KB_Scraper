@@ -1,0 +1,111 @@
+Title: How do I set the Project IDs to be created automatically? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-set-the-project-ids-to-be-created-automatically/
+Module: Main
+================================================================================
+
+How do I set the Project IDs to be created automatically?
+< All Topics
+Main Projects How do I set the Project IDs to be created automatically?
+
+How do I set the Project IDs to be created automatically?
+< All Topics
+Main Projects How do I set the Project IDs to be created automatically?
+
+How do I set the Project IDs to be created automatically?
+< All Topics
+Main Projects How do I set the Project IDs to be created automatically?
+
+How do I set the Project IDs to be created automatically?
+
+How do I set the Project IDs to be created automatically?
+
+Main Projects How do I set the Project IDs to be created automatically?
+
+Main Projects How do I set the Project IDs to be created automatically?
+
+How do I set the Project IDs to be created automatically?
+
+How do I set the Project IDs to be created automatically?
+
+How do I set the Project IDs to be created automatically?
+
+Contractor Foreman provides a flexible way to automatically generate Project IDs for better project tracking and organization. You can customize these IDs by setting a starting number or prefix, or even use a mix of automatic and custom IDs for each project.
+
+From the main menu, go to the Projects module. Once in the Projects module, click on the Gear icon located at the top right of the screen to open the Projects Settings.
+
+In the General Settings section, find the “Customized Start Number” field. Here, you will have several options for generating Project IDs.
+
+Start at Number: This option allows you to set a starting number for your Project IDs. From the number you choose, the system will automatically increment each new project ID sequentially.
+Custom Text: This option is for manually applying custom text to each project ID. It’s useful if you need specific or non-numeric identifiers for certain projects.
+Auto/Custom: A combination of auto-generated and custom IDs. This option provides flexibility, letting you blend automatic numbering with your custom naming conventions as needed.
+
+Adding a Prefix (Optional): You can choose to add a specific prefix to all generated Project IDs. For example, if you want all projects to start with “CF-“, you can enable this and type in your preferred prefix.
+
+If you set Start at Number to “100” and add a Prefix of “CF-“, the first project ID generated will be CF-100, and subsequent projects will follow as CF-101, CF-102, etc.
+
+Contractor Foreman provides a flexible way to automatically generate Project IDs for better project tracking and organization. You can customize these IDs by setting a starting number or prefix, or even use a mix of automatic and custom IDs for each project.
+
+From the main menu, go to the Projects module. Once in the Projects module, click on the Gear icon located at the top right of the screen to open the Projects Settings.
+
+In the General Settings section, find the “Customized Start Number” field. Here, you will have several options for generating Project IDs.
+
+Start at Number: This option allows you to set a starting number for your Project IDs. From the number you choose, the system will automatically increment each new project ID sequentially.
+Custom Text: This option is for manually applying custom text to each project ID. It’s useful if you need specific or non-numeric identifiers for certain projects.
+Auto/Custom: A combination of auto-generated and custom IDs. This option provides flexibility, letting you blend automatic numbering with your custom naming conventions as needed.
+
+Adding a Prefix (Optional): You can choose to add a specific prefix to all generated Project IDs. For example, if you want all projects to start with “CF-“, you can enable this and type in your preferred prefix.
+
+If you set Start at Number to “100” and add a Prefix of “CF-“, the first project ID generated will be CF-100, and subsequent projects will follow as CF-101, CF-102, etc.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

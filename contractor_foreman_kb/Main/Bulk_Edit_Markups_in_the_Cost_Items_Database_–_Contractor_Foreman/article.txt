@@ -1,0 +1,158 @@
+Title: Bulk Edit Markups in the Cost Items Database – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/bulk-edit-markups-in-cost-items-database/
+Module: Main
+================================================================================
+
+Bulk Edit Markups in the Cost Items Database
+< All Topics
+Main Cost Items Database Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+< All Topics
+Main Cost Items Database Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+< All Topics
+Main Cost Items Database Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+
+Main Cost Items Database Bulk Edit Markups in the Cost Items Database
+
+Main Cost Items Database Bulk Edit Markups in the Cost Items Database
+
+Cost Items Database
+
+Cost Items Database
+
+Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+
+Navigation: How to Access Bulk Markup Tool
+
+Go to the Main Menu
+
+Click on Cost Items Database
+
+Select an Item type
+
+In the top-right corner, click the dropdown menu
+
+Select Automatic / Bulk Markup
+
+Purpose
+
+The Bulk Markup feature allows you to apply or update markup percentages across multiple items at once, saving time and ensuring consistency across your pricing data.
+
+When to Use This
+
+Use the Bulk Markup tool when:
+
+You want to update markup across all Material, Labor, Equipment, Subcontractor, or Other items
+You’re adjusting pricing strategies across the board
+You want to standardize margins for an entire category or item type
+You’ve recently updated cost structures or pricing models
+
+Tips
+
+This action overwrites the current markup values for selected items
+Changes apply immediately, so double-check your inputs before confirming
+You can export your Cost Items list before applying changes for backup
+
+Bulk Edit Markups in the Cost Items Database
+
+Bulk Edit Markups in the Cost Items Database
+
+Navigation: How to Access Bulk Markup Tool
+
+Go to the Main Menu
+
+Click on Cost Items Database
+
+Select an Item type
+
+In the top-right corner, click the dropdown menu
+
+Select Automatic / Bulk Markup
+
+The Bulk Markup feature allows you to apply or update markup percentages across multiple items at once, saving time and ensuring consistency across your pricing data.
+
+When to Use This
+
+Use the Bulk Markup tool when:
+
+You want to update markup across all Material, Labor, Equipment, Subcontractor, or Other items
+
+You’re adjusting pricing strategies across the board
+
+You want to standardize margins for an entire category or item type
+
+You’ve recently updated cost structures or pricing models
+
+This action overwrites the current markup values for selected items
+
+Changes apply immediately, so double-check your inputs before confirming
+
+You can export your Cost Items list before applying changes for backup
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

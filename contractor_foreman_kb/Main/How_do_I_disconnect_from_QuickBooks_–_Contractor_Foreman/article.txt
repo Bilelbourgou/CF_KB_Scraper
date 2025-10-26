@@ -1,0 +1,129 @@
+Title: How do I disconnect from QuickBooks? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-disconnect-from-quickbooks/
+Module: Main
+================================================================================
+
+How do I disconnect from QuickBooks?
+< All Topics
+Main QuickBooks How do I disconnect from QuickBooks?
+
+How do I disconnect from QuickBooks?
+< All Topics
+Main QuickBooks How do I disconnect from QuickBooks?
+
+How do I disconnect from QuickBooks?
+< All Topics
+Main QuickBooks How do I disconnect from QuickBooks?
+
+How do I disconnect from QuickBooks?
+
+How do I disconnect from QuickBooks?
+
+Main QuickBooks How do I disconnect from QuickBooks?
+
+Main QuickBooks How do I disconnect from QuickBooks?
+
+How do I disconnect from QuickBooks?
+
+How do I disconnect from QuickBooks?
+
+How do I disconnect from QuickBooks?
+
+Connecting Contractor Foreman with QuickBook is a great addition to an already great tool.  But there may be times when it is necessary to get assistance disconnecting the two systems.
+
+ 
+
+QuickBooks
+
+To disconnect from QuickBooks, your account administrator should go to Settings > Integration > QuickBooks > Unlink.  From there you will see an option to Keep Links or Delete Links.  If you plan to reconnect, Keeping the links allows the existing transactions to remain connected.  If you are disconnecting due to a company change or other significant changes, Deleting the links may be a better option.
+
+ 
+
+QuickBooks (Desktop version)
+
+If you have already installed the connector, open it and click on Settings > Disconnect > Disconnect.  (If you have not installed it (or if it was on an old machine), continue to the next step).  Once you Disconnect, you should now have the option to connect to QuickBooks by going to Settings > Integration > QuickBooks.  If you are unable to select the option, continue to step 2.
+
+ 
+
+Contacting Support
+
+If help is needed disconnecting from QuickBook, have the account administrator (the person who signed up for the account) follow these steps
+
+Email support@contractorforeman.com using the subject “Disconnect from QuickBooks”.
+In the content of the message, mention, “I have read the KB listed here and need to have my Contractor Foreman account disconnected immediately from QuickBooks.  I realize this process cannot be reversed and that I should only do so if I am certain that this is the necessary change that is needed. https://kb.contractorforeman.com/knowledge-base/how-do-i-disconnect-from-quickbooks“.
+When the request is received, we will review it and send a confirmation email to verify ownership of the account.
+If this needs to be expedited, start a Live Chat with our support team and refer to the ticket # that you received  (after emailing support) and ask for it to be expedited.
+
+Connecting Contractor Foreman with QuickBook is a great addition to an already great tool.  But there may be times when it is necessary to get assistance disconnecting the two systems.
+
+To disconnect from QuickBooks, your account administrator should go to Settings > Integration > QuickBooks > Unlink.  From there you will see an option to Keep Links or Delete Links.  If you plan to reconnect, Keeping the links allows the existing transactions to remain connected.  If you are disconnecting due to a company change or other significant changes, Deleting the links may be a better option.
+
+QuickBooks (Desktop version)
+
+If you have already installed the connector, open it and click on Settings > Disconnect > Disconnect.  (If you have not installed it (or if it was on an old machine), continue to the next step).  Once you Disconnect, you should now have the option to connect to QuickBooks by going to Settings > Integration > QuickBooks.  If you are unable to select the option, continue to step 2.
+
+Contacting Support
+
+If help is needed disconnecting from QuickBook, have the account administrator (the person who signed up for the account) follow these steps
+
+Email support@contractorforeman.com using the subject “Disconnect from QuickBooks”.
+
+In the content of the message, mention, “I have read the KB listed here and need to have my Contractor Foreman account disconnected immediately from QuickBooks.  I realize this process cannot be reversed and that I should only do so if I am certain that this is the necessary change that is needed. https://kb.contractorforeman.com/knowledge-base/how-do-i-disconnect-from-quickbooks“.
+
+When the request is received, we will review it and send a confirmation email to verify ownership of the account.
+
+If this needs to be expedited, start a Live Chat with our support team and refer to the ticket # that you received  (after emailing support) and ask for it to be expedited.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

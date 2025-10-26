@@ -1,0 +1,92 @@
+Title: How do I restrict an attendee’s access to a safety meeting to providing his Signature Only? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-restrict-an-attendees-access-to-a-safety-meeting-to-providing-his-signature-only/
+Module: Main
+================================================================================
+
+How do I restrict an attendee’s access to a safety meeting to providing his Signature Only?
+< All Topics
+Main Safety Meetings How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+How do I restrict an attendee’s access to a safety meeting to providing his Signature Only?
+< All Topics
+Main Safety Meetings How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+How do I restrict an attendee’s access to a safety meeting to providing his Signature Only?
+< All Topics
+Main Safety Meetings How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+How do I restrict an attendee’s access to a safety meeting to providing his Signature Only?
+
+How do I restrict an attendee’s access to a safety meeting to providing his Signature Only?
+
+Main Safety Meetings How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+Main Safety Meetings How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+How do I restrict an attendee's access to a safety meeting to providing his Signature Only?
+
+To restrict an attendee’s access to a Safety Meeting, go to Settings and then select Roles. Select the Role the employee is set to, in this case, it should be Supervisor since it is a limited user.
+
+Scroll down and find Safety Meetings section and give Full Access Own Data and this allows them to view the Safety Meeting assigned to them and then sign it.
+
+To restrict an attendee’s access to a Safety Meeting, go to Settings and then select Roles. Select the Role the employee is set to, in this case, it should be Supervisor since it is a limited user.
+
+Scroll down and find Safety Meetings section and give Full Access Own Data and this allows them to view the Safety Meeting assigned to them and then sign it.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						100%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

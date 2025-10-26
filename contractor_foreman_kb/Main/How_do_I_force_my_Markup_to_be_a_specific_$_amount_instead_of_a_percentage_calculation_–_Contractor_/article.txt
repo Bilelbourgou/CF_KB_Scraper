@@ -1,0 +1,100 @@
+Title: How do I force my Markup to be a specific $ amount instead of a percentage calculation? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-force-my-markup-to-be-a-specific-amount-instead-of-a-percentage-calculation/
+Module: Main
+================================================================================
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+< All Topics
+Main Invoicing How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+< All Topics
+Main Invoicing How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+< All Topics
+Main Invoicing How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+Main Invoicing How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+Main Invoicing How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+How do I force my Markup to be a specific $ amount instead of a percentage calculation?
+
+To change your markup to be a specific dollar ($) amount rather than a percentage in Contractor Foreman, navigate to the invoice where you want to adjust the markup.
+
+On the right side of the line item you want to modify, click the eyeball icon. This will open that particular item for further editing.
+
+In the item’s details, locate the markup field. You will see an option to toggle between the percentage (%) and dollar amount ($). Switch to the $ option, and then enter the total dollar amount, including the markup.
+
+However, if your items were imported from the Schedule of Values (SOV), you cannot change the markup manually. The system will calculate the markup based on the percentage that is set up in the SOV.
+
+To change your markup to be a specific dollar ($) amount rather than a percentage in Contractor Foreman, navigate to the invoice where you want to adjust the markup.
+
+On the right side of the line item you want to modify, click the eyeball icon. This will open that particular item for further editing.
+
+In the item’s details, locate the markup field. You will see an option to toggle between the percentage (%) and dollar amount ($). Switch to the $ option, and then enter the total dollar amount, including the markup.
+
+However, if your items were imported from the Schedule of Values (SOV), you cannot change the markup manually. The system will calculate the markup based on the percentage that is set up in the SOV.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,80 @@
+Title: Reports – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/reports/
+Module: General
+================================================================================
+
+Reports
+< All Topics
+Main Reports
+
+Reports
+< All Topics
+Main Reports
+
+Reports
+< All Topics
+Main Reports
+
+Reports
+
+Within Contractor Foreman there are multiple pre-built reports for you to use. And we are adding more all the time. If there is a report you would like to see send us the details in the Make a Suggestion portion of the main menu.
+
+To use a report simply click on the report name. A pop box will appear with sets of parameters for you to use to narrow your results. You have the choice of either leaving them as they are and clicking the Generate CSV or setting a date range for example or selecting certain jobs or certain employees or vehicles. Once the report has run you can then use excel to run filters or sorts to manipulate the report to better fit your needs.
+
+Within Contractor Foreman there are multiple pre-built reports for you to use. And we are adding more all the time. If there is a report you would like to see send us the details in the Make a Suggestion portion of the main menu.
+
+To use a report simply click on the report name. A pop box will appear with sets of parameters for you to use to narrow your results. You have the choice of either leaving them as they are and clicking the Generate CSV or setting a date range for example or selecting certain jobs or certain employees or vehicles. Once the report has run you can then use excel to run filters or sorts to manipulate the report to better fit your needs.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

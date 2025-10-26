@@ -1,0 +1,231 @@
+Title: Basics of Incidents – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basics-of-incidents/
+Module: Main
+================================================================================
+
+Basics of Incidents
+< All Topics
+Main Incidents Basics of Incidents
+
+Basics of Incidents
+< All Topics
+Main Incidents Basics of Incidents
+
+Basics of Incidents
+< All Topics
+Main Incidents Basics of Incidents
+
+Basics of Incidents
+
+Basics of Incidents
+
+Main Incidents Basics of Incidents
+
+Main Incidents Basics of Incidents
+
+Basics of Incidents
+
+Basics of Incidents
+
+Basics of Incidents
+
+A safe jobsite isn’t defined by the absence of incidents but by how quickly, accurately, and professionally they are reported, documented, and corrected. Understanding what qualifies as an incident, and how to categorize it, helps protect both the company and its employees, strengthens safety culture, and ensures compliance with OSHA and internal standards.
+
+What Is an Incident?
+
+An incident is any unplanned or unexpected event that results in, or has the potential to result in, injury, illness, property damage, environmental harm, or loss of productivity. Not all incidents cause harm, but all must be recorded and investigated to identify root causes and prevent recurrence.
+
+Contractor Foreman allows you to classify incidents by type to better track and analyze them. Below are the most common classifications and what they mean:
+
+Incident Classifications
+Accident:
+A work-related event that results in injury, illness, or property damage. Examples include slips, trips, falls, tool-related injuries, or damaged equipment. Accidents must be investigated and documented immediately.
+Near Miss:
+An event where no injury or damage occurred, but it could have under slightly different circumstances. For example, a worker tripping over a hose but catching themselves before falling. Near misses are key learning opportunities and should always be reported.
+Death (Fatality):
+A work-related fatal incident, whether immediate or resulting later from the injury. All fatalities must be reported to OSHA within 8 hours and require full investigation and documentation.
+Observation:
+A proactive note or record of a potential hazard or unsafe condition before an incident occurs. Observations are often reported by supervisors or safety personnel and serve as preventive measures. Example: noticing missing guardrails, exposed rebar, or improper PPE usage.
+Self-Reported (from Time Cards):
+A report made by an employee themselves, often through the Time Card module, describing a minor injury, unsafe act, or near miss. This encourages personal accountability and direct participation in safety tracking.
+Why Tracking Incidents Matters
+
+Recording incidents accurately is one of the most important responsibilities on any jobsite. From the General Contractor’s perspective, it’s not just paperwork — it’s protection. Documentation proves that hazards were identified, corrective actions were taken, and the company fulfilled its duty of care.
+
+Keeping detailed records helps:
+
+Protect the company against liability and insurance disputes.
+Identify trends and recurring hazards across projects.
+Prevent future incidents through root-cause analysis.
+Ensure OSHA compliance and accurate recordkeeping.
+Reinforce accountability and a safety-first culture across all teams.
+Steps to Follow When an Incident Occurs
+Stop Work and Secure the Area: Ensure no one else is exposed to the hazard.
+Provide Medical Attention: Call first responders or provide first aid as appropriate.
+Report the Incident: Notify the project manager or safety officer immediately.
+Document Everything: Record the date, time, location, people involved, and what happened.
+Collect Evidence: Take photos and witness statements to support the investigation.
+Investigate Root Causes: Determine why the incident occurred and what can be done to prevent it.
+Implement Corrective Actions: Address hazards and follow up to ensure they remain resolved.
+Incident Records in Contractor Foreman
+
+When adding an Incident Record in Contractor Foreman, you’ll find three tabs on the left side: Details, Files, and Notes.
+
+Details: Includes the description, classification, cost tracking, and corrective actions.
+Files: Allows you to upload photos or documents for evidence and accountability.
+Notes: For internal communication between team members only.
+
+The record also links directly to the OSHA 300 Log, helping ensure compliance with U.S. safety reporting requirements.
+
+The OSHA 300 Log and Why It Matters
+
+The OSHA 300 Log is used to document all recordable work-related injuries and illnesses. Keeping this log updated is a federal requirement and helps employers:
+
+Track patterns of workplace injuries.
+Demonstrate proactive safety management.
+Ensure compliance and transparency.
+Maintain credible records in case of inspection or legal review.
+
+Each entry in the OSHA 300 Log includes details such as the employee’s role, incident classification, location, and type of injury or illness.
+
+In Summary
+
+An incident is more than just an event — it’s an opportunity to learn and improve. Whether it’s an accident, near miss, observation, or self-reported event, documenting and addressing it promptly is what separates a reactive company from a proactive one. By maintaining consistent reporting practices, your team strengthens compliance, accountability, and above all, safety for everyone on the jobsite.
+
+A safe jobsite isn’t defined by the absence of incidents but by how quickly, accurately, and professionally they are reported, documented, and corrected. Understanding what qualifies as an incident, and how to categorize it, helps protect both the company and its employees, strengthens safety culture, and ensures compliance with OSHA and internal standards.
+
+What Is an Incident?
+
+An incident is any unplanned or unexpected event that results in, or has the potential to result in, injury, illness, property damage, environmental harm, or loss of productivity. Not all incidents cause harm, but all must be recorded and investigated to identify root causes and prevent recurrence.
+
+Contractor Foreman allows you to classify incidents by type to better track and analyze them. Below are the most common classifications and what they mean:
+
+Incident Classifications
+
+Accident:
+A work-related event that results in injury, illness, or property damage. Examples include slips, trips, falls, tool-related injuries, or damaged equipment. Accidents must be investigated and documented immediately.
+
+Near Miss:
+An event where no injury or damage occurred, but it could have under slightly different circumstances. For example, a worker tripping over a hose but catching themselves before falling. Near misses are key learning opportunities and should always be reported.
+
+Death (Fatality):
+A work-related fatal incident, whether immediate or resulting later from the injury. All fatalities must be reported to OSHA within 8 hours and require full investigation and documentation.
+
+Observation:
+A proactive note or record of a potential hazard or unsafe condition before an incident occurs. Observations are often reported by supervisors or safety personnel and serve as preventive measures. Example: noticing missing guardrails, exposed rebar, or improper PPE usage.
+
+Self-Reported (from Time Cards):
+A report made by an employee themselves, often through the Time Card module, describing a minor injury, unsafe act, or near miss. This encourages personal accountability and direct participation in safety tracking.
+
+Why Tracking Incidents Matters
+
+Recording incidents accurately is one of the most important responsibilities on any jobsite. From the General Contractor’s perspective, it’s not just paperwork — it’s protection. Documentation proves that hazards were identified, corrective actions were taken, and the company fulfilled its duty of care.
+
+Keeping detailed records helps:
+
+Protect the company against liability and insurance disputes.
+
+Identify trends and recurring hazards across projects.
+
+Prevent future incidents through root-cause analysis.
+
+Ensure OSHA compliance and accurate recordkeeping.
+
+Reinforce accountability and a safety-first culture across all teams.
+
+Steps to Follow When an Incident Occurs
+
+Stop Work and Secure the Area: Ensure no one else is exposed to the hazard.
+
+Provide Medical Attention: Call first responders or provide first aid as appropriate.
+
+Report the Incident: Notify the project manager or safety officer immediately.
+
+Document Everything: Record the date, time, location, people involved, and what happened.
+
+Collect Evidence: Take photos and witness statements to support the investigation.
+
+Investigate Root Causes: Determine why the incident occurred and what can be done to prevent it.
+
+Implement Corrective Actions: Address hazards and follow up to ensure they remain resolved.
+
+Incident Records in Contractor Foreman
+
+When adding an Incident Record in Contractor Foreman, you’ll find three tabs on the left side: Details, Files, and Notes.
+
+Details: Includes the description, classification, cost tracking, and corrective actions.
+
+Files: Allows you to upload photos or documents for evidence and accountability.
+
+Notes: For internal communication between team members only.
+
+The record also links directly to the OSHA 300 Log, helping ensure compliance with U.S. safety reporting requirements.
+
+The OSHA 300 Log and Why It Matters
+
+The OSHA 300 Log is used to document all recordable work-related injuries and illnesses. Keeping this log updated is a federal requirement and helps employers:
+
+Track patterns of workplace injuries.
+
+Demonstrate proactive safety management.
+
+Ensure compliance and transparency.
+
+Maintain credible records in case of inspection or legal review.
+
+Each entry in the OSHA 300 Log includes details such as the employee’s role, incident classification, location, and type of injury or illness.
+
+An incident is more than just an event — it’s an opportunity to learn and improve. Whether it’s an accident, near miss, observation, or self-reported event, documenting and addressing it promptly is what separates a reactive company from a proactive one. By maintaining consistent reporting practices, your team strengthens compliance, accountability, and above all, safety for everyone on the jobsite.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

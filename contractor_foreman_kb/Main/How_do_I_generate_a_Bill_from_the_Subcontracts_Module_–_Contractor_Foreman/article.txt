@@ -1,0 +1,215 @@
+Title: How do I generate a Bill from the Subcontracts Module? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-a-bill-from-the-subcontracts-module/?seq_no=2
+Module: Main
+================================================================================
+
+How do I generate a Bill from the Subcontracts Module?
+< All Topics
+Main Sub-Contracts How do I generate a Bill from the Subcontracts Module?
+
+How do I generate a Bill from the Subcontracts Module?
+< All Topics
+Main Sub-Contracts How do I generate a Bill from the Subcontracts Module?
+
+How do I generate a Bill from the Subcontracts Module?
+< All Topics
+Main Sub-Contracts How do I generate a Bill from the Subcontracts Module?
+
+How do I generate a Bill from the Subcontracts Module?
+
+How do I generate a Bill from the Subcontracts Module?
+
+Main Sub-Contracts How do I generate a Bill from the Subcontracts Module?
+
+Main Sub-Contracts How do I generate a Bill from the Subcontracts Module?
+
+How do I generate a Bill from the Subcontracts Module?
+
+How do I generate a Bill from the Subcontracts Module?
+
+How do I generate a Bill from the Subcontracts Module?
+
+When a subcontractor completes part of their agreed-upon work, they typically submit an invoice (Bill in Contractor Foreman) for the completed portion. In Contractor Foreman, you can enter a bill from a subcontractor to reflect the partial completion of their scope of work.
+
+This article will guide you through the process of entering a bill against an existing Sub-Contract, ensuring that the payment aligns with the actual work completed.
+
+Access the Sub-Contracts Module
+
+Log in to Contractor Foreman.
+From the Main Menu, navigate to Sub-Contracts.
+Locate and open the Sub-Contract for which you need to enter a bill.
+
+Step 2: Generate a Bill from the Sub-Contract
+
+Once inside the relevant Sub-Contract, follow these steps:
+
+Click on the three-dot menu (⋮) in the top right corner.
+Select Generate Bill from the drop-down menu.
+
+This will open a new Bill entry linked to the Sub-Contract.
+
+Select Line Items for Partial Completion
+
+The Bill form will display a list of items from the Sub-Contract.
+
+Review the list of subcontracted work items.
+For each item, enter the percentage or amount corresponding to the work completed.
+
+Example:
+
+If the subcontract includes plumbing work valued at $20,000.00, and the subcontractor has completed 20% of the work, you would:
+
+Select the plumbing work line item
+Enter 20% completion or $4,000.00 as the amount being billed
+This ensures that only the portion of work completed is reflected in project financials.
+
+Create the Bill
+
+After entering all necessary details, click Create Bill to create the Bill. Once the bill is created, you can click the 3 dots to the top right of the bill and post payments to the bill to record payments you’ve made to the sub-contractor.
+
+After saving the Bill:
+
+The $4,000.00 from the example above will be recorded as an Actual Cost in the project.
+The remaining $16,000 will still be recorded as a Committed Cost under the Sub-Contract.
+If retention is applied, it will be tracked separately until final payments are processed.
+
+POST A PAYMENT TO THE BILL
+
+You can view all Bills associated with the Sub-Contract in the Documents tab of the Sub-Contracts module.
+
+When a subcontractor completes part of their agreed-upon work, they typically submit an invoice (Bill in Contractor Foreman) for the completed portion. In Contractor Foreman, you can enter a bill from a subcontractor to reflect the partial completion of their scope of work.
+
+This article will guide you through the process of entering a bill against an existing Sub-Contract, ensuring that the payment aligns with the actual work completed.
+
+Access the Sub-Contracts Module
+
+Log in to Contractor Foreman.
+
+From the Main Menu, navigate to Sub-Contracts.
+
+Locate and open the Sub-Contract for which you need to enter a bill.
+
+Step 2: Generate a Bill from the Sub-Contract
+
+Once inside the relevant Sub-Contract, follow these steps:
+
+Click on the three-dot menu (⋮) in the top right corner.
+
+Select Generate Bill from the drop-down menu.
+
+This will open a new Bill entry linked to the Sub-Contract.
+
+Select Line Items for Partial Completion
+
+The Bill form will display a list of items from the Sub-Contract.
+
+Review the list of subcontracted work items.
+
+For each item, enter the percentage or amount corresponding to the work completed.
+
+If the subcontract includes plumbing work valued at $20,000.00, and the subcontractor has completed 20% of the work, you would:
+
+Select the plumbing work line item
+
+Enter 20% completion or $4,000.00 as the amount being billed
+
+This ensures that only the portion of work completed is reflected in project financials.
+
+After entering all necessary details, click Create Bill to create the Bill. Once the bill is created, you can click the 3 dots to the top right of the bill and post payments to the bill to record payments you’ve made to the sub-contractor.
+
+After saving the Bill:
+
+The $4,000.00 from the example above will be recorded as an Actual Cost in the project.
+
+The remaining $16,000 will still be recorded as a Committed Cost under the Sub-Contract.
+
+If retention is applied, it will be tracked separately until final payments are processed.
+
+POST A PAYMENT TO THE BILL
+
+POST A PAYMENT TO THE BILL
+
+You can view all Bills associated with the Sub-Contract in the Documents tab of the Sub-Contracts module.
+
+Was this article helpful?
+    
+Tags:
+Bill
+Bill from contractors
+Bill from sub
+Bill from subcontractor
+Generate a Bill
+Paying Contractors
+Paying subcontractors
+Subcontract
+Subcontractor
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Bill
+Bill from contractors
+Bill from sub
+Bill from subcontractor
+Generate a Bill
+Paying Contractors
+Paying subcontractors
+Subcontract
+Subcontractor
+
+Bill from contractors
+
+Bill from subcontractor
+
+Paying Contractors
+
+Paying subcontractors
+

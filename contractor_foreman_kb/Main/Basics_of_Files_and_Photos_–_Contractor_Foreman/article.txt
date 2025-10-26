@@ -1,0 +1,174 @@
+Title: Basics of Files & Photos – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basics-of-files-photos-2/
+Module: Main
+================================================================================
+
+Basics of Files & Photos
+< All Topics
+Main Files and Photos Basics of Files & Photos
+
+Basics of Files & Photos
+< All Topics
+Main Files and Photos Basics of Files & Photos
+
+Basics of Files & Photos
+< All Topics
+Main Files and Photos Basics of Files & Photos
+
+Basics of Files & Photos
+
+Basics of Files & Photos
+
+Main Files and Photos Basics of Files & Photos
+
+Main Files and Photos Basics of Files & Photos
+
+Files and Photos
+
+Files and Photos
+
+Files and Photos
+
+Basics of Files & Photos
+
+Basics of Files & Photos
+
+Basics of Files & Photos
+
+Purpose:
+
+To Upload Files & Photos.
+
+Background:
+
+In Contractor Foreman, Files & Photos is a good place to store all your files & photos pertaining to your projects. You can quickly & easily upload your documents & images.
+
+Points to Remember:
+
+To save your work, click the blue Submit button.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a File or Photo needs to be Deleted, you can do so by going back to the module where you uploaded it.
+
+Steps to Upload Files & Photos:
+Navigate to Main Menu.
+Click on Files & Photos.
+Enterthe followinginformation:
+Apply Filter:
+Customer: Filter by Customer.
+Project: Select from System List.
+Filter By Tag/Module: Select from Drop-down.
+Filter By File Extension: Select from Drop-down.
+Show all Files: Check Mark Box.
+Search:
+View Folders:
+Allows you to view all that you have uploaded.
+Email Files:
+Send Email: Allows you to email out the Document or Image directly from Files & Photos.
+Upload Files:
+Add New File: Fill out the below fields.
+Project: Select from System List.
+Tags: Type to add a Tag.
+Date/Time: Auto filled.
+Note:
+File Name:
+Add an Attachment:
+
+To Upload Files & Photos.
+
+In Contractor Foreman, Files & Photos is a good place to store all your files & photos pertaining to your projects. You can quickly & easily upload your documents & images.
+
+Points to Remember:
+
+To save your work, click the blue Submit button.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a File or Photo needs to be Deleted, you can do so by going back to the module where you uploaded it.
+
+Steps to Upload Files & Photos:
+
+Navigate to Main Menu.
+
+Click on Files & Photos.
+
+Enterthe followinginformation:
+
+Customer: Filter by Customer.
+
+Project: Select from System List.
+
+Filter By Tag/Module: Select from Drop-down.
+
+Filter By File Extension: Select from Drop-down.
+
+Show all Files: Check Mark Box.
+
+Allows you to view all that you have uploaded.
+
+Send Email: Allows you to email out the Document or Image directly from Files & Photos.
+
+Add New File: Fill out the below fields.
+
+Project: Select from System List.
+
+Tags: Type to add a Tag.
+
+Date/Time: Auto filled.
+
+Add an Attachment:
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

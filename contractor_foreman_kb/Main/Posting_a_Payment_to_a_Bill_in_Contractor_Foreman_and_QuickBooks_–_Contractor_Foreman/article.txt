@@ -1,0 +1,207 @@
+Title: Posting a Payment to a Bill in Contractor Foreman and QuickBooks – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/posting-a-payment-to-a-bill-in-contractor-foreman-and-quickbooks/
+Module: Main
+================================================================================
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+< All Topics
+Main Contractor Foreman & QuickBooks Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+< All Topics
+Main Contractor Foreman & QuickBooks Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+< All Topics
+Main Contractor Foreman & QuickBooks Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Main Contractor Foreman & QuickBooks Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Main Contractor Foreman & QuickBooks Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+Posting a Payment to a Bill in Contractor Foreman and QuickBooks
+
+When using Contractor Foreman integrated with QuickBooks, managing your payments becomes a streamlined process—no more double data entry or wondering if a bill was paid. In this article, we’ll walk you through how payment information syncs between the two systems—first from Contractor Foreman to QuickBooks, then from QuickBooks to Contractor Foreman, so you always know what to expect.
+
+Part 1: Posting a Payment in Contractor Foreman
+
+Step-by-Step in Contractor Foreman:
+
+Open the Bills Module in Contractor Foreman and locate the bill in question.
+Click on the 3-dot icon in the top-right corner of the screen.
+Select “Post a Payment” from the dropdown menu.
+Fill in the required payment details—amount, date, payment method, etc.
+Once saved, the payment will appear at the bottom of the bill screen.
+
+This payment will sync automatically to QuickBooks. The screenshot below shows how a posted payment is reflected on the bill in Contractor Foreman.
+
+You can also record partial payments in Contractor Foreman. These will be noted as such, and the system will indicate that the payment was recorded in Contractor Foreman.
+
+At the very bottom of the screen, you’ll also see a legend:
+
+“Synced with QuickBooks”, along with the date, time, and a direct link to view the bill in QuickBooks.
+
+What Transfers to QuickBooks?
+
+Clicking the link opens the corresponding bill in QuickBooks, where you’ll notice:
+
+• The bill is marked as PAID.
+
+• Details of the payment(s)—including amount, date, and reference number—are shown below the “PAID” status.
+
+The sync is nearly instant, usually completed in under a minute.
+
+Part 2: Posting a Payment in QuickBooks
+
+Step-by-Step in QuickBooks
+
+Open the bill in QuickBooks.
+Click the “Mark as Paid” button.
+
+That’s it! After marking it as paid, the payment will sync to Contractor Foreman. While the sync isn’t immediate, it typically takes up to 5 minutes.
+
+What Transfers to Contractor Foreman?
+
+Once synced, go back to Contractor Foreman and open the corresponding bill. Scroll to the bottom of the screen where the payment chart appears. There, you’ll see:
+
+The synced payment(s)
+A note under “Payment Notes” that reads:
+
+“Payment from QuickBooks”, along with the amount and payment date
+
+The screenshot below illustrates what that looks like.
+
+Two-Way Sync, One Seamless Workflow
+
+Whether you post a payment in Contractor Foreman or in QuickBooks, both systems stay aligned. This two-way sync ensures your accounting and project management workflows are always in sync. No confusion, no duplicate work, just clarity.
+
+Start managing your project finances smarter with Contractor Foreman and QuickBooks.
+
+When using Contractor Foreman integrated with QuickBooks, managing your payments becomes a streamlined process—no more double data entry or wondering if a bill was paid. In this article, we’ll walk you through how payment information syncs between the two systems—first from Contractor Foreman to QuickBooks, then from QuickBooks to Contractor Foreman, so you always know what to expect.
+
+Part 1: Posting a Payment in Contractor Foreman
+
+Step-by-Step in Contractor Foreman:
+
+Open the Bills Module in Contractor Foreman and locate the bill in question.
+
+Click on the 3-dot icon in the top-right corner of the screen.
+
+Select “Post a Payment” from the dropdown menu.
+
+Fill in the required payment details—amount, date, payment method, etc.
+
+Once saved, the payment will appear at the bottom of the bill screen.
+
+This payment will sync automatically to QuickBooks. The screenshot below shows how a posted payment is reflected on the bill in Contractor Foreman.
+
+You can also record partial payments in Contractor Foreman. These will be noted as such, and the system will indicate that the payment was recorded in Contractor Foreman.
+
+At the very bottom of the screen, you’ll also see a legend:
+
+“Synced with QuickBooks”, along with the date, time, and a direct link to view the bill in QuickBooks.
+
+What Transfers to QuickBooks?
+
+Clicking the link opens the corresponding bill in QuickBooks, where you’ll notice:
+
+• The bill is marked as PAID.
+
+• Details of the payment(s)—including amount, date, and reference number—are shown below the “PAID” status.
+
+The sync is nearly instant, usually completed in under a minute.
+
+Part 2: Posting a Payment in QuickBooks
+
+Step-by-Step in QuickBooks
+
+Open the bill in QuickBooks.
+
+Click the “Mark as Paid” button.
+
+That’s it! After marking it as paid, the payment will sync to Contractor Foreman. While the sync isn’t immediate, it typically takes up to 5 minutes.
+
+What Transfers to Contractor Foreman?
+
+Once synced, go back to Contractor Foreman and open the corresponding bill. Scroll to the bottom of the screen where the payment chart appears. There, you’ll see:
+
+The synced payment(s)
+
+A note under “Payment Notes” that reads:
+
+“Payment from QuickBooks”, along with the amount and payment date
+
+The screenshot below illustrates what that looks like.
+
+Two-Way Sync, One Seamless Workflow
+
+Whether you post a payment in Contractor Foreman or in QuickBooks, both systems stay aligned. This two-way sync ensures your accounting and project management workflows are always in sync. No confusion, no duplicate work, just clarity.
+
+Start managing your project finances smarter with Contractor Foreman and QuickBooks.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

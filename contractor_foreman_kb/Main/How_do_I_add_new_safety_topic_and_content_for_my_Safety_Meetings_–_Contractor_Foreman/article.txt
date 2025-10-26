@@ -1,0 +1,146 @@
+Title: How do I add new safety topic and content for my Safety Meetings? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-new-safety-topic-and-content-for-my-safety-meetings/
+Module: Main
+================================================================================
+
+How do I add new safety topic and content for my Safety Meetings?
+< All Topics
+Main Safety Meetings How do I add new safety topic and content for my Safety Meetings?
+
+How do I add new safety topic and content for my Safety Meetings?
+< All Topics
+Main Safety Meetings How do I add new safety topic and content for my Safety Meetings?
+
+How do I add new safety topic and content for my Safety Meetings?
+< All Topics
+Main Safety Meetings How do I add new safety topic and content for my Safety Meetings?
+
+How do I add new safety topic and content for my Safety Meetings?
+
+How do I add new safety topic and content for my Safety Meetings?
+
+Main Safety Meetings How do I add new safety topic and content for my Safety Meetings?
+
+Main Safety Meetings How do I add new safety topic and content for my Safety Meetings?
+
+How do I add new safety topic and content for my Safety Meetings?
+
+How do I add new safety topic and content for my Safety Meetings?
+
+How do I add new safety topic and content for my Safety Meetings?
+
+Adding custom Safety Topics allows you to tailor meetings to your company’s specific needs, jobsite conditions, or compliance requirements. Keeping your topics organized and up to date helps ensure every safety meeting is relevant, consistent, and documented — protecting both your team and your company.
+
+How to Add a New Safety Topic
+
+Go to the Safety Meeting module.
+In the top right corner of the screen, click View Safety Topics.
+You’ll now see a list of all existing Safety Topics in your Contractor Foreman account.
+Use the Search Bar at the top left to quickly find a specific topic.
+You can also switch between different views to display Active Topics, Inactive Topics, or All Topics.
+To create a new topic, click the “+ Add Safety Topic” button.
+A new window will appear — fill out the required fields:
+Topic Name (required)
+Topic Text (main content or discussion points)
+Service Status (active/inactive)
+Language (English, Spanish, etc.)
+Once all fields are complete, click Save.
+
+Your new Safety Topic will now appear in the list and can be used in any upcoming Safety Meeting.
+
+Best Practice Tip
+
+Customize your safety topics to reflect real conditions on your jobsites — such as seasonal risks, new equipment, or recent near misses. Keeping your content relevant not only strengthens your safety culture but also shows documented proof that your company is proactive in preventing incidents.
+
+Adding custom Safety Topics allows you to tailor meetings to your company’s specific needs, jobsite conditions, or compliance requirements. Keeping your topics organized and up to date helps ensure every safety meeting is relevant, consistent, and documented — protecting both your team and your company.
+
+How to Add a New Safety Topic
+
+Go to the Safety Meeting module.
+
+In the top right corner of the screen, click View Safety Topics.
+
+You’ll now see a list of all existing Safety Topics in your Contractor Foreman account.
+Use the Search Bar at the top left to quickly find a specific topic.
+You can also switch between different views to display Active Topics, Inactive Topics, or All Topics.
+
+Use the Search Bar at the top left to quickly find a specific topic.
+
+You can also switch between different views to display Active Topics, Inactive Topics, or All Topics.
+
+To create a new topic, click the “+ Add Safety Topic” button.
+
+A new window will appear — fill out the required fields:
+Topic Name (required)
+Topic Text (main content or discussion points)
+Service Status (active/inactive)
+Language (English, Spanish, etc.)
+
+Topic Name (required)
+
+Topic Text (main content or discussion points)
+
+Service Status (active/inactive)
+
+Language (English, Spanish, etc.)
+
+Once all fields are complete, click Save.
+
+Your new Safety Topic will now appear in the list and can be used in any upcoming Safety Meeting.
+
+Best Practice Tip
+
+Customize your safety topics to reflect real conditions on your jobsites — such as seasonal risks, new equipment, or recent near misses. Keeping your content relevant not only strengthens your safety culture but also shows documented proof that your company is proactive in preventing incidents.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

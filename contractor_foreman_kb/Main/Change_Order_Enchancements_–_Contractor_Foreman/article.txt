@@ -1,0 +1,136 @@
+Title: Change Order Enchancements – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/change-order-enchancements/
+Module: Main
+================================================================================
+
+Change Order Enchancements
+< All Topics
+Main Change Orders Change Order Enchancements
+
+Change Order Enchancements
+< All Topics
+Main Change Orders Change Order Enchancements
+
+Change Order Enchancements
+< All Topics
+Main Change Orders Change Order Enchancements
+
+Change Order Enchancements
+
+Change Order Enchancements
+
+Main Change Orders Change Order Enchancements
+
+Main Change Orders Change Order Enchancements
+
+Change Order Enchancements
+
+Change Order Enchancements
+
+Change Order Enchancements
+
+Change Orders Enhancements
+
+Our biggest update this quarter belongs to one of our most popular modules, Change Orders. We’re thrilled to announce that the long-awaited improvement, “Change Orders should work the same as Estimates”, is finally complete! After months of development, we’re excited to introduce several new enhancements that streamline workflows and improve usability.
+
+Overview of Key Enhancements
+
+Item Sections
+Item Sections are now available within the module and can be imported into others for greater flexibility and organization.
+
+Dynamic Assigned-To Fields
+New dynamic fields have been added, allowing your Project’s Estimator and Project Manager to be automatically populated within the Change Order. Additionally, a blank “Other” assignee option is now available for any additional roles you wish to include.
+
+Item Variations
+Item Variations have been enabled in the module’s item details, making it easier to track differences within a single Change Order.
+Multi-Select and Delete Options
+You can now select multiple items at once and delete them quickly, improving efficiency when managing large change orders.
+Improved Import Options
+The import function for CCO/COR or Templates has been modified to clearly indicate the record type being imported, ensuring better clarity and fewer mistakes.
+SOV Integration
+The Schedule of Values (SOV) will now display Change Orders within its Sections, allowing for better visibility and management of project changes.
+
+Why This Matters
+
+These updates ensure that the Change Orders module now aligns closely with the Estimates module, providing a more consistent and intuitive experience for project teams. Managing modifications, tracking assignments, and maintaining organized records is now faster and more accurate than ever.
+
+Change Orders Enhancements
+
+Our biggest update this quarter belongs to one of our most popular modules, Change Orders. We’re thrilled to announce that the long-awaited improvement, “Change Orders should work the same as Estimates”, is finally complete! After months of development, we’re excited to introduce several new enhancements that streamline workflows and improve usability.
+
+Overview of Key Enhancements
+
+Item Sections
+Item Sections are now available within the module and can be imported into others for greater flexibility and organization.
+
+Dynamic Assigned-To Fields
+New dynamic fields have been added, allowing your Project’s Estimator and Project Manager to be automatically populated within the Change Order. Additionally, a blank “Other” assignee option is now available for any additional roles you wish to include.
+
+Item Variations
+Item Variations have been enabled in the module’s item details, making it easier to track differences within a single Change Order.
+
+Multi-Select and Delete Options
+You can now select multiple items at once and delete them quickly, improving efficiency when managing large change orders.
+
+Improved Import Options
+The import function for CCO/COR or Templates has been modified to clearly indicate the record type being imported, ensuring better clarity and fewer mistakes.
+
+SOV Integration
+The Schedule of Values (SOV) will now display Change Orders within its Sections, allowing for better visibility and management of project changes.
+
+Why This Matters
+
+These updates ensure that the Change Orders module now aligns closely with the Estimates module, providing a more consistent and intuitive experience for project teams. Managing modifications, tracking assignments, and maintaining organized records is now faster and more accurate than ever.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

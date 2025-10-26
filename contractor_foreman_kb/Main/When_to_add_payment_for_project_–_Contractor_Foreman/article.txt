@@ -1,0 +1,180 @@
+Title: When to add payment for project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/when-to-add-payment-for-project/
+Module: Main
+================================================================================
+
+When to add payment for project?
+< All Topics
+Main Payments When to add payment for project?
+
+When to add payment for project?
+< All Topics
+Main Payments When to add payment for project?
+
+When to add payment for project?
+< All Topics
+Main Payments When to add payment for project?
+
+When to add payment for project?
+
+When to add payment for project?
+
+Main Payments When to add payment for project?
+
+Main Payments When to add payment for project?
+
+When to add payment for project?
+
+When to add payment for project?
+
+When to add payment for project?
+
+When a Payment is made toward a Project’s Invoice, it should be recorded in Contractor Foreman to ensure your financial records remain accurate and up to date.
+
+Payments can be added using the Post Payment feature. This allows you to document how and when the customer paid, link the payment to the correct invoice, and update the project’s outstanding balance automatically.
+
+When You Should Add a Payment
+
+You should add a payment whenever money is received from a client for work completed under a project. Common examples include:
+
+After sending an invoice and receiving a full or partial payment.
+
+When a customer pays a deposit or progress payment on a milestone-based project.
+
+Once a change order has been billed and paid separately.
+
+When closing out a project and collecting the final balance.
+
+By entering the payment right away, you maintain accurate financial reporting, prevent duplicate charges, and ensure your Accounts Receivable records reflect the true outstanding amount.
+
+Where to Add a Payment
+
+You can add a payment from either:
+
+The Invoice module – open the specific invoice and use the Post Payment button to apply funds directly.
+
+The Payments module – go to Menu → Payments, then select Add Payment to record new payments and link them to one or more invoices.
+
+Both options automatically update the related project’s financial summary.
+
+Tips for Recording Payments
+
+Always confirm that the payment method (cash, check, credit card, EFT, etc.) is correctly selected.
+
+Include reference details such as check numbers or transaction IDs for traceability.
+
+If a client makes a partial payment, make sure to record the exact amount received so the remaining balance stays visible on the invoice.
+
+You can attach any supporting files (e.g., payment receipts or bank confirmations) for documentation.
+
+When a Payment is made toward a Project’s Invoice, it should be recorded in Contractor Foreman to ensure your financial records remain accurate and up to date.
+
+Payments can be added using the Post Payment feature. This allows you to document how and when the customer paid, link the payment to the correct invoice, and update the project’s outstanding balance automatically.
+
+When You Should Add a Payment
+
+You should add a payment whenever money is received from a client for work completed under a project. Common examples include:
+
+After sending an invoice and receiving a full or partial payment.
+
+After sending an invoice and receiving a full or partial payment.
+
+When a customer pays a deposit or progress payment on a milestone-based project.
+
+When a customer pays a deposit or progress payment on a milestone-based project.
+
+Once a change order has been billed and paid separately.
+
+Once a change order has been billed and paid separately.
+
+When closing out a project and collecting the final balance.
+
+When closing out a project and collecting the final balance.
+
+By entering the payment right away, you maintain accurate financial reporting, prevent duplicate charges, and ensure your Accounts Receivable records reflect the true outstanding amount.
+
+Where to Add a Payment
+
+You can add a payment from either:
+
+The Invoice module – open the specific invoice and use the Post Payment button to apply funds directly.
+
+The Invoice module – open the specific invoice and use the Post Payment button to apply funds directly.
+
+The Payments module – go to Menu → Payments, then select Add Payment to record new payments and link them to one or more invoices.
+
+The Payments module – go to Menu → Payments, then select Add Payment to record new payments and link them to one or more invoices.
+
+Both options automatically update the related project’s financial summary.
+
+Tips for Recording Payments
+
+Always confirm that the payment method (cash, check, credit card, EFT, etc.) is correctly selected.
+
+Always confirm that the payment method (cash, check, credit card, EFT, etc.) is correctly selected.
+
+Include reference details such as check numbers or transaction IDs for traceability.
+
+Include reference details such as check numbers or transaction IDs for traceability.
+
+If a client makes a partial payment, make sure to record the exact amount received so the remaining balance stays visible on the invoice.
+
+If a client makes a partial payment, make sure to record the exact amount received so the remaining balance stays visible on the invoice.
+
+You can attach any supporting files (e.g., payment receipts or bank confirmations) for documentation.
+
+You can attach any supporting files (e.g., payment receipts or bank confirmations) for documentation.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.8 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						50%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,87 @@
+Title: How do I generate a weekly time card report for an individual employee? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-a-weekly-time-card-report-for-an-individual-employee/
+Module: Main
+================================================================================
+
+How do I generate a weekly time card report for an individual employee?
+< All Topics
+Main Reports How do I generate a weekly time card report for an individual employee?
+
+How do I generate a weekly time card report for an individual employee?
+< All Topics
+Main Reports How do I generate a weekly time card report for an individual employee?
+
+How do I generate a weekly time card report for an individual employee?
+< All Topics
+Main Reports How do I generate a weekly time card report for an individual employee?
+
+How do I generate a weekly time card report for an individual employee?
+
+How do I generate a weekly time card report for an individual employee?
+
+Main Reports How do I generate a weekly time card report for an individual employee?
+
+Main Reports How do I generate a weekly time card report for an individual employee?
+
+How do I generate a weekly time card report for an individual employee?
+
+How do I generate a weekly time card report for an individual employee?
+
+How do I generate a weekly time card report for an individual employee?
+
+Go to Main Menu and Reports Under Financials. Select Time Card Towards bottom. Try different reports but this one may work the best for that, “Time Activity (Most Popular)” Click the “View” button towards the right and fill out the option box for how you want to run the report. Any drop down box that is left unselected will be an “All” selection. Example: If you do not select a Project it will show all projects in the Report.
+
+Go to Main Menu and Reports Under Financials. Select Time Card Towards bottom. Try different reports but this one may work the best for that, “Time Activity (Most Popular)” Click the “View” button towards the right and fill out the option box for how you want to run the report. Any drop down box that is left unselected will be an “All” selection. Example: If you do not select a Project it will show all projects in the Report.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

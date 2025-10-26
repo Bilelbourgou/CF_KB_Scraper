@@ -1,0 +1,193 @@
+Title: Add a Discount Line Item on Invoices – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/add-a-discount-line-item-on-invoices/
+Module: Main
+================================================================================
+
+Add a Discount Line Item on Invoices
+< All Topics
+Main QuickBooks Add a Discount Line Item on Invoices
+
+Add a Discount Line Item on Invoices
+< All Topics
+Main QuickBooks Add a Discount Line Item on Invoices
+
+Add a Discount Line Item on Invoices
+< All Topics
+Main QuickBooks Add a Discount Line Item on Invoices
+
+Add a Discount Line Item on Invoices
+
+Add a Discount Line Item on Invoices
+
+Main QuickBooks Add a Discount Line Item on Invoices
+
+Main QuickBooks Add a Discount Line Item on Invoices
+
+Add a Discount Line Item on Invoices
+
+Add a Discount Line Item on Invoices
+
+Add a Discount Line Item on Invoices
+
+Use a discount line item if you need to apply discount to one or more items on the invoice/sales receipts (instead of the entire invoice).
+
+Step 1: Create the Discount item.
+
+Select the Gear icon at the top,
+Under Lists, select Products and Services.
+At the top right, select New.
+Select Non-inventory or Service for Products/Services type, then complete the information needed.
+In the Name field, enter Discount. If you plan to create multiple discount percentages, you can enter Discount and amount for the name (Example: $2 Discount).
+In the Sales price/rate field, enter the discount amount as a negative.
+From the Income account drop-down, select Discounts given account.
+Make sure the Is Taxable is not checked.
+Select Save and close.
+
+Step 2: Use the Discount item on an invoice/sales receipt.
+
+Select the Plus (+) icon at the top.
+Under Customers, select Invoice (or Sales Receipt).
+Select the customer.
+Add the product and services.
+Enter the Discount item (created in step 1).
+Select Save.
+
+Note: The discount item can be added anywhere in the invoice. As long as the correct quantity is entered, it will calculate the correct discount amount.
+
+If you are applying a discount for the entire invoice/sales receipt, you need to enable Discounts for the company file.
+
+Select the Gear icon at the top.
+Under Your Company, chooseAccounts and Settings (or Company Settings).
+Go to the Sales tab, thenselect the pencil icon in the Sales form content section.
+Put a check mark on the Discount box, then select Save and Done.
+
+Once the Discounts feature is enabled, you’ll see a drop-down that will let you add Discount percent or Discount value at the bottom of your invoice/sales receipts.
+
+Use a discount line item if you need to apply discount to one or more items on the invoice/sales receipts (instead of the entire invoice).
+
+Step 1: Create the Discount item.
+
+Select the Gear icon at the top,
+Under Lists, select Products and Services.
+At the top right, select New.
+Select Non-inventory or Service for Products/Services type, then complete the information needed.
+In the Name field, enter Discount. If you plan to create multiple discount percentages, you can enter Discount and amount for the name (Example: $2 Discount).
+In the Sales price/rate field, enter the discount amount as a negative.
+From the Income account drop-down, select Discounts given account.
+Make sure the Is Taxable is not checked.
+Select Save and close.
+
+Step 2: Use the Discount item on an invoice/sales receipt.
+
+Select the Plus (+) icon at the top.
+Under Customers, select Invoice (or Sales Receipt).
+Select the customer.
+Add the product and services.
+Enter the Discount item (created in step 1).
+Select Save.
+
+Note: The discount item can be added anywhere in the invoice. As long as the correct quantity is entered, it will calculate the correct discount amount.
+
+Step 1: Create the Discount item.
+
+Select the Gear icon at the top,
+
+Under Lists, select Products and Services.
+
+At the top right, select New.
+
+Select Non-inventory or Service for Products/Services type, then complete the information needed.
+In the Name field, enter Discount. If you plan to create multiple discount percentages, you can enter Discount and amount for the name (Example: $2 Discount).
+In the Sales price/rate field, enter the discount amount as a negative.
+From the Income account drop-down, select Discounts given account.
+Make sure the Is Taxable is not checked.
+
+In the Name field, enter Discount. If you plan to create multiple discount percentages, you can enter Discount and amount for the name (Example: $2 Discount).
+
+In the Sales price/rate field, enter the discount amount as a negative.
+
+From the Income account drop-down, select Discounts given account.
+
+Make sure the Is Taxable is not checked.
+
+Select Save and close.
+
+Step 2: Use the Discount item on an invoice/sales receipt.
+
+Select the Plus (+) icon at the top.
+
+Under Customers, select Invoice (or Sales Receipt).
+
+Select the customer.
+
+Add the product and services.
+
+Enter the Discount item (created in step 1).
+
+Note: The discount item can be added anywhere in the invoice. As long as the correct quantity is entered, it will calculate the correct discount amount.
+
+If you are applying a discount for the entire invoice/sales receipt, you need to enable Discounts for the company file.
+
+Select the Gear icon at the top.
+
+Under Your Company, chooseAccounts and Settings (or Company Settings).
+
+Go to the Sales tab, thenselect the pencil icon in the Sales form content section.
+
+Put a check mark on the Discount box, then select Save and Done.
+
+Once the Discounts feature is enabled, you’ll see a drop-down that will let you add Discount percent or Discount value at the bottom of your invoice/sales receipts.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

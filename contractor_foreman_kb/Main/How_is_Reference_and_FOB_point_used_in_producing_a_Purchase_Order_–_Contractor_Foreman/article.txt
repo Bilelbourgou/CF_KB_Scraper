@@ -1,0 +1,92 @@
+Title: How is Reference & FOB point used in producing a Purchase Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-is-reference-fob-point-used-in-producing-a-purchase-order/
+Module: Main
+================================================================================
+
+How is Reference & FOB point used in producing a Purchase Order?
+< All Topics
+Main Purchase Orders How is Reference & FOB point used in producing a Purchase Order?
+
+How is Reference & FOB point used in producing a Purchase Order?
+< All Topics
+Main Purchase Orders How is Reference & FOB point used in producing a Purchase Order?
+
+How is Reference & FOB point used in producing a Purchase Order?
+< All Topics
+Main Purchase Orders How is Reference & FOB point used in producing a Purchase Order?
+
+How is Reference & FOB point used in producing a Purchase Order?
+
+How is Reference & FOB point used in producing a Purchase Order?
+
+Main Purchase Orders How is Reference & FOB point used in producing a Purchase Order?
+
+Main Purchase Orders How is Reference & FOB point used in producing a Purchase Order?
+
+How is Reference & FOB point used in producing a Purchase Order?
+
+How is Reference & FOB point used in producing a Purchase Order?
+
+How is Reference & FOB point used in producing a Purchase Order?
+
+The Reference Number is used in the Purchase Order is a reference that ties it back to the Customer Purchase Order reference number or something similar to a delivery ticket that you receive to pick up at the warehouse. It is an additional field of reference to the Purchase Order.
+
+FOB point would be the supplier’s warehouse and it also tells at what point does the liability switch from the supplier to the purchaser.
+
+The Reference Number is used in the Purchase Order is a reference that ties it back to the Customer Purchase Order reference number or something similar to a delivery ticket that you receive to pick up at the warehouse. It is an additional field of reference to the Purchase Order.
+
+FOB point would be the supplier’s warehouse and it also tells at what point does the liability switch from the supplier to the purchaser.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

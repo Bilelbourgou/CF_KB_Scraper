@@ -1,0 +1,353 @@
+Title: Adding a New Payment – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/adding-a-new-payment/
+Module: Main
+================================================================================
+
+Adding a New Payment
+< All Topics
+Main Payments Adding a New Payment
+
+Adding a New Payment
+< All Topics
+Main Payments Adding a New Payment
+
+Adding a New Payment
+< All Topics
+Main Payments Adding a New Payment
+
+Adding a New Payment
+
+Adding a New Payment
+
+Main Payments Adding a New Payment
+
+Main Payments Adding a New Payment
+
+Adding a New Payment
+
+Adding a New Payment
+
+Adding a New Payment
+
+Posting Payments from the Payments Module in Contractor Foreman
+
+Managing payments directly from the Payments module in Contractor Foreman gives you a centralized way to track and apply funds across multiple invoices. Instead of navigating through individual invoices, this method lets you log payments in one place and assign them to the correct invoice during entry.
+
+This approach is especially useful for companies handling multiple projects or clients simultaneously, as it allows the finance team to streamline data entry, reduce errors, and maintain consistency in financial reporting.
+
+Why Use the Payments Module?
+
+While payments can be posted directly to an invoice, the Payments module provides a broader, more efficient workflow for:
+
+Recording payments received across different invoices in a single dashboard.
+
+Reviewing past transactions in one centralized location.
+
+Quickly identifying outstanding balances and reconciling accounts.
+
+Avoiding the need to open each invoice individually when processing multiple payments.
+
+By using this module, you save time and ensure your financial records stay synchronized with your invoicing system.
+
+How to Post a Payment from the Payments Module
+
+Open the Payments Module
+
+From the main menu, select Payments.
+
+This will open a list of all payments associated with your account.
+
+Create a New Payment Entry
+
+Click Add Payment (or the “+” icon depending on your view).
+
+A new payment form will open for you to complete.
+
+Fill Out Payment Details
+Provide all relevant information in the payment form, including:
+
+Date: When the payment was received.
+
+Amount: Total amount of the payment.
+
+Payment Type: Choose from Bank Transfer, Cash, Credit, Check, or Other.
+
+Status: Select Received, In Review, Verified, or Failed.
+
+Notes: Add any context, such as partial payments or client-specific details.
+
+Reference #: Enter transaction IDs, check numbers, or payment confirmations.
+
+Assign the Payment to an Invoice
+
+In the same form, select the Invoice the payment should be applied to.
+
+This ensures the payment is connected to the correct document and project.
+
+Save the Payment
+
+Click Create Payment to finalize the entry.
+
+The payment will now appear in both the Payments module and within the linked invoice.
+
+Best Practices
+
+Centralize payment entry: Use this method when processing multiple payments at once—it reduces time spent clicking through individual invoices.
+
+Verify invoice links: Always double-check that each payment is applied to the correct invoice before saving.
+
+Use statuses effectively: Mark payments “In Review” until they are fully confirmed, then update to “Verified” for final records.
+
+Leverage notes and references: These fields help build a clear audit trail for future reconciliation.
+
+Why This Matters
+
+The Payments module in Contractor Foreman helps keep your financial records accurate and accessible, while cutting down on repetitive work. By centralizing payment entry, you:
+
+Save time when handling multiple transactions.
+
+Increase accuracy by keeping payment data tied to the correct invoices.
+
+Maintain transparency for both internal teams and external clients.
+
+Posting payments through this module ensures your company has a complete and reliable record of every transaction, strengthening financial accountability across all projects.
+
+Posting Payments from the Payments Module in Contractor Foreman
+
+Managing payments directly from the Payments module in Contractor Foreman gives you a centralized way to track and apply funds across multiple invoices. Instead of navigating through individual invoices, this method lets you log payments in one place and assign them to the correct invoice during entry.
+
+This approach is especially useful for companies handling multiple projects or clients simultaneously, as it allows the finance team to streamline data entry, reduce errors, and maintain consistency in financial reporting.
+
+Why Use the Payments Module?
+
+While payments can be posted directly to an invoice, the Payments module provides a broader, more efficient workflow for:
+
+Recording payments received across different invoices in a single dashboard.
+
+Recording payments received across different invoices in a single dashboard.
+
+Reviewing past transactions in one centralized location.
+
+Reviewing past transactions in one centralized location.
+
+Quickly identifying outstanding balances and reconciling accounts.
+
+Quickly identifying outstanding balances and reconciling accounts.
+
+Avoiding the need to open each invoice individually when processing multiple payments.
+
+Avoiding the need to open each invoice individually when processing multiple payments.
+
+By using this module, you save time and ensure your financial records stay synchronized with your invoicing system.
+
+How to Post a Payment from the Payments Module
+
+Open the Payments Module
+
+From the main menu, select Payments.
+
+This will open a list of all payments associated with your account.
+
+Open the Payments Module
+
+From the main menu, select Payments.
+
+From the main menu, select Payments.
+
+This will open a list of all payments associated with your account.
+
+This will open a list of all payments associated with your account.
+
+Create a New Payment Entry
+
+Click Add Payment (or the “+” icon depending on your view).
+
+A new payment form will open for you to complete.
+
+Create a New Payment Entry
+
+Click Add Payment (or the “+” icon depending on your view).
+
+Click Add Payment (or the “+” icon depending on your view).
+
+A new payment form will open for you to complete.
+
+A new payment form will open for you to complete.
+
+Fill Out Payment Details
+Provide all relevant information in the payment form, including:
+
+Date: When the payment was received.
+
+Amount: Total amount of the payment.
+
+Payment Type: Choose from Bank Transfer, Cash, Credit, Check, or Other.
+
+Status: Select Received, In Review, Verified, or Failed.
+
+Notes: Add any context, such as partial payments or client-specific details.
+
+Reference #: Enter transaction IDs, check numbers, or payment confirmations.
+
+Fill Out Payment Details
+Provide all relevant information in the payment form, including:
+
+Date: When the payment was received.
+
+Date: When the payment was received.
+
+Amount: Total amount of the payment.
+
+Amount: Total amount of the payment.
+
+Payment Type: Choose from Bank Transfer, Cash, Credit, Check, or Other.
+
+Payment Type: Choose from Bank Transfer, Cash, Credit, Check, or Other.
+
+Status: Select Received, In Review, Verified, or Failed.
+
+Status: Select Received, In Review, Verified, or Failed.
+
+Notes: Add any context, such as partial payments or client-specific details.
+
+Notes: Add any context, such as partial payments or client-specific details.
+
+Reference #: Enter transaction IDs, check numbers, or payment confirmations.
+
+Reference #: Enter transaction IDs, check numbers, or payment confirmations.
+
+Assign the Payment to an Invoice
+
+In the same form, select the Invoice the payment should be applied to.
+
+This ensures the payment is connected to the correct document and project.
+
+Assign the Payment to an Invoice
+
+In the same form, select the Invoice the payment should be applied to.
+
+In the same form, select the Invoice the payment should be applied to.
+
+This ensures the payment is connected to the correct document and project.
+
+This ensures the payment is connected to the correct document and project.
+
+Save the Payment
+
+Click Create Payment to finalize the entry.
+
+The payment will now appear in both the Payments module and within the linked invoice.
+
+Save the Payment
+
+Click Create Payment to finalize the entry.
+
+Click Create Payment to finalize the entry.
+
+The payment will now appear in both the Payments module and within the linked invoice.
+
+The payment will now appear in both the Payments module and within the linked invoice.
+
+Centralize payment entry: Use this method when processing multiple payments at once—it reduces time spent clicking through individual invoices.
+
+Centralize payment entry: Use this method when processing multiple payments at once—it reduces time spent clicking through individual invoices.
+
+Verify invoice links: Always double-check that each payment is applied to the correct invoice before saving.
+
+Verify invoice links: Always double-check that each payment is applied to the correct invoice before saving.
+
+Use statuses effectively: Mark payments “In Review” until they are fully confirmed, then update to “Verified” for final records.
+
+Use statuses effectively: Mark payments “In Review” until they are fully confirmed, then update to “Verified” for final records.
+
+Leverage notes and references: These fields help build a clear audit trail for future reconciliation.
+
+Leverage notes and references: These fields help build a clear audit trail for future reconciliation.
+
+Why This Matters
+
+The Payments module in Contractor Foreman helps keep your financial records accurate and accessible, while cutting down on repetitive work. By centralizing payment entry, you:
+
+Save time when handling multiple transactions.
+
+Save time when handling multiple transactions.
+
+Increase accuracy by keeping payment data tied to the correct invoices.
+
+Increase accuracy by keeping payment data tied to the correct invoices.
+
+Maintain transparency for both internal teams and external clients.
+
+Maintain transparency for both internal teams and external clients.
+
+Posting payments through this module ensures your company has a complete and reliable record of every transaction, strengthening financial accountability across all projects.
+
+Was this article helpful?
+    
+Tags:
+Payments
+Payments Received
+Posting Payment
+Receiving Payment
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Payments
+Payments Received
+Posting Payment
+Receiving Payment
+
+Payments Received
+
+Receiving Payment
+

@@ -1,0 +1,92 @@
+Title: If I clock into an Employee Time Card, why is the Crew Card automatically disabled? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/if-i-clock-into-an-employee-time-card-why-is-the-crew-card-automatically-disabled/
+Module: Main
+================================================================================
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+< All Topics
+Main Time Cards If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+< All Topics
+Main Time Cards If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+< All Topics
+Main Time Cards If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+Main Time Cards If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+Main Time Cards If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If I clock into an Employee Time Card, why is the Crew Card automatically disabled?
+
+If an Employee Time Card is currently running, it is not possible to add the same employee to a Crew Card, this is to prevent doubling the time clocked in into a Project or in a day.
+
+Let’s remember that one of the features of the Time Cards in general is to keep track of the cost per hour, and this function prevents that we double the cost of our labor.
+
+If an Employee Time Card is currently running, it is not possible to add the same employee to a Crew Card, this is to prevent doubling the time clocked in into a Project or in a day.
+
+Let’s remember that one of the features of the Time Cards in general is to keep track of the cost per hour, and this function prevents that we double the cost of our labor.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

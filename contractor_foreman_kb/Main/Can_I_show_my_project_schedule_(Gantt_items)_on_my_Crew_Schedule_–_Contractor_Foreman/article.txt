@@ -1,0 +1,130 @@
+Title: Can I show my project schedule (Gantt items) on my Crew Schedule? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-i-show-my-project-schedule-gantt-items-on-my-crew-schedule/
+Module: Main
+================================================================================
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+< All Topics
+Main Crew Schedule Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+< All Topics
+Main Crew Schedule Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+< All Topics
+Main Crew Schedule Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Main Crew Schedule Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Main Crew Schedule Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+Can I show my project schedule (Gantt items) on my Crew Schedule?
+
+You cannot display every individual task from your Gantt Schedule on the Crew Schedule. However, any task that has been assigned to an employee who is listed in your Crew Schedule will automatically appear there.
+
+In other words, when you assign work to employees through the Gantt Schedule, those same assignments will be reflected in the Crew Schedule, allowing you to see what each crew member is working on.
+
+How It Works
+Assign Tasks Properly in the Gantt Schedule
+When creating or editing a task in the Gantt Schedule, use one of the following fields:
+Assigned Contractor
+Employee
+
+Make sure to fill these fields consistently when assigning work. This ensures that all scheduled tasks are visible for the correct employees in the Crew Schedule.
+
+View in the Crew Schedule
+Once a task has been assigned, it will appear under the corresponding employee or crew in the Crew Schedule Module, showing their planned work for the selected dates.
+Important Notes
+You cannot edit entries in the Crew Schedule that originate from another source such as the Gantt Schedule.
+If you need to modify, reassign, or delete these items, you must make the changes directly in the Gantt Schedule.
+Keeping assignments consistent helps improve your reporting accuracy under the Reports Module, providing a clear overview of work assigned by project, crew, and employee.
+Tip
+
+To maintain accurate synchronization between schedules, always assign employees or contractors using the same fields and naming conventions across your Gantt and Crew Schedules.
+
+You cannot display every individual task from your Gantt Schedule on the Crew Schedule. However, any task that has been assigned to an employee who is listed in your Crew Schedule will automatically appear there.
+
+In other words, when you assign work to employees through the Gantt Schedule, those same assignments will be reflected in the Crew Schedule, allowing you to see what each crew member is working on.
+
+Assign Tasks Properly in the Gantt Schedule
+When creating or editing a task in the Gantt Schedule, use one of the following fields:
+
+Assigned Contractor
+Employee
+
+Assigned Contractor
+
+Make sure to fill these fields consistently when assigning work. This ensures that all scheduled tasks are visible for the correct employees in the Crew Schedule.
+
+View in the Crew Schedule
+Once a task has been assigned, it will appear under the corresponding employee or crew in the Crew Schedule Module, showing their planned work for the selected dates.
+
+You cannot edit entries in the Crew Schedule that originate from another source such as the Gantt Schedule.
+If you need to modify, reassign, or delete these items, you must make the changes directly in the Gantt Schedule.
+
+Keeping assignments consistent helps improve your reporting accuracy under the Reports Module, providing a clear overview of work assigned by project, crew, and employee.
+
+To maintain accurate synchronization between schedules, always assign employees or contractors using the same fields and naming conventions across your Gantt and Crew Schedules.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.9 out of 5 stars
+			13 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						8%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						92%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

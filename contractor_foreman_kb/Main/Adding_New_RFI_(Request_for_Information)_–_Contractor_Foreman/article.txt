@@ -1,0 +1,204 @@
+Title: Adding New RFI (Request for Information) – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/adding-new-rfi-request-for-information/
+Module: Main
+================================================================================
+
+Adding New RFI (Request for Information)
+< All Topics
+Main RFI & Notices Adding New RFI (Request for Information)
+
+Adding New RFI (Request for Information)
+< All Topics
+Main RFI & Notices Adding New RFI (Request for Information)
+
+Adding New RFI (Request for Information)
+< All Topics
+Main RFI & Notices Adding New RFI (Request for Information)
+
+Adding New RFI (Request for Information)
+
+Adding New RFI (Request for Information)
+
+Main RFI & Notices Adding New RFI (Request for Information)
+
+Main RFI & Notices Adding New RFI (Request for Information)
+
+Adding New RFI (Request for Information)
+
+Adding New RFI (Request for Information)
+
+Adding New RFI (Request for Information)
+
+Adding an RFI Notice
+
+Purpose
+
+A Request for Information (RFI) is used to formally ask for clarification, direction, or additional details related to project documents, plans, or specifications. RFIs help ensure that the work proceeds accurately and without assumption when project scope or design elements are unclear. It creates a clear, traceable communication trail between the contractor, subcontractor, architect, or engineer.
+
+Why Use an RFI Notice?
+
+RFIs ensure that any ambiguities, conflicts, or missing details in project documents are clarified before work proceeds. By submitting an RFI, contractors avoid making assumptions that could lead to costly errors, rework, or delays. It also creates a clear, time-stamped record of questions and responses, protecting all parties if disputes arise later in the project.
+
+Steps to Add an RFI Notice
+
+Navigate to the Main Menu
+
+Click on RFI & Notices
+
+From the submenu, select RFI & Notice
+
+Click:
+RFI (Request for Information)
+
+Fill Out the RFI Notice Form
+
+The form includes several important fields:
+
+Project*:
+Select the relevant project from the dropdown list.
+Title*:
+Enter the title.
+Date/Time*:
+Enter the date and time when the Compliance Notice is being issued.
+To*:
+Click the View/Select button to choose the recipient. These contacts will appear on the PDF version and any emails sent.
+RFI*:
+Type the RFI number.
+Information Requested*:
+Enter the information request.
+
+Final Steps
+
+Click Submit to save the RFI Notice.
+
+Best Practices
+
+Always include photo documentation to support your description.
+Be as specific as possible in the issue and resolution fields to ensure clear communication.
+Use consistent naming for “From” and “To” fields for better tracking across reports.
+Archive notices only after the issue has been resolved and verified.
+
+Adding an RFI Notice
+
+Adding an RFI Notice
+
+A Request for Information (RFI) is used to formally ask for clarification, direction, or additional details related to project documents, plans, or specifications. RFIs help ensure that the work proceeds accurately and without assumption when project scope or design elements are unclear. It creates a clear, traceable communication trail between the contractor, subcontractor, architect, or engineer.
+
+Why Use an RFI Notice?
+
+RFIs ensure that any ambiguities, conflicts, or missing details in project documents are clarified before work proceeds. By submitting an RFI, contractors avoid making assumptions that could lead to costly errors, rework, or delays. It also creates a clear, time-stamped record of questions and responses, protecting all parties if disputes arise later in the project.
+
+Steps to Add an RFI Notice
+
+Navigate to the Main Menu
+
+Click on RFI & Notices
+
+From the submenu, select RFI & Notice
+
+Click:
+RFI (Request for Information)
+
+RFI (Request for Information)
+
+Fill Out the RFI Notice Form
+
+The form includes several important fields:
+
+Project*:
+Select the relevant project from the dropdown list.
+
+Title*:
+Enter the title.
+
+Date/Time*:
+Enter the date and time when the Compliance Notice is being issued.
+
+To*:
+Click the View/Select button to choose the recipient. These contacts will appear on the PDF version and any emails sent.
+
+RFI*:
+Type the RFI number.
+
+Information Requested*:
+Enter the information request.
+
+Click Submit to save the RFI Notice.
+
+Always include photo documentation to support your description.
+
+Be as specific as possible in the issue and resolution fields to ensure clear communication.
+
+Use consistent naming for “From” and “To” fields for better tracking across reports.
+
+Archive notices only after the issue has been resolved and verified.
+
+Was this article helpful?
+    
+Tags:
+Delays
+Discrepancies
+documenting
+Request for Information
+RFI
+
+Was this article helpful?
+
+Was this article helpful?
+
+4 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Delays
+Discrepancies
+documenting
+Request for Information
+RFI
+
+Request for Information
+

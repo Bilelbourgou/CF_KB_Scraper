@@ -1,0 +1,318 @@
+Title: How do I submit an Estimate for approval? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-submit-an-estimate-for-approval/
+Module: Main
+================================================================================
+
+How do I submit an Estimate for approval?
+< All Topics
+Main Estimates How do I submit an Estimate for approval?
+
+How do I submit an Estimate for approval?
+< All Topics
+Main Estimates How do I submit an Estimate for approval?
+
+How do I submit an Estimate for approval?
+< All Topics
+Main Estimates How do I submit an Estimate for approval?
+
+How do I submit an Estimate for approval?
+
+How do I submit an Estimate for approval?
+
+Main Estimates How do I submit an Estimate for approval?
+
+Main Estimates How do I submit an Estimate for approval?
+
+How do I submit an Estimate for approval?
+
+How do I submit an Estimate for approval?
+
+How do I submit an Estimate for approval?
+
+How to Submit an Estimate for Approval
+Overview
+
+In Contractor Foreman, the Estimate Approval process allows you to ensure accuracy and maintain oversight before sending an Estimate to a client. This workflow is especially useful for companies that require managerial or financial approval before finalizing proposals.
+
+Submitting an Estimate for approval ensures that it’s reviewed and authorized internally before being shared externally. This article explains the full process—from creating or reviewing an Estimate, to submitting it, and tracking its approval status.
+
+Prerequisites
+
+Before submitting an Estimate for approval, make sure that:
+
+The Estimate is complete and reviewed internally for accuracy.
+
+All line items, totals, and attachments are correct.
+
+You have the appropriate user permissions to submit an Estimate for approval (if you do not see this option, contact your system administrator).
+
+Step-by-Step: Submitting an Estimate for Approval
+1. Open the Estimates Module
+
+From the main Menu, select Estimates under the Financial section.
+
+This opens the Estimates List View, where all your Estimates are displayed.
+
+2. Locate the Estimate You Want to Submit
+
+Use the Search Bar or available filters (such as Status, Client, or Project) to find the Estimate you wish to submit.
+
+Click on the Estimate to open its detailed view.
+
+3. Review the Estimate Details
+
+Before submitting, verify the following details to avoid rejections or revisions:
+
+Client Name and Project are correctly assigned.
+
+Estimate Number and Description follow your company’s naming conventions.
+
+Line Items and Pricing are accurate.
+
+Attachments (such as drawings or images) are correctly linked and enabled for sharing if needed.
+
+4. Open the Actions Menu
+
+At the top of the screen, select the hourglass icon to move it to Pending Approval.
+
+5. Confirm Submission
+
+A confirmation prompt will appear asking if you want to submit the Estimate for approval.
+
+Click Yes or Confirm to proceed.
+
+Once submitted, the Estimate’s status will change to Pending Approval.
+
+6. Notify the Approver (if applicable)
+
+Depending on your company’s workflow, the designated Approver (such as a manager, project lead, or finance team member) will receive a notification or email alert that the Estimate is awaiting review.
+
+They can then review, approve, or return the Estimate for revision directly within Contractor Foreman.
+
+Tracking the Approval Status
+
+Once submitted, you can track the Estimate’s progress in the Status column within the Estimates list view. The main statuses include:
+
+Draft: Estimate is being created or edited.
+
+Pending Approval: Submitted and waiting for internal review.
+
+Approved: Estimate has been reviewed and cleared for client delivery.
+
+Returned for Revision: Needs adjustments before resubmission.
+
+Important Notes
+
+Permissions: Only users with approval permissions can finalize or reject an Estimate.
+
+Revisions: If an Estimate is returned, you can edit it and resubmit following the same process.
+
+Notifications: Approvers and submitters may receive automatic email alerts, depending on your company settings.
+
+Audit Trail: All approval actions are logged within the Estimate’s activity history for reference and accountability.
+
+Best Practices
+
+ 
+
+Double-check all calculations and client details before submitting to reduce turnaround time.
+
+Attach supporting documents (drawings, material quotes, etc.) for easier approval.
+
+Use clear descriptions for each Estimate so approvers can quickly identify what they’re reviewing.
+
+Follow up with approvers if an Estimate remains pending for an extended period.
+
+How to Submit an Estimate for Approval
+
+In Contractor Foreman, the Estimate Approval process allows you to ensure accuracy and maintain oversight before sending an Estimate to a client. This workflow is especially useful for companies that require managerial or financial approval before finalizing proposals.
+
+Submitting an Estimate for approval ensures that it’s reviewed and authorized internally before being shared externally. This article explains the full process—from creating or reviewing an Estimate, to submitting it, and tracking its approval status.
+
+Before submitting an Estimate for approval, make sure that:
+
+The Estimate is complete and reviewed internally for accuracy.
+
+The Estimate is complete and reviewed internally for accuracy.
+
+All line items, totals, and attachments are correct.
+
+All line items, totals, and attachments are correct.
+
+You have the appropriate user permissions to submit an Estimate for approval (if you do not see this option, contact your system administrator).
+
+You have the appropriate user permissions to submit an Estimate for approval (if you do not see this option, contact your system administrator).
+
+Step-by-Step: Submitting an Estimate for Approval
+
+1. Open the Estimates Module
+
+From the main Menu, select Estimates under the Financial section.
+
+From the main Menu, select Estimates under the Financial section.
+
+This opens the Estimates List View, where all your Estimates are displayed.
+
+This opens the Estimates List View, where all your Estimates are displayed.
+
+2. Locate the Estimate You Want to Submit
+
+Use the Search Bar or available filters (such as Status, Client, or Project) to find the Estimate you wish to submit.
+
+Use the Search Bar or available filters (such as Status, Client, or Project) to find the Estimate you wish to submit.
+
+Click on the Estimate to open its detailed view.
+
+Click on the Estimate to open its detailed view.
+
+3. Review the Estimate Details
+
+Before submitting, verify the following details to avoid rejections or revisions:
+
+Client Name and Project are correctly assigned.
+
+Client Name and Project are correctly assigned.
+
+Estimate Number and Description follow your company’s naming conventions.
+
+Estimate Number and Description follow your company’s naming conventions.
+
+Line Items and Pricing are accurate.
+
+Line Items and Pricing are accurate.
+
+Attachments (such as drawings or images) are correctly linked and enabled for sharing if needed.
+
+Attachments (such as drawings or images) are correctly linked and enabled for sharing if needed.
+
+4. Open the Actions Menu
+
+At the top of the screen, select the hourglass icon to move it to Pending Approval.
+
+At the top of the screen, select the hourglass icon to move it to Pending Approval.
+
+5. Confirm Submission
+
+A confirmation prompt will appear asking if you want to submit the Estimate for approval.
+
+A confirmation prompt will appear asking if you want to submit the Estimate for approval.
+
+Click Yes or Confirm to proceed.
+
+Click Yes or Confirm to proceed.
+
+Once submitted, the Estimate’s status will change to Pending Approval.
+
+Once submitted, the Estimate’s status will change to Pending Approval.
+
+6. Notify the Approver (if applicable)
+
+Depending on your company’s workflow, the designated Approver (such as a manager, project lead, or finance team member) will receive a notification or email alert that the Estimate is awaiting review.
+
+They can then review, approve, or return the Estimate for revision directly within Contractor Foreman.
+
+Tracking the Approval Status
+
+Once submitted, you can track the Estimate’s progress in the Status column within the Estimates list view. The main statuses include:
+
+Draft: Estimate is being created or edited.
+
+Draft: Estimate is being created or edited.
+
+Pending Approval: Submitted and waiting for internal review.
+
+Pending Approval: Submitted and waiting for internal review.
+
+Approved: Estimate has been reviewed and cleared for client delivery.
+
+Approved: Estimate has been reviewed and cleared for client delivery.
+
+Returned for Revision: Needs adjustments before resubmission.
+
+Returned for Revision: Needs adjustments before resubmission.
+
+Permissions: Only users with approval permissions can finalize or reject an Estimate.
+
+Permissions: Only users with approval permissions can finalize or reject an Estimate.
+
+Revisions: If an Estimate is returned, you can edit it and resubmit following the same process.
+
+Revisions: If an Estimate is returned, you can edit it and resubmit following the same process.
+
+Notifications: Approvers and submitters may receive automatic email alerts, depending on your company settings.
+
+Notifications: Approvers and submitters may receive automatic email alerts, depending on your company settings.
+
+Audit Trail: All approval actions are logged within the Estimate’s activity history for reference and accountability.
+
+Audit Trail: All approval actions are logged within the Estimate’s activity history for reference and accountability.
+
+Double-check all calculations and client details before submitting to reduce turnaround time.
+
+Double-check all calculations and client details before submitting to reduce turnaround time.
+
+Attach supporting documents (drawings, material quotes, etc.) for easier approval.
+
+Attach supporting documents (drawings, material quotes, etc.) for easier approval.
+
+Use clear descriptions for each Estimate so approvers can quickly identify what they’re reviewing.
+
+Use clear descriptions for each Estimate so approvers can quickly identify what they’re reviewing.
+
+Follow up with approvers if an Estimate remains pending for an extended period.
+
+Follow up with approvers if an Estimate remains pending for an extended period.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.3 out of 5 stars
+			5 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						40%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						60%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

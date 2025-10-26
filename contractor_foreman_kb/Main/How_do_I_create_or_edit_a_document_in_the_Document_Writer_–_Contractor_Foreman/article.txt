@@ -1,0 +1,194 @@
+Title: How do I create or edit a document in the Document Writer? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-create-a-document-in-the-document-writer/
+Module: Main
+================================================================================
+
+How do I create or edit a document in the Document Writer?
+< All Topics
+Main Document Writer How do I create or edit a document in the Document Writer?
+
+How do I create or edit a document in the Document Writer?
+< All Topics
+Main Document Writer How do I create or edit a document in the Document Writer?
+
+How do I create or edit a document in the Document Writer?
+< All Topics
+Main Document Writer How do I create or edit a document in the Document Writer?
+
+How do I create or edit a document in the Document Writer?
+
+How do I create or edit a document in the Document Writer?
+
+Main Document Writer How do I create or edit a document in the Document Writer?
+
+Main Document Writer How do I create or edit a document in the Document Writer?
+
+How do I create or edit a document in the Document Writer?
+
+How do I create or edit a document in the Document Writer?
+
+How do I create or edit a document in the Document Writer?
+
+Creating a document within the Document Writer is a very simple process.  You can create your own document (starting with a blank screen) or you can paste an existing document.  Once the document has been added, you will then be able to quickly make edits and generate copies if it is for your agreements, contractors and other needs.
+
+To create a new document, go to the Document Writer and follow these steps;
+
+Click on the “+Add Document” button located at the top left side of the screen.
+
+Then add the “Document Name” and select the Module it is associated with (such as Contractors, Customers, Employees, etc.)
+
+Select the publication Status:
+Unpublished: The document will not be available for your use in any of the modules above listed
+Published: The document will be available for your use in the documents above listed.
+Archive: This status archives the document. This is a good function you can use if you do not want to delete it but at the moment you do now want to use it. Archiving it will “hide” the document for its future use.
+
+Select to Show Header or Show Footer (If this is enabled, the header and footer image you added to Settings > Profile will appear in the document. This is ideal if your company has a professional letterhead that you prefer to use and want to maintain the same look.  If you plan to print the document onto letterhead paper, you would want to keep these unchecked as it would conflict.
+
+***This is how it looks where you upload the header and footer  Settings > Profile
+
+The box ‘Use existing image as document’ allows you to make a full-size image be your “document”. This is a great option for creating proposal packets within the Estimating module.  When this feature is used, it is not possible to add text or attachments. To learn more about this, watch the video “Creating Proposals in the Document Writer”
+Copy the text in your existing document
+Paste the copied text into the Document Writer text field
+
+Now you are ready to insert the fields that should be merged when a document is generated.
+
+In the text editor toolbar, click on the Merge Field dropdown.
+Hover over the module (that contains the data you want to merge into the document) and then select the field. Do this for each field.
+
+What is the difference between..
+
+Add link to file at the bottom of the document (All File Types)
+Show attachments as individual pages within the PDF (PDF’s Only)
+
+When you click to add a link to the bottom of the document, a link to the file will be inserted.  This is helpful if you want to link to a guide or PDF.  As an example, contractors that work on homes that may contain lead paint are required to give their clients a copy of the EPA Lead Paint renovation pamphlet.  Including the document as a link is a great solution for this.
+
+Showing attachments as an individual page will insert the PDF document as a document within the page.  Using the example from above, if your standard agreement is 3 pages and you are inserting the EPA Lead Paint pamphlet as individual pages instead of as a link, now the agreement is a total of 33 pages (3 pages of the agreement + 30 pages of the EPA pamphlet).
+
+If a document requires a signature or is considered very important, it is suggested that it be shown as individual pages.  If the document is a product brochure, it is best displayed as a link at the bottom of the original document.
+
+Also see the KB “The formatting of my document is not correct“
+
+Creating a document within the Document Writer is a very simple process.  You can create your own document (starting with a blank screen) or you can paste an existing document.  Once the document has been added, you will then be able to quickly make edits and generate copies if it is for your agreements, contractors and other needs.
+
+To create a new document, go to the Document Writer and follow these steps;
+
+Click on the “+Add Document” button located at the top left side of the screen.
+
+Then add the “Document Name” and select the Module it is associated with (such as Contractors, Customers, Employees, etc.)
+
+Select the publication Status:
+Unpublished: The document will not be available for your use in any of the modules above listed
+Published: The document will be available for your use in the documents above listed.
+Archive: This status archives the document. This is a good function you can use if you do not want to delete it but at the moment you do now want to use it. Archiving it will “hide” the document for its future use.
+
+Unpublished: The document will not be available for your use in any of the modules above listed
+
+Published: The document will be available for your use in the documents above listed.
+
+Archive: This status archives the document. This is a good function you can use if you do not want to delete it but at the moment you do now want to use it. Archiving it will “hide” the document for its future use.
+
+Select to Show Header or Show Footer (If this is enabled, the header and footer image you added to Settings > Profile will appear in the document. This is ideal if your company has a professional letterhead that you prefer to use and want to maintain the same look.  If you plan to print the document onto letterhead paper, you would want to keep these unchecked as it would conflict.
+
+***This is how it looks where you upload the header and footer  Settings > Profile
+
+The box ‘Use existing image as document’ allows you to make a full-size image be your “document”. This is a great option for creating proposal packets within the Estimating module.  When this feature is used, it is not possible to add text or attachments. To learn more about this, watch the video “Creating Proposals in the Document Writer”
+
+Copy the text in your existing document
+
+Paste the copied text into the Document Writer text field
+
+Now you are ready to insert the fields that should be merged when a document is generated.
+
+In the text editor toolbar, click on the Merge Field dropdown.
+
+Hover over the module (that contains the data you want to merge into the document) and then select the field. Do this for each field.
+
+What is the difference between..
+
+Add link to file at the bottom of the document (All File Types)
+
+Show attachments as individual pages within the PDF (PDF’s Only)
+
+When you click to add a link to the bottom of the document, a link to the file will be inserted.  This is helpful if you want to link to a guide or PDF.  As an example, contractors that work on homes that may contain lead paint are required to give their clients a copy of the EPA Lead Paint renovation pamphlet.  Including the document as a link is a great solution for this.
+
+Showing attachments as an individual page will insert the PDF document as a document within the page.  Using the example from above, if your standard agreement is 3 pages and you are inserting the EPA Lead Paint pamphlet as individual pages instead of as a link, now the agreement is a total of 33 pages (3 pages of the agreement + 30 pages of the EPA pamphlet).
+
+If a document requires a signature or is considered very important, it is suggested that it be shown as individual pages.  If the document is a product brochure, it is best displayed as a link at the bottom of the original document.
+
+Also see the KB “The formatting of my document is not correct“
+
+Was this article helpful?
+    
+Tags:
+Contracts
+Custom Documents
+Custom Templates for Documents
+Document Writer
+Lien in Contractor Forman
+Lien Waiver
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Contracts
+Custom Documents
+Custom Templates for Documents
+Document Writer
+Lien in Contractor Forman
+Lien Waiver
+
+Custom Documents
+
+Custom Templates for Documents
+
+Lien in Contractor Forman
+

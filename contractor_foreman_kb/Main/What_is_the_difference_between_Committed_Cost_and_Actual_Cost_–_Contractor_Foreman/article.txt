@@ -1,0 +1,130 @@
+Title: What is the difference between Committed Cost and Actual Cost? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-difference-between-committed-cost-and-actual-cost/
+Module: Main
+================================================================================
+
+What is the difference between Committed Cost and Actual Cost?
+< All Topics
+Main Projects What is the difference between Committed Cost and Actual Cost?
+
+What is the difference between Committed Cost and Actual Cost?
+< All Topics
+Main Projects What is the difference between Committed Cost and Actual Cost?
+
+What is the difference between Committed Cost and Actual Cost?
+< All Topics
+Main Projects What is the difference between Committed Cost and Actual Cost?
+
+What is the difference between Committed Cost and Actual Cost?
+
+What is the difference between Committed Cost and Actual Cost?
+
+Main Projects What is the difference between Committed Cost and Actual Cost?
+
+Main Projects What is the difference between Committed Cost and Actual Cost?
+
+What is the difference between Committed Cost and Actual Cost?
+
+What is the difference between Committed Cost and Actual Cost?
+
+What is the difference between Committed Cost and Actual Cost?
+
+Let’s define these two terms that are broadly used in Contractor Foreman:
+
+Actual Costs
+
+These are costs that have already been incurred or paid for a project or activity. They are recorded in the financial accounts once a payment is made or an expense is formally recognized.
+
+Examples in Contractor Foreman are Labor costs for hours worked, materials purchased and received (Bills), or expenses created and submitted by our field team.
+
+***Actual costs reflect reality and are tangible, measurable amounts that have occurred.
+
+Committed Costs
+
+In Contractor Foreman these are costs that the organization has agreed to incur in the future, usually due to contracts, purchase orders, or other commitments.
+
+For example a signed agreement to purchase materials (Purchase Orders), a contract to hire subcontractors (Subcontract), or lease agreements for equipment (Purchase Orders).
+
+*** Committed costs are not yet realized but represent future obligations to the organization.
+
+Key Differences
+
+Timing: Actual costs occur in the past; committed costs are future obligations.
+Financial Impact: Actual costs directly affect the current financial statements, while committed costs may impact future financial periods.
+Control: Once actual costs are incurred, they cannot be changed. Committed costs may be negotiable if the agreement permits revisions.
+
+Understanding the distinction is crucial for budget tracking, cash flow management, and accurate project cost forecasting.
+
+Let’s define these two terms that are broadly used in Contractor Foreman:
+
+These are costs that have already been incurred or paid for a project or activity. They are recorded in the financial accounts once a payment is made or an expense is formally recognized.
+
+Examples in Contractor Foreman are Labor costs for hours worked, materials purchased and received (Bills), or expenses created and submitted by our field team.
+
+***Actual costs reflect reality and are tangible, measurable amounts that have occurred.
+
+In Contractor Foreman these are costs that the organization has agreed to incur in the future, usually due to contracts, purchase orders, or other commitments.
+
+For example a signed agreement to purchase materials (Purchase Orders), a contract to hire subcontractors (Subcontract), or lease agreements for equipment (Purchase Orders).
+
+*** Committed costs are not yet realized but represent future obligations to the organization.
+
+Timing: Actual costs occur in the past; committed costs are future obligations.
+Financial Impact: Actual costs directly affect the current financial statements, while committed costs may impact future financial periods.
+Control: Once actual costs are incurred, they cannot be changed. Committed costs may be negotiable if the agreement permits revisions.
+
+Understanding the distinction is crucial for budget tracking, cash flow management, and accurate project cost forecasting.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

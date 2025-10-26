@@ -1,0 +1,260 @@
+Title: Time Cards – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/time-cards/
+Module: General
+================================================================================
+
+Time Cards
+< All Topics
+Main Time Cards
+
+Time Cards
+< All Topics
+Main Time Cards
+
+Time Cards
+< All Topics
+Main Time Cards
+
+What is the purpose of the Time Cards?
+
+The primary purpose of the time cards in Contractor Foreman is to accurately track and record the working hours of employees, their geolocation and their cost per hour to one or multiple projects.
+
+Time cards ensure that:
+
+Employee hours are documented – Time cards log when employees clock in, take breaks, and clock out, providing a clear record of their work hours.
+Project tracking – Time cards link employees’ hours to specific projects and locations, helping to allocate labor costs to the correct project.
+Safety monitoring – Time cards also include fields for reporting injuries, helping to keep track of workplace incidents.
+GPS verification – When enabled, GPS tracking ensures employees are physically present at the job site during clock-in and clock-out times, adding an extra layer of accountability.
+
+In short, the Time Cards Module helps us to create and manage time cards efficiently, keeping track of the geo-location, time and cost per hour.
+
+Background:
+
+In Contractor Foreman, you have the option of turning on or turning off GPS Tracking (See Settings). If turned on, GPS tracking only logs the current location of where an employee clocked in at and clocked out at. It does not track all movement throughout the day, the GPS gets enabled automatically every 20 to 30 minutes. GPS tracking does not work on the Web Panel (Desktop version.) In addition, phone must have GPS turned on for GPS to work in Contractor Foreman.
+
+NOTE: GPS tracking is only as reliable as the hardware being used. Older devices or devices used underground or in large buildings often have difficulties obtaining GPS signals. This is due to the device being used and not the app.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click on the Save button.
+
+To edit the record, click on the “Modify Time Card” button, which is located right below the history field on the right hand side of the screen.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a Time Card needs to be Deleted, you can do so by clicking on the Action button at the top right, right below the blue banner that goes across the screen.
+
+Steps to Create a Time Card:
+Navigate to Main Menu.
+Click on Time Cards.
+Click on one of the three blue button: Add a New Time Card, Add a New Crew Card, Add a New Crew Sheet on the top right. On this article we will focus on adding a “Time Card”.
+
+Create a New Time Card:
+
+The date/Time & Employee: Will auto populate.
+Project/Location: (Mandatory)
+Cost Code: Select from Drop-down.
+Tags: Select from Drop-down. This is another way to categorize your time cards when running reports.
+Clock In: (Mandatory) Will show as soon as you click on start.
+Counter: Will auto populate.
+Any Injury: (Mandatory) Select one Yes or No (when clocking out). This will create an incident on the Incidents Module
+Clock Out: Will auto populate.
+Internal Note: This note is associated with the entire Time Card.
+Task Note: This note is associated with a change in the Time Card, specifically, with a Project, Cost Code or Project & Cost Code Change.
+Time Card History: This shows all the changes associated with the Time Card, includes break time, clock in and clock out.
+
+New Crew Card:
+Employees: (Mandatory) Employees that are part of your crew as the foreman, lead guy, site manager or superintendent.
+Project/Location: (Mandatory)
+Supervisor: The foreman, lead guy, site manager or superintendent.
+Notes: These notes are associated with the entire Crew Card.
+Update Note: This note is associated with a change in the Time Card, specifically, with a Project, Cost Code or Project & Cost Code Change.
+Clock In, Break, Resume & Clock Out: Will auto populate when click on.
+Tags: Select from Drop-down. This is another way to categorize your time cards when running reports.
+Cost Code: Select from Drop-down.
+New Crew Sheet:
+Work Date / Supervisor: (Mandatory) Will auto populate.
+Project: Select from Drop-down. Recommended to use if all the times to be entered pertain to the same project.
+Any Injuries: (Mandatory)
+Notes:These notes are associated with the entire Crew Card.
+Crew Employees: Just a section that shows the list of employees on the crew sheet.
+Add Me: This is to enter your own time using the Crew Sheet.
+Add New Entry (Employee) You can add as many as you would like.
+Employee: Select from Drop-down.
+Clock In: Click to add Time.
+Clock Out: Click to add Time.
+Total Hours: Can be added without Clocking In or Out.
+Project: Select from Drop-down.
+Cost Code: Select from Drop-down.
+When is Location Tracked
+Contractor Foreman obtains the GPS location when a user is using the app and performs one of the following actions; Clocks In, Clocks Out, Break, Resume, Changes Project, Changes Cost Code. If none of these actions happen for a period of 30 minutes, the location at that point is automatically recorded. Additionally, the time card administrator can load the location map to view the current location of a user. The location is not tracked or retrievable if the user is clocked out or on break. If the user is on break, the Break location is used.
+
+Watch the training tutorial video.
+
+What is the purpose of the Time Cards?
+
+The primary purpose of the time cards in Contractor Foreman is to accurately track and record the working hours of employees, their geolocation and their cost per hour to one or multiple projects.
+
+Time cards ensure that:
+
+Employee hours are documented – Time cards log when employees clock in, take breaks, and clock out, providing a clear record of their work hours.
+
+Project tracking – Time cards link employees’ hours to specific projects and locations, helping to allocate labor costs to the correct project.
+
+Safety monitoring – Time cards also include fields for reporting injuries, helping to keep track of workplace incidents.
+
+GPS verification – When enabled, GPS tracking ensures employees are physically present at the job site during clock-in and clock-out times, adding an extra layer of accountability.
+
+In short, the Time Cards Module helps us to create and manage time cards efficiently, keeping track of the geo-location, time and cost per hour.
+
+In Contractor Foreman, you have the option of turning on or turning off GPS Tracking (See Settings). If turned on, GPS tracking only logs the current location of where an employee clocked in at and clocked out at. It does not track all movement throughout the day, the GPS gets enabled automatically every 20 to 30 minutes. GPS tracking does not work on the Web Panel (Desktop version.) In addition, phone must have GPS turned on for GPS to work in Contractor Foreman.
+
+NOTE: GPS tracking is only as reliable as the hardware being used. Older devices or devices used underground or in large buildings often have difficulties obtaining GPS signals. This is due to the device being used and not the app.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click on the Save button.
+
+To edit the record, click on the “Modify Time Card” button, which is located right below the history field on the right hand side of the screen.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a Time Card needs to be Deleted, you can do so by clicking on the Action button at the top right, right below the blue banner that goes across the screen.
+
+Steps to Create a Time Card:
+
+Navigate to Main Menu.
+
+Click on Time Cards.
+
+Click on one of the three blue button: Add a New Time Card, Add a New Crew Card, Add a New Crew Sheet on the top right. On this article we will focus on adding a “Time Card”.
+
+Create a New Time Card:
+
+The date/Time & Employee: Will auto populate.
+
+Project/Location: (Mandatory)
+
+Cost Code: Select from Drop-down.
+
+Tags: Select from Drop-down. This is another way to categorize your time cards when running reports.
+
+Clock In: (Mandatory) Will show as soon as you click on start.
+
+Counter: Will auto populate.
+
+Any Injury: (Mandatory) Select one Yes or No (when clocking out). This will create an incident on the Incidents Module
+
+Clock Out: Will auto populate.
+
+Internal Note: This note is associated with the entire Time Card.
+
+Task Note: This note is associated with a change in the Time Card, specifically, with a Project, Cost Code or Project & Cost Code Change.
+
+Time Card History: This shows all the changes associated with the Time Card, includes break time, clock in and clock out.
+
+Employees: (Mandatory) Employees that are part of your crew as the foreman, lead guy, site manager or superintendent.
+
+Project/Location: (Mandatory)
+
+Supervisor: The foreman, lead guy, site manager or superintendent.
+
+Notes: These notes are associated with the entire Crew Card.
+
+Update Note: This note is associated with a change in the Time Card, specifically, with a Project, Cost Code or Project & Cost Code Change.
+
+Clock In, Break, Resume & Clock Out: Will auto populate when click on.
+
+Tags: Select from Drop-down. This is another way to categorize your time cards when running reports.
+
+Cost Code: Select from Drop-down.
+
+Work Date / Supervisor: (Mandatory) Will auto populate.
+
+Project: Select from Drop-down. Recommended to use if all the times to be entered pertain to the same project.
+
+Any Injuries: (Mandatory)
+
+Notes:These notes are associated with the entire Crew Card.
+
+Crew Employees: Just a section that shows the list of employees on the crew sheet.
+
+Add Me: This is to enter your own time using the Crew Sheet.
+
+Add New Entry (Employee) You can add as many as you would like.
+
+Employee: Select from Drop-down.
+
+Clock In: Click to add Time.
+
+Clock Out: Click to add Time.
+
+Total Hours: Can be added without Clocking In or Out.
+
+Project: Select from Drop-down.
+
+Cost Code: Select from Drop-down.
+
+When is Location Tracked
+
+Contractor Foreman obtains the GPS location when a user is using the app and performs one of the following actions; Clocks In, Clocks Out, Break, Resume, Changes Project, Changes Cost Code. If none of these actions happen for a period of 30 minutes, the location at that point is automatically recorded. Additionally, the time card administrator can load the location map to view the current location of a user. The location is not tracked or retrievable if the user is clocked out or on break. If the user is on break, the Break location is used.
+
+Watch the training tutorial video.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

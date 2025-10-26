@@ -1,0 +1,99 @@
+Title: How do I send a Bid Notification or Request to bid from the Estimate? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-send-a-bid-notification-or-request-to-bid-from-the-estimate/
+Module: Main
+================================================================================
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+< All Topics
+Main Estimates How do I send a Bid Notification or Request to bid from the Estimate?
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+< All Topics
+Main Estimates How do I send a Bid Notification or Request to bid from the Estimate?
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+< All Topics
+Main Estimates How do I send a Bid Notification or Request to bid from the Estimate?
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+
+Main Estimates How do I send a Bid Notification or Request to bid from the Estimate?
+
+Main Estimates How do I send a Bid Notification or Request to bid from the Estimate?
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+
+How do I send a Bid Notification or Request to bid from the Estimate?
+
+To send a Bid Notification, go to the Estimates Module and choose the Estimate with the Bid Package, which you want to work on and send the notification to your potential Vendors or Subcontractors.
+
+Once you have opened the Estimate, go to the Bid Tab and make sure the desired Bid Package is in Final or Submitted status/stage.
+
+Expand the bid package of your preference and then you will see a bunch of columns. The far on the right is total, and next to each total amount you will see an “envelope icon” click on it to send the Bid Request to your bidders (Vendors or Subcontractors). After you click the envelope icon, it will ask you to confirm if you want to proceed, and once you have confirmed the table will be updated with the Date Sent and the Invited column as shown below.
+
+Watch this video for the full training in Bid Packages
+
+To send a Bid Notification, go to the Estimates Module and choose the Estimate with the Bid Package, which you want to work on and send the notification to your potential Vendors or Subcontractors.
+
+Once you have opened the Estimate, go to the Bid Tab and make sure the desired Bid Package is in Final or Submitted status/stage.
+
+Expand the bid package of your preference and then you will see a bunch of columns. The far on the right is total, and next to each total amount you will see an “envelope icon” click on it to send the Bid Request to your bidders (Vendors or Subcontractors). After you click the envelope icon, it will ask you to confirm if you want to proceed, and once you have confirmed the table will be updated with the Date Sent and the Invited column as shown below.
+
+Watch this video for the full training in Bid Packages
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

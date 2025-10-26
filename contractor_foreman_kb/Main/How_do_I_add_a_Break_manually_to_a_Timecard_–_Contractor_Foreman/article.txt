@@ -1,0 +1,125 @@
+Title: How do I add a Break manually to a Timecard? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-a-break-manually-to-a-timecard/
+Module: Main
+================================================================================
+
+How do I add a Break manually to a Timecard?
+< All Topics
+Main Time Cards How do I add a Break manually to a Timecard?
+
+How do I add a Break manually to a Timecard?
+< All Topics
+Main Time Cards How do I add a Break manually to a Timecard?
+
+How do I add a Break manually to a Timecard?
+< All Topics
+Main Time Cards How do I add a Break manually to a Timecard?
+
+How do I add a Break manually to a Timecard?
+
+How do I add a Break manually to a Timecard?
+
+Main Time Cards How do I add a Break manually to a Timecard?
+
+Main Time Cards How do I add a Break manually to a Timecard?
+
+How do I add a Break manually to a Timecard?
+
+How do I add a Break manually to a Timecard?
+
+How do I add a Break manually to a Timecard?
+
+Go to the Time Cards Module and pick the date of the time card to which you would like to add manually a break from the calendar. Once you have selected the time card, click on the “Modify Time Card” button.
+
+Once you click on the “Modify Time Card” button, you will see another tab in the “History” section of the Time Card. The next step is to click on the “Add Missed Entry”, then make sure the “Add a Missed Break” is selected and add the Start Date/ Time and the End Date/Time. Click on the blue “Add Entry” button to save.
+
+ 
+
+How do I extend a Time Card?
+
+The process is very similar to the one explained above, the only difference is that instead of adding a “Missed Entry” we will hover our cursor to the top of the clock out entry to get the “edit” button as shown below.
+
+One you have clicked on the edit button a new pop-up window will show up. Make sure you revise the clock out time to the desired one and click on the blue button Modify.
+
+Go to the Time Cards Module and pick the date of the time card to which you would like to add manually a break from the calendar. Once you have selected the time card, click on the “Modify Time Card” button.
+
+Once you click on the “Modify Time Card” button, you will see another tab in the “History” section of the Time Card. The next step is to click on the “Add Missed Entry”, then make sure the “Add a Missed Break” is selected and add the Start Date/ Time and the End Date/Time. Click on the blue “Add Entry” button to save.
+
+How do I extend a Time Card?
+
+The process is very similar to the one explained above, the only difference is that instead of adding a “Missed Entry” we will hover our cursor to the top of the clock out entry to get the “edit” button as shown below.
+
+One you have clicked on the edit button a new pop-up window will show up. Make sure you revise the clock out time to the desired one and click on the blue button Modify.
+
+Was this article helpful?
+    
+Tags:
+edit time cards
+edit timecards
+Extend the time card
+Extend working hours
+Modify timecards
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+edit time cards
+edit timecards
+Extend the time card
+Extend working hours
+Modify timecards
+
+Extend the time card
+
+Extend working hours
+
+Modify timecards
+

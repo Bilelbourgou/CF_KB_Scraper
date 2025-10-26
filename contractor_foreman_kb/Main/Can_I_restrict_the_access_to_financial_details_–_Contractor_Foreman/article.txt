@@ -1,0 +1,108 @@
+Title: Can I restrict the access to financial details? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-i-restrict-the-access-to-financial-details/
+Module: Main
+================================================================================
+
+Can I restrict the access to financial details?
+< All Topics
+Main Projects Can I restrict the access to financial details?
+
+Can I restrict the access to financial details?
+< All Topics
+Main Projects Can I restrict the access to financial details?
+
+Can I restrict the access to financial details?
+< All Topics
+Main Projects Can I restrict the access to financial details?
+
+Can I restrict the access to financial details?
+
+Can I restrict the access to financial details?
+
+Main Projects Can I restrict the access to financial details?
+
+Main Projects Can I restrict the access to financial details?
+
+Can I restrict the access to financial details?
+
+Can I restrict the access to financial details?
+
+Can I restrict the access to financial details?
+
+In Contractor Foreman you can restrict the access to the Financial Details of the Project to your employees simply by making sure that the Role assigned to them does not have access to the Financials of the Project.
+
+The first thing we will do is to confirm the Role that our employee has. Go to the Directory Module, open the employee’s profile and confirm their role.
+
+In our example Charles Smith has the “Office Support” role, now it is time to make sure that he does not have access to the Financials in the Projects Module. It is time to go to the System Settings, Roles, and open the”Office Support” role. Please remember that this is the example, you can do this with any other role.
+
+Click on the edit button for the role you want to open and scroll down to the Projects Section. Once there, make sure that they have no access to “Financial (Tab)”, “Reports (Tab)”, “Project Balance Remaining (Field)” and “Project Budget Amount (Field)”. By doing this, you will restrict the access to the financial details of your project to your employees with the assigned role. Do not forget to click on the blue Save Button.
+
+Just to confirm that this change in my settings work, let’s now look at how my employee will see any of the projects.
+
+Notice that Charles cannot see the Project Summary, has not access to the Financials Tab and no access to the Reports Tab.
+
+In Contractor Foreman you can restrict the access to the Financial Details of the Project to your employees simply by making sure that the Role assigned to them does not have access to the Financials of the Project.
+
+The first thing we will do is to confirm the Role that our employee has. Go to the Directory Module, open the employee’s profile and confirm their role.
+
+In our example Charles Smith has the “Office Support” role, now it is time to make sure that he does not have access to the Financials in the Projects Module. It is time to go to the System Settings, Roles, and open the”Office Support” role. Please remember that this is the example, you can do this with any other role.
+
+Click on the edit button for the role you want to open and scroll down to the Projects Section. Once there, make sure that they have no access to “Financial (Tab)”, “Reports (Tab)”, “Project Balance Remaining (Field)” and “Project Budget Amount (Field)”. By doing this, you will restrict the access to the financial details of your project to your employees with the assigned role. Do not forget to click on the blue Save Button.
+
+Just to confirm that this change in my settings work, let’s now look at how my employee will see any of the projects.
+
+Notice that Charles cannot see the Project Summary, has not access to the Financials Tab and no access to the Reports Tab.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.7 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						33%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

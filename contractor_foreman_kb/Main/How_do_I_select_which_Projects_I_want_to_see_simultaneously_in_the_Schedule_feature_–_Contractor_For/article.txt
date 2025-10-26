@@ -1,0 +1,104 @@
+Title: How do I select which Projects I want to see simultaneously in the Schedule feature? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-select-which-projects-i-want-to-see-simultaneously-in-the-schedule-feature/
+Module: Main
+================================================================================
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+< All Topics
+Main Schedule How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+< All Topics
+Main Schedule How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+< All Topics
+Main Schedule How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+Main Schedule How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+Main Schedule How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+How do I select which Projects I want to see simultaneously in the Schedule feature?
+
+The Schedule Module in Contractor Foreman allows you to view and manage multiple projects at the same time. This feature is particularly useful when coordinating schedules across different projects, ensuring efficient resource allocation, and avoiding conflicts.
+
+To view multiple projects simultaneously, navigate to the Schedule Module from the Main Menu.
+
+Click on the “Select Project” button at the top of the Schedule interface.
+
+A list of all available projects will appear. Select the projects you want to display and click Save to confirm your selection. Once selected, the Gantt Chart will display the tasks and schedules for all the chosen projects.
+
+By using the multi-project selection feature in the Schedule Module, you can ensure that all your projects are well-organized and running smoothly.
+
+The Schedule Module in Contractor Foreman allows you to view and manage multiple projects at the same time. This feature is particularly useful when coordinating schedules across different projects, ensuring efficient resource allocation, and avoiding conflicts.
+
+To view multiple projects simultaneously, navigate to the Schedule Module from the Main Menu.
+
+Click on the “Select Project” button at the top of the Schedule interface.
+
+A list of all available projects will appear. Select the projects you want to display and click Save to confirm your selection. Once selected, the Gantt Chart will display the tasks and schedules for all the chosen projects.
+
+By using the multi-project selection feature in the Schedule Module, you can ensure that all your projects are well-organized and running smoothly.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

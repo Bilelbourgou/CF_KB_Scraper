@@ -1,0 +1,207 @@
+Title: How do Time Cards transfer to QuickBooks from Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-time-cards-transfer-to-quickbooks-online-from-contractor-foreman/
+Module: Main
+================================================================================
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+Main Contractor Foreman & QuickBooks How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+Main Contractor Foreman & QuickBooks How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+How do Time Cards transfer to QuickBooks from Contractor Foreman
+
+Introduction:
+Time tracking is a key part of labor cost management in any construction project. When using Contractor Foreman in conjunction with QuickBooks, it’s important to understand how time cards are transferred between the systems. This article explains how time cards created in Contractor Foreman flow into QuickBooks, which fields are transferred, and what limitations exist.
+
+One-Way Sync: Contractor Foreman to QuickBooks
+
+Time cards created in Contractor Foreman are pushed directly to QuickBooks. However, it’s important to note that this is a one-way sync — time entries do not transfer from QuickBooks back to Contractor Foreman.
+
+What Triggers the Sync?
+
+Any of the following time tracking methods in Contractor Foreman will initiate the sync to QuickBooks automatically:
+
+Time Card (individual entry)
+
+Crew Card
+
+Crew Sheet
+
+As soon as an entry is saved in Contractor Foreman, the data is sent to QuickBooks.
+
+What Data is Transferred to QuickBooks?
+
+The following fields are included in the sync:
+
+Start Date – The date the time was worked
+
+Name – The employee’s name
+
+Duration – Total hours worked
+
+Subcustomer – The associated Project in Contractor Foreman, mapped as a Subcustomer in QuickBooks
+
+Service – The Child Code from Contractor Foreman, matched to the appropriate Service Item in QuickBooks
+
+This provides accurate and detailed job costing in QuickBooks, directly linked to the hours worked and project assignments in Contractor Foreman.
+
+Simple, Straightforward Workflow
+
+Using time cards in Contractor Foreman is:
+
+Fast – Entries sync automatically upon creation
+
+Accurate – Includes detailed job and cost coding
+
+Efficient – Reduces manual entry and error
+
+Easy to manage – No need to re-enter data in QuickBooks
+
+Important Note: No Two-Way Sync
+
+Currently, QuickBooks does not send time entries back to Contractor Foreman. All time card creation and edits should be done within Contractor Foreman to ensure accuracy and consistency in your data.
+
+Introduction:
+Time tracking is a key part of labor cost management in any construction project. When using Contractor Foreman in conjunction with QuickBooks, it’s important to understand how time cards are transferred between the systems. This article explains how time cards created in Contractor Foreman flow into QuickBooks, which fields are transferred, and what limitations exist.
+
+One-Way Sync: Contractor Foreman to QuickBooks
+
+Time cards created in Contractor Foreman are pushed directly to QuickBooks. However, it’s important to note that this is a one-way sync — time entries do not transfer from QuickBooks back to Contractor Foreman.
+
+What Triggers the Sync?
+
+Any of the following time tracking methods in Contractor Foreman will initiate the sync to QuickBooks automatically:
+
+Time Card (individual entry)
+
+Time Card (individual entry)
+
+As soon as an entry is saved in Contractor Foreman, the data is sent to QuickBooks.
+
+What Data is Transferred to QuickBooks?
+
+The following fields are included in the sync:
+
+Start Date – The date the time was worked
+
+Start Date – The date the time was worked
+
+Name – The employee’s name
+
+Name – The employee’s name
+
+Duration – Total hours worked
+
+Duration – Total hours worked
+
+Subcustomer – The associated Project in Contractor Foreman, mapped as a Subcustomer in QuickBooks
+
+Subcustomer – The associated Project in Contractor Foreman, mapped as a Subcustomer in QuickBooks
+
+Service – The Child Code from Contractor Foreman, matched to the appropriate Service Item in QuickBooks
+
+Service – The Child Code from Contractor Foreman, matched to the appropriate Service Item in QuickBooks
+
+This provides accurate and detailed job costing in QuickBooks, directly linked to the hours worked and project assignments in Contractor Foreman.
+
+Simple, Straightforward Workflow
+
+Using time cards in Contractor Foreman is:
+
+Fast – Entries sync automatically upon creation
+
+Fast – Entries sync automatically upon creation
+
+Accurate – Includes detailed job and cost coding
+
+Accurate – Includes detailed job and cost coding
+
+Efficient – Reduces manual entry and error
+
+Efficient – Reduces manual entry and error
+
+Easy to manage – No need to re-enter data in QuickBooks
+
+Easy to manage – No need to re-enter data in QuickBooks
+
+Important Note: No Two-Way Sync
+
+Currently, QuickBooks does not send time entries back to Contractor Foreman. All time card creation and edits should be done within Contractor Foreman to ensure accuracy and consistency in your data.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

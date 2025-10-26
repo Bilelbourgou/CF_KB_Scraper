@@ -1,0 +1,149 @@
+Title: Basics of Payments – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basics-of-payments/
+Module: Main
+================================================================================
+
+Basics of Payments
+< All Topics
+Main Payments Basics of Payments
+
+Basics of Payments
+< All Topics
+Main Payments Basics of Payments
+
+Basics of Payments
+< All Topics
+Main Payments Basics of Payments
+
+Basics of Payments
+
+Basics of Payments
+
+Main Payments Basics of Payments
+
+Main Payments Basics of Payments
+
+Basics of Payments
+
+Basics of Payments
+
+Basics of Payments
+
+Purpose:
+
+To Create a Payment (Invoice).
+
+Background:
+
+In Contractor Foreman you can post payment to later be imported into QuickBooks as an Excel import. There must be an Invoice already created in Contractor Foreman in order to use Payments.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click the blue Submit button.
+
+To edit the record, click the green pencil icon in the upper right corner.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a Payment needs to be Deleted, you can do so by clicking on the Action button at the bottom of the page on the right.
+
+Steps to Create a New Payment (Invoice):
+Navigate to Main Menu.
+Click on Payment (Invoice).
+Click on blue button Create a New Payment on the left.
+Enter the following information:
+Payment Date: (Mandatory)
+Invoice #: (Mandatory)
+Amount/Payment Type: (Mandatory)
+Payment Notes:
+Approval Status: (Mandatory)
+
+To Create a Payment (Invoice).
+
+In Contractor Foreman you can post payment to later be imported into QuickBooks as an Excel import. There must be an Invoice already created in Contractor Foreman in order to use Payments.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click the blue Submit button.
+
+To edit the record, click the green pencil icon in the upper right corner.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a Payment needs to be Deleted, you can do so by clicking on the Action button at the bottom of the page on the right.
+
+Steps to Create a New Payment (Invoice):
+
+Navigate to Main Menu.
+
+Click on Payment (Invoice).
+
+Click on blue button Create a New Payment on the left.
+
+Enter the following information:
+
+Payment Date: (Mandatory)
+
+Invoice #: (Mandatory)
+
+Amount/Payment Type: (Mandatory)
+
+Approval Status: (Mandatory)
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.5 out of 5 stars
+			5 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						40%
+					 					
+						3 Stars
+						 							
+						
+						20%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						40%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,152 @@
+Title: How do I add equipment so I can use the equipment log? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-equipment-so-i-can-use-the-equipment-log/
+Module: Main
+================================================================================
+
+How do I add equipment so I can use the equipment log?
+< All Topics
+Main Equipment Logs How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+< All Topics
+Main Equipment Logs How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+< All Topics
+Main Equipment Logs How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+
+Main Equipment Logs How do I add equipment so I can use the equipment log?
+
+Main Equipment Logs How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+
+How do I add equipment so I can use the equipment log?
+
+This module helps you keep track of all your equipment. It can record hours, oil changes, maintenance requirements, and inspections.
+
+Important Note on Job Costing:
+While Equipment Logs track usage and maintenance, they are not used for recording equipment costs. In Contractor Foreman, equipment cost must be recorded in the Daily Log, where usage hours are multiplied by the hourly rate set in the Cost Items Database. This ensures project job costing reports are accurate.
+
+Before Creating an Equipment Log
+
+You first need to add the equipment to the Cost Items Database. To do this:
+
+Menu > Cost Items Database > Equipment Tab > Select Options for Equipment Items >
+
+(To Add Manually) select Add Equipment
+
+(To Import) select View Import Template (download this template, add equipment data, then select Upload & Preview CSV).
+
+Make sure to set the hourly rate for each piece of equipment in the Cost Items Database, as this rate is required for cost calculations in the Daily Log.
+
+Creating a New Equipment Log
+
+Once equipment has been added in the Cost Items Database, you can create a new Equipment Log for usage or maintenance tracking:
+
+Menu > Equipment Logs > Create New Log > Add information as needed (attachments optional) > Submit.
+
+Note:
+
+On the mobile app, the Add Attachment button appears as a camera icon.
+
+Usage entered in the Equipment Log does not assign cost to the project. For job costing, always enter usage hours in the Daily Log.
+
+How do I add equipment so I can use the equipment log?
+
+This module helps you keep track of all your equipment. It can record hours, oil changes, maintenance requirements, and inspections.
+
+Important Note on Job Costing:
+While Equipment Logs track usage and maintenance, they are not used for recording equipment costs. In Contractor Foreman, equipment cost must be recorded in the Daily Log, where usage hours are multiplied by the hourly rate set in the Cost Items Database. This ensures project job costing reports are accurate.
+
+Before Creating an Equipment Log
+
+You first need to add the equipment to the Cost Items Database. To do this:
+
+Menu > Cost Items Database > Equipment Tab > Select Options for Equipment Items >
+
+(To Add Manually) select Add Equipment
+
+(To Add Manually) select Add Equipment
+
+(To Import) select View Import Template (download this template, add equipment data, then select Upload & Preview CSV).
+
+(To Import) select View Import Template (download this template, add equipment data, then select Upload & Preview CSV).
+
+Make sure to set the hourly rate for each piece of equipment in the Cost Items Database, as this rate is required for cost calculations in the Daily Log.
+
+Creating a New Equipment Log
+
+Once equipment has been added in the Cost Items Database, you can create a new Equipment Log for usage or maintenance tracking:
+
+Menu > Equipment Logs > Create New Log > Add information as needed (attachments optional) > Submit.
+
+On the mobile app, the Add Attachment button appears as a camera icon.
+
+On the mobile app, the Add Attachment button appears as a camera icon.
+
+Usage entered in the Equipment Log does not assign cost to the project. For job costing, always enter usage hours in the Daily Log.
+
+Usage entered in the Equipment Log does not assign cost to the project. For job costing, always enter usage hours in the Daily Log.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

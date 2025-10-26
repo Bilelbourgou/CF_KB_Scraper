@@ -1,0 +1,156 @@
+Title: How to bypass the time clock feature and just enter total hours? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-bypass-the-time-clock-feature-and-just-enter-total-hours/
+Module: Main
+================================================================================
+
+How to bypass the time clock feature and just enter total hours?
+< All Topics
+Main Time Cards How to bypass the time clock feature and just enter total hours?
+
+How to bypass the time clock feature and just enter total hours?
+< All Topics
+Main Time Cards How to bypass the time clock feature and just enter total hours?
+
+How to bypass the time clock feature and just enter total hours?
+< All Topics
+Main Time Cards How to bypass the time clock feature and just enter total hours?
+
+How to bypass the time clock feature and just enter total hours?
+
+How to bypass the time clock feature and just enter total hours?
+
+Main Time Cards How to bypass the time clock feature and just enter total hours?
+
+Main Time Cards How to bypass the time clock feature and just enter total hours?
+
+How to bypass the time clock feature and just enter total hours?
+
+How to bypass the time clock feature and just enter total hours?
+
+How to bypass the time clock feature and just enter total hours?
+
+For this purpose, the best option would be the Crew Sheet as it enables you to do exactly that. Go to the Time Cards Module and click on the button “Plus Crew Sheet”
+
+Once there, you can also add as many employees as you like & set them to different Projects & Cost Codes.
+
+ 
+
+Work Date / Supervisor: (Mandatory) Will auto populate.
+Project: Select from Drop-down. Recommended to use if all the times to be entered pertain to the same project.
+Any Injuries: (Mandatory)
+Notes:These notes are associated with the entire Crew Card.
+Crew Employees: Just a section that shows the list of employees on the crew sheet.
+Add Me: This is to enter your own time using the Crew Sheet.
+Add New Entry (Employee) You can add as many as you would like.
+Employee: Select from Drop-down.
+Clock In: Click to add Time.
+Clock Out: Click to add Time.
+Total Hours: Can be added without Clocking In or Out.
+Project: Select from Drop-down.
+Cost Code: Select from Drop-down.
+
+Using this option, there is no way to know the geo location of your employees, since we will be entering manually their hours worked on site or on one specific activity or task (cost codes).
+
+Watch the training tutorial video.
+
+Read the full article on Time Cards.
+
+For this purpose, the best option would be the Crew Sheet as it enables you to do exactly that. Go to the Time Cards Module and click on the button “Plus Crew Sheet”
+
+Once there, you can also add as many employees as you like & set them to different Projects & Cost Codes.
+
+Work Date / Supervisor: (Mandatory) Will auto populate.
+
+Project: Select from Drop-down. Recommended to use if all the times to be entered pertain to the same project.
+
+Any Injuries: (Mandatory)
+
+Notes:These notes are associated with the entire Crew Card.
+
+Crew Employees: Just a section that shows the list of employees on the crew sheet.
+
+Add Me: This is to enter your own time using the Crew Sheet.
+
+Add New Entry (Employee) You can add as many as you would like.
+
+Employee: Select from Drop-down.
+
+Clock In: Click to add Time.
+
+Clock Out: Click to add Time.
+
+Total Hours: Can be added without Clocking In or Out.
+
+Project: Select from Drop-down.
+
+Cost Code: Select from Drop-down.
+
+Using this option, there is no way to know the geo location of your employees, since we will be entering manually their hours worked on site or on one specific activity or task (cost codes).
+
+Watch the training tutorial video.
+
+Read the full article on Time Cards.
+
+Was this article helpful?
+    
+Tags:
+Bypass clock in
+Manual Entry Time
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.8 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						33%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Bypass clock in
+Manual Entry Time
+
+Manual Entry Time
+

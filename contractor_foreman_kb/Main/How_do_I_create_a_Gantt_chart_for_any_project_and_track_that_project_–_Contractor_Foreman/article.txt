@@ -1,0 +1,177 @@
+Title: How do I create a Gantt chart for any project and track that project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-create-a-gantt-chart-for-any-project-and-track-that-project/
+Module: Main
+================================================================================
+
+How do I create a Gantt chart for any project and track that project?
+< All Topics
+Main Schedule How do I create a Gantt chart for any project and track that project?
+
+How do I create a Gantt chart for any project and track that project?
+< All Topics
+Main Schedule How do I create a Gantt chart for any project and track that project?
+
+How do I create a Gantt chart for any project and track that project?
+< All Topics
+Main Schedule How do I create a Gantt chart for any project and track that project?
+
+How do I create a Gantt chart for any project and track that project?
+
+How do I create a Gantt chart for any project and track that project?
+
+Main Schedule How do I create a Gantt chart for any project and track that project?
+
+Main Schedule How do I create a Gantt chart for any project and track that project?
+
+How do I create a Gantt chart for any project and track that project?
+
+How do I create a Gantt chart for any project and track that project?
+
+How do I create a Gantt chart for any project and track that project?
+
+There are two ways to create a Gantt chart for a project, which are: creating a Gantt chart from the approved estimate or creating a Gantt chart manually.
+
+Creating a Gantt chart from the Approved Estimate
+
+If the Estimate status gets updated to “Approved” manually, you’ll get the option to create a schedule from your Approved Estimate line items. If you choose that option, all of your Estimate line items will be converted into tasks on the Gantt chart of the Project.
+
+Video Player
+00:00
+01:26
+
+ 
+
+However, if the Estimate was approved online by the customer, a Gantt chart will not be created automatically from the Approved Estimate and you will not get the option to create a schedule from the Approved Estimate. Nevertheless, you can move your Estimate status back to “Estimating”, and move it back to “Approved” to get the option to create a schedule from the Approved Estimate. The below video, will show you an Estimate that has been approved and its Project, which originally does not have a Gantt Chart, then the Estimate status will be changed from “Approved” to “Estimating” and back to “Approved”, in order to have the option to generate the Gantt Chart.
+
+Video Player
+00:00
+02:08
+Creating a Gantt chart manually for a Project
+
+Once you have a project created, go to the Schedule module and select that Project from the Project list using the “Projects” button on the top left of the Gantt chart.
+
+Once you select your new project and click Save, a popup window will appear asking for a Start Date and an End Date for your project. The date period you enter will be considered as the project duration to create the Gantt chart. Once you enter a date period and proceed, a Gantt chart will be created with a single task with the time period you’ve entered as the project duration. Don’t worry! you can always customize your project’s start date, end date, and duration on the Gantt chart.
+
+ 
+
+Video Player
+00:00
+01:02
+
+ 
+
+ 
+
+ 
+
+How to create tasks and Subtasks on a Gantt chart?
+
+You can create new tasks for the project by clicking the + icon in front of the project name.
+
+You can enter the task name, and a description and assign the task to contractors and/or employees. You can also update the progress of the task, assign a color, and set the scheduled/planned date and duration from this window. And finally, click Save to add your task to the Gantt chart.
+You can also create sub-tasks under your main tasks by clicking the + icon in front of the main task and entering details as same as above.
+
+ 
+
+Video Player
+00:00
+01:57
+
+There are two ways to create a Gantt chart for a project, which are: creating a Gantt chart from the approved estimate or creating a Gantt chart manually.
+
+Creating a Gantt chart from the Approved Estimate
+
+If the Estimate status gets updated to “Approved” manually, you’ll get the option to create a schedule from your Approved Estimate line items. If you choose that option, all of your Estimate line items will be converted into tasks on the Gantt chart of the Project.
+
+Video Player
+00:00
+01:26
+
+Use Up/Down Arrow keys to increase or decrease volume.
+
+However, if the Estimate was approved online by the customer, a Gantt chart will not be created automatically from the Approved Estimate and you will not get the option to create a schedule from the Approved Estimate. Nevertheless, you can move your Estimate status back to “Estimating”, and move it back to “Approved” to get the option to create a schedule from the Approved Estimate. The below video, will show you an Estimate that has been approved and its Project, which originally does not have a Gantt Chart, then the Estimate status will be changed from “Approved” to “Estimating” and back to “Approved”, in order to have the option to generate the Gantt Chart.
+
+Video Player
+00:00
+02:08
+
+Use Up/Down Arrow keys to increase or decrease volume.
+
+Creating a Gantt chart manually for a Project
+
+Once you have a project created, go to the Schedule module and select that Project from the Project list using the “Projects” button on the top left of the Gantt chart.
+
+Once you select your new project and click Save, a popup window will appear asking for a Start Date and an End Date for your project. The date period you enter will be considered as the project duration to create the Gantt chart. Once you enter a date period and proceed, a Gantt chart will be created with a single task with the time period you’ve entered as the project duration. Don’t worry! you can always customize your project’s start date, end date, and duration on the Gantt chart.
+
+Video Player
+00:00
+01:02
+
+Use Up/Down Arrow keys to increase or decrease volume.
+
+How to create tasks and Subtasks on a Gantt chart?
+
+You can create new tasks for the project by clicking the + icon in front of the project name.
+
+You can enter the task name, and a description and assign the task to contractors and/or employees. You can also update the progress of the task, assign a color, and set the scheduled/planned date and duration from this window. And finally, click Save to add your task to the Gantt chart.
+You can also create sub-tasks under your main tasks by clicking the + icon in front of the main task and entering details as same as above.
+
+Video Player
+00:00
+01:57
+
+Use Up/Down Arrow keys to increase or decrease volume.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.8 out of 5 stars
+			14 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						7%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						93%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

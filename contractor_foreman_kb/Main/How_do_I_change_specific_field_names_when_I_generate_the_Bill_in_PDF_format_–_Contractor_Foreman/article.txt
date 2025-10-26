@@ -1,0 +1,143 @@
+Title: How do I change specific field names when I generate the Bill in PDF format? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-change-specific-field-names-when-i-generate-the-bill-in-pdf-format/
+Module: Main
+================================================================================
+
+How do I change specific field names when I generate the Bill in PDF format?
+< All Topics
+Main Bills How do I change specific field names when I generate the Bill in PDF format?
+
+How do I change specific field names when I generate the Bill in PDF format?
+< All Topics
+Main Bills How do I change specific field names when I generate the Bill in PDF format?
+
+How do I change specific field names when I generate the Bill in PDF format?
+< All Topics
+Main Bills How do I change specific field names when I generate the Bill in PDF format?
+
+How do I change specific field names when I generate the Bill in PDF format?
+
+How do I change specific field names when I generate the Bill in PDF format?
+
+Main Bills How do I change specific field names when I generate the Bill in PDF format?
+
+Main Bills How do I change specific field names when I generate the Bill in PDF format?
+
+How do I change specific field names when I generate the Bill in PDF format?
+
+How do I change specific field names when I generate the Bill in PDF format?
+
+How do I change specific field names when I generate the Bill in PDF format?
+
+When working with Bills in Contractor Foreman, you may want to customize how information is displayed in the PDF format. While the templates are not fully customizable, you do have control over several display options and layout settings through the Templates settings. Here’s how you can make these adjustments safely and effectively.
+
+Navigate to Template Settings
+
+To begin, go to the Main Menu and go to Settings. Within Settings, look for and select Templates. This is where all document formats—such as Invoices, Estimates, Change Orders, and Bills—are stored and managed.
+
+Select the “Bills” Template Type
+
+Once inside the Templates settings, use the drop-down menu in the top-right corner to select Bills. This filters the templates so you’re only working with those that relate specifically to Bills.
+
+Choose Template
+
+Select the Bill template that you’d like to modify. Before making any changes, it is strongly recommended to click the Copy icon (which looks like two stacked sheets of paper). This creates a duplicate version of the template.
+
+Why copy first?
+
+Making changes to the copied version ensures that your original template remains untouched. If something goes wrong during editing, you’ll always have the original template to fall back on.
+
+Edit the Copied Template
+
+Click on the edit button (green pencil) of the copied version of the template to start editing it. You will see a series of options that allow you to:
+
+Turn sections on or off (e.g., vendor address, item descriptions, totals).
+Rearrange sections by moving them up or down. Use 3 horizontal lines of the sections and items to rearrange them.
+
+While full field customization (like renaming field and section names) may not be possible, these adjustments still allow you to create a clean, professional layout that fits your specific documentation needs.
+
+Set as Default: Once you’re happy with the layout and settings, you can set your new template as the default for future bills.
+
+Customizing the PDF output of a Bill in Contractor Foreman allows you to tailor documentation to meet your company’s needs and maintain consistency across projects. Although not every field name can be changed directly, the Template Editor offers the flexibility to turn sections on or off, reorder content, and choose what details are shown.
+
+When working with Bills in Contractor Foreman, you may want to customize how information is displayed in the PDF format. While the templates are not fully customizable, you do have control over several display options and layout settings through the Templates settings. Here’s how you can make these adjustments safely and effectively.
+
+Navigate to Template Settings
+
+To begin, go to the Main Menu and go to Settings. Within Settings, look for and select Templates. This is where all document formats—such as Invoices, Estimates, Change Orders, and Bills—are stored and managed.
+
+Select the “Bills” Template Type
+
+Once inside the Templates settings, use the drop-down menu in the top-right corner to select Bills. This filters the templates so you’re only working with those that relate specifically to Bills.
+
+Select the Bill template that you’d like to modify. Before making any changes, it is strongly recommended to click the Copy icon (which looks like two stacked sheets of paper). This creates a duplicate version of the template.
+
+Making changes to the copied version ensures that your original template remains untouched. If something goes wrong during editing, you’ll always have the original template to fall back on.
+
+Edit the Copied Template
+
+Click on the edit button (green pencil) of the copied version of the template to start editing it. You will see a series of options that allow you to:
+
+Turn sections on or off (e.g., vendor address, item descriptions, totals).
+
+Rearrange sections by moving them up or down. Use 3 horizontal lines of the sections and items to rearrange them.
+
+While full field customization (like renaming field and section names) may not be possible, these adjustments still allow you to create a clean, professional layout that fits your specific documentation needs.
+
+Set as Default: Once you’re happy with the layout and settings, you can set your new template as the default for future bills.
+
+Customizing the PDF output of a Bill in Contractor Foreman allows you to tailor documentation to meet your company’s needs and maintain consistency across projects. Although not every field name can be changed directly, the Template Editor offers the flexibility to turn sections on or off, reorder content, and choose what details are shown.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,124 @@
+Title: How do I document task completion on the Schedule? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-document-task-completion-on-the-schedule/
+Module: Main
+================================================================================
+
+How do I document task completion on the Schedule?
+< All Topics
+Main Schedule How do I document task completion on the Schedule?
+
+How do I document task completion on the Schedule?
+< All Topics
+Main Schedule How do I document task completion on the Schedule?
+
+How do I document task completion on the Schedule?
+< All Topics
+Main Schedule How do I document task completion on the Schedule?
+
+How do I document task completion on the Schedule?
+
+How do I document task completion on the Schedule?
+
+Main Schedule How do I document task completion on the Schedule?
+
+Main Schedule How do I document task completion on the Schedule?
+
+How do I document task completion on the Schedule?
+
+How do I document task completion on the Schedule?
+
+How do I document task completion on the Schedule?
+
+Tracking task completion in the Schedule Module of Contractor Foreman is essential for monitoring project progress. You can update task progress in two ways: by manually entering a percentage in the task details or by adjusting progress directly on the Gantt chart.
+
+1. Updating Task Progress from the Task Details
+
+Open the Schedule Module from the Main Menu. Locate the task you want to update.
+
+Double-click on the task name or task bar to open the task details. Find the “Progress” dropdown field.
+
+Enter the percentage of completion manually or select from the provided list. Click Save to apply the update.
+
+This method allows you to record the completion percentage for each task precisely.
+
+2. Updating Task Progress from the Gantt Chart
+
+Open the Schedule Module and select your project. Place your mouse cursor over the task bar in the Gantt chart. Locate the small triangle at the start of the progress bar.
+
+Click and drag the triangle to update the task’s percentage completion. also update the progress as manually updating, making it easier to see how a task is advancing in real-time.
+
+By keeping task progress up to date, you can improve project visibility, identify potential delays, and ensure all stakeholders are informed.
+
+Tracking task completion in the Schedule Module of Contractor Foreman is essential for monitoring project progress. You can update task progress in two ways: by manually entering a percentage in the task details or by adjusting progress directly on the Gantt chart.
+
+1. Updating Task Progress from the Task Details
+
+Open the Schedule Module from the Main Menu. Locate the task you want to update.
+
+Double-click on the task name or task bar to open the task details. Find the “Progress” dropdown field.
+
+Enter the percentage of completion manually or select from the provided list. Click Save to apply the update.
+
+This method allows you to record the completion percentage for each task precisely.
+
+2. Updating Task Progress from the Gantt Chart
+
+Open the Schedule Module and select your project. Place your mouse cursor over the task bar in the Gantt chart. Locate the small triangle at the start of the progress bar.
+
+Click and drag the triangle to update the task’s percentage completion. also update the progress as manually updating, making it easier to see how a task is advancing in real-time.
+
+By keeping task progress up to date, you can improve project visibility, identify potential delays, and ensure all stakeholders are informed.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						50%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,112 @@
+Title: How do I generate a Change Order for a Subcontractor? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-a-change-order-for-a-subcontractor/
+Module: Main
+================================================================================
+
+How do I generate a Change Order for a Subcontractor?
+< All Topics
+Main Change Orders How do I generate a Change Order for a Subcontractor?
+
+How do I generate a Change Order for a Subcontractor?
+< All Topics
+Main Change Orders How do I generate a Change Order for a Subcontractor?
+
+How do I generate a Change Order for a Subcontractor?
+< All Topics
+Main Change Orders How do I generate a Change Order for a Subcontractor?
+
+How do I generate a Change Order for a Subcontractor?
+
+How do I generate a Change Order for a Subcontractor?
+
+Main Change Orders How do I generate a Change Order for a Subcontractor?
+
+Main Change Orders How do I generate a Change Order for a Subcontractor?
+
+How do I generate a Change Order for a Subcontractor?
+
+How do I generate a Change Order for a Subcontractor?
+
+How do I generate a Change Order for a Subcontractor?
+
+When a Change Order needs to be generated for a subcontractor, the process begins with assigning the appropriate subcontractor to the Change Order items, within the Change Order record.
+
+*** Even if the Change Order record is not meant to be sent to the client/owner, you need to create first a No Cost Change Order. Also, the No Cost Change Order needs to be unbilled/approved. 
+
+When you add items to your change order manually, In the pop-up box where line items are entered, Contractor Foreman includes an “Assigned to” field. It is in this field where the user must enter or select the name of the subcontractor who will be responsible for completing the added work. This ensures that the Change Order is properly tracked and mapped to the subcontractor who will execute the new tasks or provide the required materials.
+
+If you import items from somewhere, once the item is imported, click on the preview icon to open the pop-up box to access the “Assigned to” field and follow the same steps.
+
+Once the line items are added and the subcontractor is assigned, the next step is to integrate the Change Order into the subcontract. To do this, navigate to the Subcontracts module within Contractor Foreman. It is important to ensure that the status of the relevant subcontract is set to “Draft”. If the status is marked as “Approved,” changes cannot be made. Adjusting the status to “Draft” enables the user to add items to the subcontract.
+
+The system provides a seamless option for adding the assigned Change Order items into the subcontract. By selecting the “Add Items to Subcontract” option, the user can import the necessary details from change orders by selecting the Import from Change Order option. This feature, labelled Import from CO, allows for the easy transfer of line items that were previously assigned to the subcontractor, ensuring that all relevant details are properly imported into the subcontract.
+
+The last thing to do is to resend the Subcontract to your subcontractor for approval, or simply click on the status “Approved” for the changes to be applied.
+
+When a Change Order needs to be generated for a subcontractor, the process begins with assigning the appropriate subcontractor to the Change Order items, within the Change Order record.
+
+*** Even if the Change Order record is not meant to be sent to the client/owner, you need to create first a No Cost Change Order. Also, the No Cost Change Order needs to be unbilled/approved.
+
+When you add items to your change order manually, In the pop-up box where line items are entered, Contractor Foreman includes an “Assigned to” field. It is in this field where the user must enter or select the name of the subcontractor who will be responsible for completing the added work. This ensures that the Change Order is properly tracked and mapped to the subcontractor who will execute the new tasks or provide the required materials.
+
+If you import items from somewhere, once the item is imported, click on the preview icon to open the pop-up box to access the “Assigned to” field and follow the same steps.
+
+Once the line items are added and the subcontractor is assigned, the next step is to integrate the Change Order into the subcontract. To do this, navigate to the Subcontracts module within Contractor Foreman. It is important to ensure that the status of the relevant subcontract is set to “Draft”. If the status is marked as “Approved,” changes cannot be made. Adjusting the status to “Draft” enables the user to add items to the subcontract.
+
+The system provides a seamless option for adding the assigned Change Order items into the subcontract. By selecting the “Add Items to Subcontract” option, the user can import the necessary details from change orders by selecting the Import from Change Order option. This feature, labelled Import from CO, allows for the easy transfer of line items that were previously assigned to the subcontractor, ensuring that all relevant details are properly imported into the subcontract.
+
+The last thing to do is to resend the Subcontract to your subcontractor for approval, or simply click on the status “Approved” for the changes to be applied.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.8 out of 5 stars
+			6 ratings		 					
+						5 Stars
+						 							
+						
+						17%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						17%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

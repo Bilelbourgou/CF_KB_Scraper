@@ -1,0 +1,174 @@
+Title: How do I notify my crew about their work schedule? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-notify-my-crew-about-their-work-schedule/
+Module: Main
+================================================================================
+
+How do I notify my crew about their work schedule?
+< All Topics
+Main Crew Schedule How do I notify my crew about their work schedule?
+
+How do I notify my crew about their work schedule?
+< All Topics
+Main Crew Schedule How do I notify my crew about their work schedule?
+
+How do I notify my crew about their work schedule?
+< All Topics
+Main Crew Schedule How do I notify my crew about their work schedule?
+
+How do I notify my crew about their work schedule?
+
+How do I notify my crew about their work schedule?
+
+Main Crew Schedule How do I notify my crew about their work schedule?
+
+Main Crew Schedule How do I notify my crew about their work schedule?
+
+How do I notify my crew about their work schedule?
+
+How do I notify my crew about their work schedule?
+
+How do I notify my crew about their work schedule?
+
+The Crew Schedule Module allows you to easily notify your employees, laborers, or subcontractors about their scheduled work. Keeping your crew informed ensures that everyone knows where to go, and when to do it — helping projects run smoothly and efficiently.
+
+You can notify your crew members directly through the Crew Schedule even if the job was assigned to them in Work Orders, Gantt Chart Schedule, or Service Tickets modules. Within the Crew Schedule, there are several ways to send notifications:
+
+Option 1: Notify All Crew Members at Once
+
+Click on the Bullhorn Icon located in the upper-right corner of the Crew Schedule screen.
+This will send a notification to everyone listed in your Crew Schedule, letting them know about the jobs or tasks assigned to them for the selected period.
+
+Option 2: Notify Crew Members Individually
+
+If you prefer to notify specific employees, click the Bullhorn Icon  located next to each employee’s name.
+This option is ideal when you’ve made changes for only a few team members and don’t want to notify the entire crew.
+
+Option 3: Print or Export the Schedule
+
+You can also print the schedule or export it as a PDF and share it by email or in person.
+This is a great option for teams who prefer having a physical copy on site or when internet access is limited.
+
+Why Notifications Are Important
+
+Notifying your crew ensures that everyone:
+
+Knows which project they are assigned to.
+Understands where to go (project location).
+Is aware of when to start (date and time).
+Understands the duration of their scheduled work.
+Can view any special notes or instructions added in the description field.
+
+Clear communication through the Crew Schedule helps avoid confusion, reduces downtime, and keeps your team organized and productive.
+
+The Crew Schedule Module allows you to easily notify your employees, laborers, or subcontractors about their scheduled work. Keeping your crew informed ensures that everyone knows where to go, and when to do it — helping projects run smoothly and efficiently.
+
+You can notify your crew members directly through the Crew Schedule even if the job was assigned to them in Work Orders, Gantt Chart Schedule, or Service Tickets modules. Within the Crew Schedule, there are several ways to send notifications:
+
+Option 1: Notify All Crew Members at Once
+
+Click on the Bullhorn Icon located in the upper-right corner of the Crew Schedule screen.
+This will send a notification to everyone listed in your Crew Schedule, letting them know about the jobs or tasks assigned to them for the selected period.
+
+Option 2: Notify Crew Members Individually
+
+If you prefer to notify specific employees, click the Bullhorn Icon  located next to each employee’s name.
+This option is ideal when you’ve made changes for only a few team members and don’t want to notify the entire crew.
+
+Option 3: Print or Export the Schedule
+
+You can also print the schedule or export it as a PDF and share it by email or in person.
+This is a great option for teams who prefer having a physical copy on site or when internet access is limited.
+
+Why Notifications Are Important
+
+Notifying your crew ensures that everyone:
+
+Knows which project they are assigned to.
+
+Understands where to go (project location).
+
+Is aware of when to start (date and time).
+
+Understands the duration of their scheduled work.
+
+Can view any special notes or instructions added in the description field.
+
+Clear communication through the Crew Schedule helps avoid confusion, reduces downtime, and keeps your team organized and productive.
+
+Was this article helpful?
+    
+Tags:
+Crew Schedule
+Crew Schedule Notification
+Dispatch Notification
+Field Guys Notification
+Field Team Notification
+Notification
+
+Was this article helpful?
+
+Was this article helpful?
+
+2 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						33%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Crew Schedule
+Crew Schedule Notification
+Dispatch Notification
+Field Guys Notification
+Field Team Notification
+Notification
+
+Crew Schedule Notification
+
+Dispatch Notification
+
+Field Guys Notification
+
+Field Team Notification
+

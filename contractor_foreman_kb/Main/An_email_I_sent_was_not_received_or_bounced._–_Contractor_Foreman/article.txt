@@ -1,0 +1,98 @@
+Title: An email I sent was not received or bounced. – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/an-email-i-sent-was-not-received-or-bounced/
+Module: Main
+================================================================================
+
+An email I sent was not received or bounced.
+< All Topics
+Main Directory & Contacts An email I sent was not received or bounced.
+
+An email I sent was not received or bounced.
+< All Topics
+Main Directory & Contacts An email I sent was not received or bounced.
+
+An email I sent was not received or bounced.
+< All Topics
+Main Directory & Contacts An email I sent was not received or bounced.
+
+An email I sent was not received or bounced.
+
+An email I sent was not received or bounced.
+
+Main Directory & Contacts An email I sent was not received or bounced.
+
+Main Directory & Contacts An email I sent was not received or bounced.
+
+Directory & Contacts
+
+Directory & Contacts
+
+Directory & Contacts
+
+An email I sent was not received or bounced.
+
+An email I sent was not received or bounced.
+
+An email I sent was not received or bounced.
+
+If an email address that you mailed to “bounced”, that means the email server at the other end said that the email address is invalid and does not exists. When that happens, mail can no longer be sent to that address. If you know that the issue has been fixed, you can reactivate the email address so that you can send to it again. To do so, go to the Directory record. Below the email address you will see red text. Click it and it will send a Reactivate request.
+
+If you do not see red text, then there may be some other issue if mail is not being received. In that case, let us know the email address and we can look into it.
+
+If an email address that you mailed to “bounced”, that means the email server at the other end said that the email address is invalid and does not exists. When that happens, mail can no longer be sent to that address. If you know that the issue has been fixed, you can reactivate the email address so that you can send to it again. To do so, go to the Directory record. Below the email address you will see red text. Click it and it will send a Reactivate request.
+
+If you do not see red text, then there may be some other issue if mail is not being received. In that case, let us know the email address and we can look into it.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

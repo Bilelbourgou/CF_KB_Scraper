@@ -1,0 +1,178 @@
+Title: Timeline Feature in Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/timeline-feature-in-contractor-foreman/
+Module: Main
+================================================================================
+
+Timeline Feature in Contractor Foreman
+< All Topics
+Main Estimates Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+< All Topics
+Main Estimates Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+< All Topics
+Main Estimates Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+
+Main Estimates Timeline Feature in Contractor Foreman
+
+Main Estimates Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+
+Timeline Feature in Contractor Foreman
+
+Purpose
+
+The Timeline feature in Contractor Foreman allows you to track edits to estimates and other records. It shows who made the change, what action was taken, and when it occurred.
+
+How to View the Timeline in an Estimate
+
+Follow these steps:
+
+Go to Estimates
+From the Main Menu, select Estimates.
+
+
+
+
+Choose an Estimate
+Open the estimate you want to review.
+
+
+
+
+Scroll to the Bottom Right
+On the estimate details page, scroll down to the bottom right corner.
+
+
+
+
+Click the Timeline Button
+Click the Timeline button to view the edit history.
+You’ll see:
+User – who made the change.
+Action – what was added, removed, or updated.
+Date & Time – when the change occurred.
+
+
+
+
+Why Use the Timeline?
+
+Gain visibility into all estimate changes.
+Improve accountability within your team.
+Quickly identify when and why edits were made.
+
+Timeline Feature in Contractor Foreman
+
+The Timeline feature in Contractor Foreman allows you to track edits to estimates and other records. It shows who made the change, what action was taken, and when it occurred.
+
+How to View the Timeline in an Estimate
+
+Follow these steps:
+
+Go to Estimates
+From the Main Menu, select Estimates.
+
+From the Main Menu, select Estimates.
+
+Choose an Estimate
+Open the estimate you want to review.
+
+Open the estimate you want to review.
+
+Scroll to the Bottom Right
+On the estimate details page, scroll down to the bottom right corner.
+
+On the estimate details page, scroll down to the bottom right corner.
+
+Click the Timeline Button
+Click the Timeline button to view the edit history.
+You’ll see:
+User – who made the change.
+Action – what was added, removed, or updated.
+Date & Time – when the change occurred.
+
+Click the Timeline button to view the edit history.
+
+You’ll see:
+User – who made the change.
+Action – what was added, removed, or updated.
+Date & Time – when the change occurred.
+
+User – who made the change.
+
+Action – what was added, removed, or updated.
+
+Date & Time – when the change occurred.
+
+Why Use the Timeline?
+
+Gain visibility into all estimate changes.
+
+Improve accountability within your team.
+
+Quickly identify when and why edits were made.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

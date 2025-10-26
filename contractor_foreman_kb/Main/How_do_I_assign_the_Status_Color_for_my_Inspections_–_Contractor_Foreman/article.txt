@@ -1,0 +1,177 @@
+Title: How do I assign the Status Color for my Inspections? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-assign-the-status-color-for-my-inspections/
+Module: Main
+================================================================================
+
+How do I assign the Status Color for my Inspections?
+< All Topics
+Main Inspections How do I assign the Status Color for my Inspections?
+
+How do I assign the Status Color for my Inspections?
+< All Topics
+Main Inspections How do I assign the Status Color for my Inspections?
+
+How do I assign the Status Color for my Inspections?
+< All Topics
+Main Inspections How do I assign the Status Color for my Inspections?
+
+How do I assign the Status Color for my Inspections?
+
+How do I assign the Status Color for my Inspections?
+
+Main Inspections How do I assign the Status Color for my Inspections?
+
+Main Inspections How do I assign the Status Color for my Inspections?
+
+How do I assign the Status Color for my Inspections?
+
+How do I assign the Status Color for my Inspections?
+
+How do I assign the Status Color for my Inspections?
+
+Customizing the status colors in the Inspections Module of Contractor Foreman makes it easier for you and your team to quickly identify the state of each inspection at a glance. Instead of reading through each record, the color-coding provides a visual workflow tool that helps keep projects organized.
+
+How to assign colors to Inspection Statuses:
+
+Go to the Inspections Module.
+
+Click on the Settings icon (the gear icon located at the top of the screen, just below your name).
+
+Under settings, locate the Custom Status Labels section.
+
+Click the green pencil icon to unlock the settings.
+
+You will see the four inspection statuses:
+
+Draft
+
+Reinspect
+
+Fail
+
+Pass
+
+Double-click on the current color for a status. A color palette will open.
+
+Select your preferred color and save.
+
+Why is this useful?
+
+Assigning colors helps you and your team immediately recognize the inspection status without needing to read the text. For example:
+
+ Green = Pass
+
+ Red = Fail
+
+ Yellow = Reinspect
+
+ Blue = Draft
+
+Of course, you can choose any color scheme that fits your company’s standards or preferences. Contractor Foreman gives you the flexibility to make the system yours.
+
+In short: By customizing your inspection status colors, you streamline your workflow, reduce confusion, and ensure everyone on your team knows exactly where each inspection stands at a glance.
+
+Customizing the status colors in the Inspections Module of Contractor Foreman makes it easier for you and your team to quickly identify the state of each inspection at a glance. Instead of reading through each record, the color-coding provides a visual workflow tool that helps keep projects organized.
+
+How to assign colors to Inspection Statuses:
+
+Go to the Inspections Module.
+
+Go to the Inspections Module.
+
+Click on the Settings icon (the gear icon located at the top of the screen, just below your name).
+
+Click on the Settings icon (the gear icon located at the top of the screen, just below your name).
+
+Under settings, locate the Custom Status Labels section.
+
+Under settings, locate the Custom Status Labels section.
+
+Click the green pencil icon to unlock the settings.
+
+Click the green pencil icon to unlock the settings.
+
+You will see the four inspection statuses:
+
+Draft
+
+Reinspect
+
+Fail
+
+Pass
+
+You will see the four inspection statuses:
+
+Double-click on the current color for a status. A color palette will open.
+
+Double-click on the current color for a status. A color palette will open.
+
+Select your preferred color and save.
+
+Select your preferred color and save.
+
+Why is this useful?
+
+Assigning colors helps you and your team immediately recognize the inspection status without needing to read the text. For example:
+
+Yellow = Reinspect
+
+Yellow = Reinspect
+
+Of course, you can choose any color scheme that fits your company’s standards or preferences. Contractor Foreman gives you the flexibility to make the system yours.
+
+In short: By customizing your inspection status colors, you streamline your workflow, reduce confusion, and ensure everyone on your team knows exactly where each inspection stands at a glance.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

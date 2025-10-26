@@ -1,0 +1,184 @@
+Title: What is the OSHA 300 log for an employee? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-osha-300-log-for-an-employee/
+Module: Main
+================================================================================
+
+What is the OSHA 300 log for an employee?
+< All Topics
+Main Incidents What is the OSHA 300 log for an employee?
+
+What is the OSHA 300 log for an employee?
+< All Topics
+Main Incidents What is the OSHA 300 log for an employee?
+
+What is the OSHA 300 log for an employee?
+< All Topics
+Main Incidents What is the OSHA 300 log for an employee?
+
+What is the OSHA 300 log for an employee?
+
+What is the OSHA 300 log for an employee?
+
+Main Incidents What is the OSHA 300 log for an employee?
+
+Main Incidents What is the OSHA 300 log for an employee?
+
+What is the OSHA 300 log for an employee?
+
+What is the OSHA 300 log for an employee?
+
+What is the OSHA 300 log for an employee?
+
+The OSHA 300 Log is an official record used to track and document all work-related injuries and illnesses that meet OSHA’s recordable criteria. It’s one of the most important tools for maintaining compliance with U.S. workplace safety regulations and for ensuring that companies keep accurate, transparent safety records for every employee.
+
+Purpose of the OSHA 300 Log
+
+The log helps employers and safety professionals:
+
+Monitor workplace safety trends and identify recurring hazards.
+Evaluate safety performance over time.
+Ensure compliance with OSHA’s injury and illness recordkeeping requirements (29 CFR 1904).
+Provide transparency for employees, auditors, and inspectors.
+Support preventive measures by analyzing where and why incidents occur.
+What It Records
+
+For each recordable case, the OSHA 300 Log includes details such as:
+
+Employee name and job title
+Date and location of the incident
+Description of the injury or illness
+Classification (e.g., days away from work, job transfer/restriction, or other recordable cases)
+Number of days the employee was away from work or on restricted duty
+Type of injury or illness (e.g., cut, sprain, respiratory condition, skin disorder, etc.)
+
+Each record must be specific to the employee and the event that occurred.
+
+Why It’s Important for Employees
+
+For each affected employee, the OSHA 300 Log provides:
+
+A formal record of the incident, ensuring their case is properly documented.
+Protection under OSHA regulations, proving that their work-related injury or illness was officially recognized.
+Assurance that the company is maintaining a safe and compliant work environment by tracking and learning from every event.
+How It Works in Contractor Foreman
+
+When entering an Incident Record, you can add the affected employee to the OSHA 300 Log directly by clicking on the OSHA 300 Log button within the record.
+In the pop-up window, fill out the required information, including:
+
+Employee name
+Event title
+Location
+Classification
+Injury or illness type
+
+Once saved, this entry will automatically be reflected in your company’s OSHA 300 Log for compliance tracking.
+
+In Summary
+
+The OSHA 300 Log is more than a form — it’s a key part of your safety management system. It ensures that every work-related injury or illness is properly recorded, analyzed, and used to improve workplace safety. Keeping it up to date helps protect your employees, your company, and your compliance record.
+
+The OSHA 300 Log is an official record used to track and document all work-related injuries and illnesses that meet OSHA’s recordable criteria. It’s one of the most important tools for maintaining compliance with U.S. workplace safety regulations and for ensuring that companies keep accurate, transparent safety records for every employee.
+
+Purpose of the OSHA 300 Log
+
+The log helps employers and safety professionals:
+
+Monitor workplace safety trends and identify recurring hazards.
+
+Evaluate safety performance over time.
+
+Ensure compliance with OSHA’s injury and illness recordkeeping requirements (29 CFR 1904).
+
+Provide transparency for employees, auditors, and inspectors.
+
+Support preventive measures by analyzing where and why incidents occur.
+
+For each recordable case, the OSHA 300 Log includes details such as:
+
+Employee name and job title
+
+Date and location of the incident
+
+Description of the injury or illness
+
+Classification (e.g., days away from work, job transfer/restriction, or other recordable cases)
+
+Number of days the employee was away from work or on restricted duty
+
+Type of injury or illness (e.g., cut, sprain, respiratory condition, skin disorder, etc.)
+
+Each record must be specific to the employee and the event that occurred.
+
+Why It’s Important for Employees
+
+For each affected employee, the OSHA 300 Log provides:
+
+A formal record of the incident, ensuring their case is properly documented.
+
+Protection under OSHA regulations, proving that their work-related injury or illness was officially recognized.
+
+Assurance that the company is maintaining a safe and compliant work environment by tracking and learning from every event.
+
+How It Works in Contractor Foreman
+
+When entering an Incident Record, you can add the affected employee to the OSHA 300 Log directly by clicking on the OSHA 300 Log button within the record.
+In the pop-up window, fill out the required information, including:
+
+Injury or illness type
+
+Once saved, this entry will automatically be reflected in your company’s OSHA 300 Log for compliance tracking.
+
+The OSHA 300 Log is more than a form — it’s a key part of your safety management system. It ensures that every work-related injury or illness is properly recorded, analyzed, and used to improve workplace safety. Keeping it up to date helps protect your employees, your company, and your compliance record.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

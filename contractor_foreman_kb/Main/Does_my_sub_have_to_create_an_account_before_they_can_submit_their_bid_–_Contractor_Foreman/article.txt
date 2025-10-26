@@ -1,0 +1,146 @@
+Title: Does my sub have to create an account before they can submit their bid? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/does-my-sub-have-to-create-an-account-before-they-can-submit-their-bid/
+Module: Main
+================================================================================
+
+Does my sub have to create an account before they can submit their bid?
+< All Topics
+Main Bid Manager Does my sub have to create an account before they can submit their bid?
+
+Does my sub have to create an account before they can submit their bid?
+< All Topics
+Main Bid Manager Does my sub have to create an account before they can submit their bid?
+
+Does my sub have to create an account before they can submit their bid?
+< All Topics
+Main Bid Manager Does my sub have to create an account before they can submit their bid?
+
+Does my sub have to create an account before they can submit their bid?
+
+Does my sub have to create an account before they can submit their bid?
+
+Main Bid Manager Does my sub have to create an account before they can submit their bid?
+
+Main Bid Manager Does my sub have to create an account before they can submit their bid?
+
+Does my sub have to create an account before they can submit their bid?
+
+Does my sub have to create an account before they can submit their bid?
+
+Does my sub have to create an account before they can submit their bid?
+
+Does My Sub Have to Create an Account Before They Can Submit Their Bid?
+
+No, subcontractors do not have to create an account before submitting their bid in Contractor Foreman.
+
+They can simply click the link included in the “Invite to Bid” email and submit their pricing directly through that link — no login or account setup required.
+
+How It Works
+
+The Contractor Foreman user creates and sends a Bid Package to the subcontractor.
+
+The subcontractor receives an Invite to Bid email containing a secure link.
+
+When the subcontractor clicks the link, they can view the bid details and enter their pricing for each item.
+
+Once submitted, the bid is automatically linked to the Bid Manager in Contractor Foreman for review.
+
+Summary
+
+Subcontractors do not need a Contractor Foreman account to participate in the bidding process.
+They only need to:
+
+Open the Invite to Bid email, and
+
+Click the provided link to submit their bid.
+
+This makes it quick and easy for subcontractors to respond to bid requests without requiring system access or account setup.
+
+Does My Sub Have to Create an Account Before They Can Submit Their Bid?
+
+No, subcontractors do not have to create an account before submitting their bid in Contractor Foreman.
+
+They can simply click the link included in the “Invite to Bid” email and submit their pricing directly through that link — no login or account setup required.
+
+The Contractor Foreman user creates and sends a Bid Package to the subcontractor.
+
+The Contractor Foreman user creates and sends a Bid Package to the subcontractor.
+
+The subcontractor receives an Invite to Bid email containing a secure link.
+
+The subcontractor receives an Invite to Bid email containing a secure link.
+
+When the subcontractor clicks the link, they can view the bid details and enter their pricing for each item.
+
+When the subcontractor clicks the link, they can view the bid details and enter their pricing for each item.
+
+Once submitted, the bid is automatically linked to the Bid Manager in Contractor Foreman for review.
+
+Once submitted, the bid is automatically linked to the Bid Manager in Contractor Foreman for review.
+
+Subcontractors do not need a Contractor Foreman account to participate in the bidding process.
+They only need to:
+
+Open the Invite to Bid email, and
+
+Open the Invite to Bid email, and
+
+Click the provided link to submit their bid.
+
+Click the provided link to submit their bid.
+
+This makes it quick and easy for subcontractors to respond to bid requests without requiring system access or account setup.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.8 out of 5 stars
+			5 ratings		 					
+						5 Stars
+						 							
+						
+						60%
+					 					
+						4 Stars
+						 							
+						
+						40%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

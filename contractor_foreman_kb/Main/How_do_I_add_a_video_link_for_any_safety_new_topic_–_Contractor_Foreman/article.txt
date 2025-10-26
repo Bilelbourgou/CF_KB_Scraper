@@ -1,0 +1,181 @@
+Title: How do I add a video link for any safety new topic? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-a-video-link-for-any-safety-new-topic/
+Module: Main
+================================================================================
+
+How do I add a video link for any safety new topic?
+< All Topics
+Main Safety Meetings How do I add a video link for any safety new topic?
+
+How do I add a video link for any safety new topic?
+< All Topics
+Main Safety Meetings How do I add a video link for any safety new topic?
+
+How do I add a video link for any safety new topic?
+< All Topics
+Main Safety Meetings How do I add a video link for any safety new topic?
+
+How do I add a video link for any safety new topic?
+
+How do I add a video link for any safety new topic?
+
+Main Safety Meetings How do I add a video link for any safety new topic?
+
+Main Safety Meetings How do I add a video link for any safety new topic?
+
+How do I add a video link for any safety new topic?
+
+How do I add a video link for any safety new topic?
+
+How do I add a video link for any safety new topic?
+
+How Do I Add a Video Link for Any Safety Topic?
+
+Purpose
+
+Adding a video link to your Safety Meetings is a simple but powerful way to reinforce safety procedures, demonstrate best practices, or meet OSHA and internal training requirements. Whether it’s a third-party training video or company-produced walkthrough, linking to video content helps improve clarity and engagement during safety discussions.
+
+When Should You Use This?
+
+To visually demonstrate procedures that are difficult to explain in text
+To support a toolbox, talk or safety topic with relevant real-world examples
+To meet industry compliance standards that require multimedia training
+When introducing a new process or tool to your crew
+
+Steps to Add a Video Link to a Safety Meeting
+
+Navigate to the Main Menu
+
+Click on Safety Meetings
+
+From the list view, select the Safety Meeting where you want to add a video
+
+Once inside the selected Safety Meeting, look to the left-side panel and click on Notes
+
+In the Notes section, click on the Note tab
+
+Click Add Attachment
+
+In the pop-up window:
+Choose Video as the attachment type
+Paste the video link (e.g., YouTube, Vimeo, or company-hosted video)
+Enter a Title (e.g., “Ladder Safety Overview”)
+Add a brief Description explaining what the video covers or why it’s important
+
+Click Submit to save the video to the Safety Meeting
+
+What to Keep in Mind
+
+The video will now be accessible within the meeting record and can be viewed during or after the meeting
+Only users with appropriate permissions (Admin or Full Access) can add video attachments
+Be sure the video link is publicly accessible or shared properly if it’s a private/internal link
+Videos can help document that your meeting content included visual training components, which may support compliance reviews
+
+How Do I Add a Video Link for Any Safety Topic?
+
+How Do I Add a Video Link for Any Safety Topic?
+
+Adding a video link to your Safety Meetings is a simple but powerful way to reinforce safety procedures, demonstrate best practices, or meet OSHA and internal training requirements. Whether it’s a third-party training video or company-produced walkthrough, linking to video content helps improve clarity and engagement during safety discussions.
+
+When Should You Use This?
+
+To visually demonstrate procedures that are difficult to explain in text
+
+To support a toolbox, talk or safety topic with relevant real-world examples
+
+To meet industry compliance standards that require multimedia training
+
+When introducing a new process or tool to your crew
+
+Steps to Add a Video Link to a Safety Meeting
+
+Navigate to the Main Menu
+
+Click on Safety Meetings
+
+From the list view, select the Safety Meeting where you want to add a video
+
+Once inside the selected Safety Meeting, look to the left-side panel and click on Notes
+
+In the Notes section, click on the Note tab
+
+Click Add Attachment
+
+In the pop-up window:
+Choose Video as the attachment type
+Paste the video link (e.g., YouTube, Vimeo, or company-hosted video)
+Enter a Title (e.g., “Ladder Safety Overview”)
+Add a brief Description explaining what the video covers or why it’s important
+
+Choose Video as the attachment type
+
+Paste the video link (e.g., YouTube, Vimeo, or company-hosted video)
+
+Enter a Title (e.g., “Ladder Safety Overview”)
+
+Add a brief Description explaining what the video covers or why it’s important
+
+Click Submit to save the video to the Safety Meeting
+
+What to Keep in Mind
+
+The video will now be accessible within the meeting record and can be viewed during or after the meeting
+
+Only users with appropriate permissions (Admin or Full Access) can add video attachments
+
+Be sure the video link is publicly accessible or shared properly if it’s a private/internal link
+
+Videos can help document that your meeting content included visual training components, which may support compliance reviews
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

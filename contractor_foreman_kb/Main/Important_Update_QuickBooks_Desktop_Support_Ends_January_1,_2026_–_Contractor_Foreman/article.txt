@@ -1,0 +1,150 @@
+Title: Important Update: QuickBooks Desktop Support Ends January 1, 2026 – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/quickbooks-desktop-version-ends/
+Module: Main
+================================================================================
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+< All Topics
+Main QuickBooks Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+< All Topics
+Main QuickBooks Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+< All Topics
+Main QuickBooks Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Main QuickBooks Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Main QuickBooks Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Important Update: QuickBooks Desktop Support Ends January 1, 2026
+
+Contractor Foreman is officially retiring its integration with QuickBooks Desktop, effective January 1, 2026. From that date forward:
+
+No more syncing with any version of QuickBooks Desktop
+
+No more development or support for the QuickBooks Desktop connector
+
+QuickBooks Desktop references will be removed from the Contractor Foreman website and materials
+
+This strategic shift reflects the growing challenges of supporting QuickBooks Desktop and aligns with broader industry trends, as Intuit and other software providers continue to phase out QuickBooks Desktop integrations.
+
+What’s Next?
+
+Full Focus on QuickBooks:
+Contractor Foreman will now concentrate on enhancing its integration with QuickBooks, which offers more flexibility, reliability, and cloud-based compatibility for construction teams.
+
+Xero Integration Coming Soon:
+Integration with Xero is currently in development and will enter beta testing shortly, offering users an alternative for financial management.
+
+Specialized Support for QuickBooks Online:
+Contractor Foreman is also adding new team members with construction-specific QuickBooks Online experience to better support customers during this transition.
+
+Need Help Migrating from QuickBooks Desktop to QuickBooks?
+
+While the Contractor Foreman team will not provide migration support, Smart Business Solutions is offering a paid service to assist users with the transition:
+
+Smart Business Solutions – QuickBooks Migration Help
+
+Customers will be notified well ahead of time to ensure a smooth transition, and any mentions of QuickBooks Desktop will be removed to prevent misunderstandings about ongoing support.
+
+Stay tuned for more updates on QuickBooks Online and Xero integrations—exciting improvements are on the horizon!
+
+Contractor Foreman is officially retiring its integration with QuickBooks Desktop, effective January 1, 2026. From that date forward:
+
+No more syncing with any version of QuickBooks Desktop
+
+No more syncing with any version of QuickBooks Desktop
+
+No more development or support for the QuickBooks Desktop connector
+
+No more development or support for the QuickBooks Desktop connector
+
+QuickBooks Desktop references will be removed from the Contractor Foreman website and materials
+
+QuickBooks Desktop references will be removed from the Contractor Foreman website and materials
+
+This strategic shift reflects the growing challenges of supporting QuickBooks Desktop and aligns with broader industry trends, as Intuit and other software providers continue to phase out QuickBooks Desktop integrations.
+
+Full Focus on QuickBooks:
+Contractor Foreman will now concentrate on enhancing its integration with QuickBooks, which offers more flexibility, reliability, and cloud-based compatibility for construction teams.
+
+Xero Integration Coming Soon:
+Integration with Xero is currently in development and will enter beta testing shortly, offering users an alternative for financial management.
+
+Specialized Support for QuickBooks Online:
+Contractor Foreman is also adding new team members with construction-specific QuickBooks Online experience to better support customers during this transition.
+
+Need Help Migrating from QuickBooks Desktop to QuickBooks?
+
+While the Contractor Foreman team will not provide migration support, Smart Business Solutions is offering a paid service to assist users with the transition:
+
+Smart Business Solutions – QuickBooks Migration Help
+
+Customers will be notified well ahead of time to ensure a smooth transition, and any mentions of QuickBooks Desktop will be removed to prevent misunderstandings about ongoing support.
+
+Stay tuned for more updates on QuickBooks Online and Xero integrations—exciting improvements are on the horizon!
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

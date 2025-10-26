@@ -1,0 +1,248 @@
+Title: How do I create a G702/G703 AIA Invoice? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-create-a-g702-g703-aia-invoice/
+Module: Main
+================================================================================
+
+How do I create a G702/G703 AIA Invoice?
+< All Topics
+Main Invoicing How do I create a G702/G703 AIA Invoice?
+
+How do I create a G702/G703 AIA Invoice?
+< All Topics
+Main Invoicing How do I create a G702/G703 AIA Invoice?
+
+How do I create a G702/G703 AIA Invoice?
+< All Topics
+Main Invoicing How do I create a G702/G703 AIA Invoice?
+
+How do I create a G702/G703 AIA Invoice?
+
+How do I create a G702/G703 AIA Invoice?
+
+Main Invoicing How do I create a G702/G703 AIA Invoice?
+
+Main Invoicing How do I create a G702/G703 AIA Invoice?
+
+How do I create a G702/G703 AIA Invoice?
+
+How do I create a G702/G703 AIA Invoice?
+
+How do I create a G702/G703 AIA Invoice?
+
+How Do I Create a G702/G703 AIA Invoice?
+Purpose
+
+To create an AIA-style G702/G703 Invoice in Contractor Foreman.
+
+Background
+
+The G702/G703 AIA Invoice format is commonly used in construction to request payment based on the project’s progress and Schedule of Values (SOV).
+In Contractor Foreman, this form can be generated directly from the Invoices module once your SOV and Change Orders (if any) are properly configured.
+
+Note: This article will be updated to include a detailed, step-by-step process using the Schedule of Values (SOV).
+
+Steps to Create a G702/G703 AIA Invoice
+
+Navigate to the Invoices module.
+
+Main Menu → Financials → Invoices
+
+Select the Invoice you wish to generate using the G702/G703 AIA format.
+
+Click on the Action Items (three-dot icon) located in the upper-right corner.
+
+Select Submit to Client.
+
+A pop-up window will appear. Under Template Selection, scroll to the bottom of the list and choose one of the following options:
+
+AIA-Style G702 (PDF)
+
+AIA-Style G702 (Excel)
+
+Select your preferred format.
+
+Once selected, click the Download icon to generate and download the file.
+
+Important Notes About Change Orders (COs)
+
+The AIA Invoice will not include Change Order information unless the Change Order has been approved.
+
+When a Change Order is approved, its financial information is automatically added to the Schedule of Values (SOV).
+This updated SOV will then be reflected in the G702/G703 AIA invoice.
+
+Troubleshooting Change Order Issues
+
+If your Change Orders are not appearing correctly in the AIA invoice, follow these steps to test:
+
+Create a Change Order.
+
+Generate the AIA invoice before approving the Change Order.
+
+Approve the Change Order and generate the AIA invoice again.
+
+Move the Change Order back to Draft and re-run the AIA to test visibility.
+
+If the issue persists or you notice unexpected results, contact the Support Team for assistance.
+
+How Do I Create a G702/G703 AIA Invoice?
+
+To create an AIA-style G702/G703 Invoice in Contractor Foreman.
+
+The G702/G703 AIA Invoice format is commonly used in construction to request payment based on the project’s progress and Schedule of Values (SOV).
+In Contractor Foreman, this form can be generated directly from the Invoices module once your SOV and Change Orders (if any) are properly configured.
+
+Note: This article will be updated to include a detailed, step-by-step process using the Schedule of Values (SOV).
+
+Steps to Create a G702/G703 AIA Invoice
+
+Navigate to the Invoices module.
+
+Main Menu → Financials → Invoices
+
+Navigate to the Invoices module.
+
+Main Menu → Financials → Invoices
+
+Select the Invoice you wish to generate using the G702/G703 AIA format.
+
+Select the Invoice you wish to generate using the G702/G703 AIA format.
+
+Click on the Action Items (three-dot icon) located in the upper-right corner.
+
+Click on the Action Items (three-dot icon) located in the upper-right corner.
+
+Select Submit to Client.
+
+Select Submit to Client.
+
+A pop-up window will appear. Under Template Selection, scroll to the bottom of the list and choose one of the following options:
+
+AIA-Style G702 (PDF)
+
+AIA-Style G702 (Excel)
+
+A pop-up window will appear. Under Template Selection, scroll to the bottom of the list and choose one of the following options:
+
+AIA-Style G702 (PDF)
+
+AIA-Style G702 (PDF)
+
+AIA-Style G702 (Excel)
+
+AIA-Style G702 (Excel)
+
+Select your preferred format.
+
+Once selected, click the Download icon to generate and download the file.
+
+Select your preferred format.
+
+Once selected, click the Download icon to generate and download the file.
+
+Important Notes About Change Orders (COs)
+
+The AIA Invoice will not include Change Order information unless the Change Order has been approved.
+
+The AIA Invoice will not include Change Order information unless the Change Order has been approved.
+
+When a Change Order is approved, its financial information is automatically added to the Schedule of Values (SOV).
+This updated SOV will then be reflected in the G702/G703 AIA invoice.
+
+When a Change Order is approved, its financial information is automatically added to the Schedule of Values (SOV).
+This updated SOV will then be reflected in the G702/G703 AIA invoice.
+
+Troubleshooting Change Order Issues
+
+If your Change Orders are not appearing correctly in the AIA invoice, follow these steps to test:
+
+Create a Change Order.
+
+Create a Change Order.
+
+Generate the AIA invoice before approving the Change Order.
+
+Generate the AIA invoice before approving the Change Order.
+
+Approve the Change Order and generate the AIA invoice again.
+
+Approve the Change Order and generate the AIA invoice again.
+
+Move the Change Order back to Draft and re-run the AIA to test visibility.
+
+Move the Change Order back to Draft and re-run the AIA to test visibility.
+
+If the issue persists or you notice unexpected results, contact the Support Team for assistance.
+
+Was this article helpful?
+    
+Tags:
+AIA G-702
+AIA G-703
+AIA Style
+G-702
+G702
+Schedule of Values
+SOV
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.8 out of 5 stars
+			8 ratings		 					
+						5 Stars
+						 							
+						
+						13%
+					 					
+						4 Stars
+						 							
+						
+						13%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						13%
+					 					
+						1 Stars
+						 							
+						
+						63%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+AIA G-702
+AIA G-703
+AIA Style
+G-702
+G702
+Schedule of Values
+SOV
+
+Schedule of Values
+

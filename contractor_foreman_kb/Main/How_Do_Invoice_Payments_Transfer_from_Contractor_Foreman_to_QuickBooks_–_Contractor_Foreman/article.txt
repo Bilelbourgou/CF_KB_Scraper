@@ -1,0 +1,362 @@
+Title: How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-invoice-payments-transfer-from-contractor-foreman-to-quickbooks/
+Module: Main
+================================================================================
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+< All Topics
+Main Contractor Foreman & QuickBooks How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+< All Topics
+Main Contractor Foreman & QuickBooks How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+< All Topics
+Main Contractor Foreman & QuickBooks How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+Main Contractor Foreman & QuickBooks How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+Main Contractor Foreman & QuickBooks How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+How Do Invoice Payments Transfer from Contractor Foreman to QuickBooks?
+
+Contractor Foreman offers seamless integration with QuickBooks, including the ability to transfer invoice payments easily between the two platforms. In this article, we will guide you through how to post a payment in Contractor Foreman and how that payment syncs to QuickBooks.
+
+Step-by-Step: Posting a Payment in Contractor Foreman
+
+Open the Invoice
+Navigate to the invoice you want to apply a payment to within Contractor Foreman.
+
+Access the Payment Option
+Click on the three-dot icon (⋮) located at the top right corner of the invoice screen.
+A drop-down menu will appear — select “Post Payment to Invoice.”
+
+Complete the Payment Details
+A new window will pop up where you will need to fill out the payment information.
+Fields marked with an asterisk (*) are required:
+
+Payment Date
+
+Payment Amount
+
+Payment Type (e.g., Check, Credit Card, ACH)
+
+Approval Status
+
+Additional optional fields you can fill in:
+
+Payment Notes
+
+Reference Number
+
+Deposit To (account)
+
+Important:
+The Approval Status must be set to“Verified (Post to QuickBooks)”for the payment to sync to QuickBooks.
+Without this approval status, the payment will not transfer.
+
+Review the Payment History
+After saving the payment, go to the left side of the invoice screen and click the “Payments” section.
+Here you can see:
+
+All payments posted to this invoice
+
+Payment dates, amounts, types, and statuses
+
+Tip:You canpost multiple paymentsto a single invoice if needed.
+Each payment represents anincome transaction— money your customer has paid you.
+
+How Does the Payment Get Reflected in QuickBooks?
+
+Once the payment is posted and approved in Contractor Foreman:
+
+A sync is triggered automatically (Status Post To QuickBooks).
+
+On the invoice screen in Contractor Foreman, you will see a legend at the bottom stating:
+
+“Synced with QuickBooks”
+
+Date and Time of the sync
+
+A clickable Reference Number that links you directly to the record in QuickBooks.
+
+In QuickBooks:
+
+The corresponding invoice will now show that a payment has been applied.
+
+The invoice status will be marked as “Deposited”.
+
+Click “View” on the invoice to open it.
+
+At the top right, you will see:
+
+The payment date
+
+The amount received
+
+The reference number (if entered in Contractor Foreman)
+
+The Deposit To account where the money is allocated.
+
+Note:
+
+The payment amount, payment date, and reference number all transfer automatically from Contractor Foreman to QuickBooks.
+
+This keeps your financial records in perfect sync and minimizes manual entry errors.
+
+Summary: Best Practices for Payment Posting
+
+Always set the Approval Status to “Verified (Post to QuickBooks)” to ensure the payment syncs properly.
+
+Double-check that your deposit account in Contractor Foreman matches the intended account in QuickBooks.
+
+Review the “Synced with QuickBooks” legend to confirm the transfer.
+
+If any corrections are needed after syncing, update them directly in Contractor Foreman and allow the system to update QuickBooks.
+
+Contractor Foreman offers seamless integration with QuickBooks, including the ability to transfer invoice payments easily between the two platforms. In this article, we will guide you through how to post a payment in Contractor Foreman and how that payment syncs to QuickBooks.
+
+Step-by-Step: Posting a Payment in Contractor Foreman
+
+Open the Invoice
+Navigate to the invoice you want to apply a payment to within Contractor Foreman.
+
+Open the Invoice
+Navigate to the invoice you want to apply a payment to within Contractor Foreman.
+
+Access the Payment Option
+Click on the three-dot icon (⋮) located at the top right corner of the invoice screen.
+A drop-down menu will appear — select “Post Payment to Invoice.”
+
+Access the Payment Option
+Click on the three-dot icon (⋮) located at the top right corner of the invoice screen.
+A drop-down menu will appear — select “Post Payment to Invoice.”
+
+Complete the Payment Details
+A new window will pop up where you will need to fill out the payment information.
+Fields marked with an asterisk (*) are required:
+
+Payment Date
+
+Payment Amount
+
+Payment Type (e.g., Check, Credit Card, ACH)
+
+Approval Status
+
+Additional optional fields you can fill in:
+
+Payment Notes
+
+Reference Number
+
+Deposit To (account)
+
+Complete the Payment Details
+A new window will pop up where you will need to fill out the payment information.
+Fields marked with an asterisk (*) are required:
+
+Payment Type (e.g., Check, Credit Card, ACH)
+
+Payment Type (e.g., Check, Credit Card, ACH)
+
+Additional optional fields you can fill in:
+
+Reference Number
+
+Reference Number
+
+Deposit To (account)
+
+Deposit To (account)
+
+Important:
+The Approval Status must be set to“Verified (Post to QuickBooks)”for the payment to sync to QuickBooks.
+Without this approval status, the payment will not transfer.
+
+Review the Payment History
+After saving the payment, go to the left side of the invoice screen and click the “Payments” section.
+Here you can see:
+
+All payments posted to this invoice
+
+Payment dates, amounts, types, and statuses
+
+Review the Payment History
+After saving the payment, go to the left side of the invoice screen and click the “Payments” section.
+Here you can see:
+
+All payments posted to this invoice
+
+All payments posted to this invoice
+
+Payment dates, amounts, types, and statuses
+
+Payment dates, amounts, types, and statuses
+
+Tip:You canpost multiple paymentsto a single invoice if needed.
+Each payment represents anincome transaction— money your customer has paid you.
+
+How Does the Payment Get Reflected in QuickBooks?
+
+Once the payment is posted and approved in Contractor Foreman:
+
+A sync is triggered automatically (Status Post To QuickBooks).
+
+A sync is triggered automatically (Status Post To QuickBooks).
+
+On the invoice screen in Contractor Foreman, you will see a legend at the bottom stating:
+
+“Synced with QuickBooks”
+
+Date and Time of the sync
+
+A clickable Reference Number that links you directly to the record in QuickBooks.
+
+On the invoice screen in Contractor Foreman, you will see a legend at the bottom stating:
+
+“Synced with QuickBooks”
+
+“Synced with QuickBooks”
+
+Date and Time of the sync
+
+Date and Time of the sync
+
+A clickable Reference Number that links you directly to the record in QuickBooks.
+
+A clickable Reference Number that links you directly to the record in QuickBooks.
+
+The corresponding invoice will now show that a payment has been applied.
+
+The corresponding invoice will now show that a payment has been applied.
+
+The invoice status will be marked as “Deposited”.
+
+The invoice status will be marked as “Deposited”.
+
+Click “View” on the invoice to open it.
+
+Click “View” on the invoice to open it.
+
+At the top right, you will see:
+
+The payment date
+
+The amount received
+
+The reference number (if entered in Contractor Foreman)
+
+The Deposit To account where the money is allocated.
+
+At the top right, you will see:
+
+The payment date
+
+The payment date
+
+The amount received
+
+The amount received
+
+The reference number (if entered in Contractor Foreman)
+
+The reference number (if entered in Contractor Foreman)
+
+The Deposit To account where the money is allocated.
+
+The Deposit To account where the money is allocated.
+
+The payment amount, payment date, and reference number all transfer automatically from Contractor Foreman to QuickBooks.
+
+The payment amount, payment date, and reference number all transfer automatically from Contractor Foreman to QuickBooks.
+
+This keeps your financial records in perfect sync and minimizes manual entry errors.
+
+This keeps your financial records in perfect sync and minimizes manual entry errors.
+
+Summary: Best Practices for Payment Posting
+
+Always set the Approval Status to “Verified (Post to QuickBooks)” to ensure the payment syncs properly.
+
+Always set the Approval Status to “Verified (Post to QuickBooks)” to ensure the payment syncs properly.
+
+Double-check that your deposit account in Contractor Foreman matches the intended account in QuickBooks.
+
+Double-check that your deposit account in Contractor Foreman matches the intended account in QuickBooks.
+
+Review the “Synced with QuickBooks” legend to confirm the transfer.
+
+Review the “Synced with QuickBooks” legend to confirm the transfer.
+
+If any corrections are needed after syncing, update them directly in Contractor Foreman and allow the system to update QuickBooks.
+
+If any corrections are needed after syncing, update them directly in Contractor Foreman and allow the system to update QuickBooks.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

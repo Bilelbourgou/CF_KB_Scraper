@@ -1,0 +1,152 @@
+Title: How to Create a New Safety Meeting? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-create-a-new-safety-meeting/
+Module: Main
+================================================================================
+
+How to Create a New Safety Meeting?
+< All Topics
+Main Safety Meetings How to Create a New Safety Meeting?
+
+How to Create a New Safety Meeting?
+< All Topics
+Main Safety Meetings How to Create a New Safety Meeting?
+
+How to Create a New Safety Meeting?
+< All Topics
+Main Safety Meetings How to Create a New Safety Meeting?
+
+How to Create a New Safety Meeting?
+
+How to Create a New Safety Meeting?
+
+Main Safety Meetings How to Create a New Safety Meeting?
+
+Main Safety Meetings How to Create a New Safety Meeting?
+
+How to Create a New Safety Meeting?
+
+How to Create a New Safety Meeting?
+
+How to Create a New Safety Meeting?
+
+Steps to Create a New Safety Meeting
+
+Go to Main Menu
+
+Click Safety Meetings
+
+Select the blue Start a New Safety Meeting button
+
+Fill in the following details:
+Location: Choose a jobsite or general location (e.g., Office, Warehouse)
+Date & Time (Required)
+Meeting Leader: Select from dropdown (e.g., site supervisor)
+Attendees: Choose names from your system contact list
+Topic Name: Auto-filled based on the selected topic
+
+Click Submit to save the meeting
+
+Editing or Deleting a Safety Meeting
+
+Click on an existing safety meeting to edit it
+
+To delete a record, click the 3 dot icon in the top-right corner and select Delete.
+
+Only users with Admin rights or given access can delete records
+
+Quick Tip: Why This Matters
+
+Holding and documenting Safety Meetings not only keeps your crew safe—it also protects your company from liability, boosts compliance with OSHA, and may even lower insurance premiums. Contractor Foreman’s tools streamline this process by giving you ready-made content and clear documentation.
+
+Steps to Create a New Safety Meeting
+
+Steps to Create a New Safety Meeting
+
+Click Safety Meetings
+
+Select the blue Start a New Safety Meeting button
+
+Fill in the following details:
+Location: Choose a jobsite or general location (e.g., Office, Warehouse)
+Date & Time (Required)
+Meeting Leader: Select from dropdown (e.g., site supervisor)
+Attendees: Choose names from your system contact list
+Topic Name: Auto-filled based on the selected topic
+
+Location: Choose a jobsite or general location (e.g., Office, Warehouse)
+
+Date & Time (Required)
+
+Meeting Leader: Select from dropdown (e.g., site supervisor)
+
+Attendees: Choose names from your system contact list
+
+Topic Name: Auto-filled based on the selected topic
+
+Click Submit to save the meeting
+
+Editing or Deleting a Safety Meeting
+
+Click on an existing safety meeting to edit it
+
+To delete a record, click the 3 dot icon in the top-right corner and select Delete.
+
+Only users with Admin rights or given access can delete records
+
+Quick Tip: Why This Matters
+
+Holding and documenting Safety Meetings not only keeps your crew safe—it also protects your company from liability, boosts compliance with OSHA, and may even lower insurance premiums. Contractor Foreman’s tools streamline this process by giving you ready-made content and clear documentation.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						100%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

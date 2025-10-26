@@ -1,0 +1,161 @@
+Title: How to Assign Status Colors for Inspections – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-assign-status-colors-for-inspections/
+Module: Main
+================================================================================
+
+How to Assign Status Colors for Inspections
+< All Topics
+Main Inspections How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+< All Topics
+Main Inspections How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+< All Topics
+Main Inspections How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+
+Main Inspections How to Assign Status Colors for Inspections
+
+Main Inspections How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+
+Purpose
+
+Assigning colors to your inspection statuses allows for quick visual identification of each inspection’s outcome or phase. Whether you’re tracking Pass, Fail, or Re-Inspect, color coding makes it easier to prioritize and take action directly from the dashboard or reports.
+
+Why Use Status Colors?
+
+Improve visual clarity on the inspection dashboard
+Instantly identify urgent or failed inspections
+Customize your workflow to match internal standards
+Help field teams react faster by using visual indicators
+
+Where These Colors Appear:
+
+Inspections Dashboard (Card or List View)
+Project Reports and Summary Views
+Mobile and Desktop Dashboards
+Widgets or Tiles (if configured)
+
+Step-by-Step Instructions
+
+Accessing the Inspection Module
+
+1.        To get to inspections, hover over the Menu/Dashboard.
+
+2.        Then select Inspections under the Project Management section
+
+This will open the Inspection Module, where you can manage, track, and customize inspection records across all projects. The module is designed for flexibility and visibility—providing tools for detailed oversight, user-driven customization, and improved workflow.
+
+Step 4: Click on the inspection you want to change the status of.
+
+Step 5: Assign Colors to Each Status
+
+Click the drop down to change the status of the inspection
+
+How to Assign Status Colors for Inspections
+
+How to Assign Status Colors for Inspections
+
+Assigning colors to your inspection statuses allows for quick visual identification of each inspection’s outcome or phase. Whether you’re tracking Pass, Fail, or Re-Inspect, color coding makes it easier to prioritize and take action directly from the dashboard or reports.
+
+Why Use Status Colors?
+
+Improve visual clarity on the inspection dashboard
+
+Instantly identify urgent or failed inspections
+
+Customize your workflow to match internal standards
+
+Help field teams react faster by using visual indicators
+
+Where These Colors Appear:
+
+Inspections Dashboard (Card or List View)
+
+Project Reports and Summary Views
+
+Mobile and Desktop Dashboards
+
+Widgets or Tiles (if configured)
+
+Step-by-Step Instructions
+
+Accessing the Inspection Module
+
+1.        To get to inspections, hover over the Menu/Dashboard.
+
+2.        Then select Inspections under the Project Management section
+
+This will open the Inspection Module, where you can manage, track, and customize inspection records across all projects. The module is designed for flexibility and visibility—providing tools for detailed oversight, user-driven customization, and improved workflow.
+
+Step 4: Click on the inspection you want to change the status of.
+
+Step 5: Assign Colors to Each Status
+
+Click the drop down to change the status of the inspection
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

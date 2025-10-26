@@ -1,0 +1,118 @@
+Title: How do I generate an Invoice from the Schedule of Values? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-an-invoice-from-the-schedule-of-values/
+Module: Main
+================================================================================
+
+How do I generate an Invoice from the Schedule of Values?
+< All Topics
+Main Schedule of Values How do I generate an Invoice from the Schedule of Values?
+
+How do I generate an Invoice from the Schedule of Values?
+< All Topics
+Main Schedule of Values How do I generate an Invoice from the Schedule of Values?
+
+How do I generate an Invoice from the Schedule of Values?
+< All Topics
+Main Schedule of Values How do I generate an Invoice from the Schedule of Values?
+
+How do I generate an Invoice from the Schedule of Values?
+
+How do I generate an Invoice from the Schedule of Values?
+
+Main Schedule of Values How do I generate an Invoice from the Schedule of Values?
+
+Main Schedule of Values How do I generate an Invoice from the Schedule of Values?
+
+Schedule of Values
+
+Schedule of Values
+
+Schedule of Values
+
+How do I generate an Invoice from the Schedule of Values?
+
+How do I generate an Invoice from the Schedule of Values?
+
+How do I generate an Invoice from the Schedule of Values?
+
+To generate an Invoice from the Schedule of Values (SOV) simply click the 3 Dot Menu item in upper right corner of screen and select Add Invoice.
+
+Contractor Foreman will redirect you from the Projects module to the Invoices module.
+
+Once here, you will notice that the Project and Customer will be selected. We just need to click on the dropdown menu “Add Item to Invoice” and select the option “Import from Schedule of Values” as shown below.
+
+Then, you can select the items that you are intending to include in your Invoice to bill your customer. We will charge the customer for Plumbing and Electrical as shown below.
+
+For this exercise, we will charge 50% for Electrical (use the box on the right to type percentages), and we will charge $1,123.00 USD for Plumbing (use the box on the left to type the desired dollar amount) as shown below.
+
+Once done, save it and then you can submit it to your client by clicking on the 3 dot icon and then click on “Submit to Client”.
+
+Feel free to review this short video to see all the steps.
+
+To generate an Invoice from the Schedule of Values (SOV) simply click the 3 Dot Menu item in upper right corner of screen and select Add Invoice.
+
+Contractor Foreman will redirect you from the Projects module to the Invoices module.
+
+Once here, you will notice that the Project and Customer will be selected. We just need to click on the dropdown menu “Add Item to Invoice” and select the option “Import from Schedule of Values” as shown below.
+
+Then, you can select the items that you are intending to include in your Invoice to bill your customer. We will charge the customer for Plumbing and Electrical as shown below.
+
+For this exercise, we will charge 50% for Electrical (use the box on the right to type percentages), and we will charge $1,123.00 USD for Plumbing (use the box on the left to type the desired dollar amount) as shown below.
+
+Once done, save it and then you can submit it to your client by clicking on the 3 dot icon and then click on “Submit to Client”.
+
+Feel free to review this short video to see all the steps.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

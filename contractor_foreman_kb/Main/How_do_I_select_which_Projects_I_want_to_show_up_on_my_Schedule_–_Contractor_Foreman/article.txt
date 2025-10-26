@@ -1,0 +1,108 @@
+Title: How do I select which Projects I want to show up on my Schedule? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-select-which-projects-i-want-to-show-up-on-my-schedule/?seq_no=2
+Module: Main
+================================================================================
+
+How do I select which Projects I want to show up on my Schedule?
+< All Topics
+Main Schedule How do I select which Projects I want to show up on my Schedule?
+
+How do I select which Projects I want to show up on my Schedule?
+< All Topics
+Main Schedule How do I select which Projects I want to show up on my Schedule?
+
+How do I select which Projects I want to show up on my Schedule?
+< All Topics
+Main Schedule How do I select which Projects I want to show up on my Schedule?
+
+How do I select which Projects I want to show up on my Schedule?
+
+How do I select which Projects I want to show up on my Schedule?
+
+Main Schedule How do I select which Projects I want to show up on my Schedule?
+
+Main Schedule How do I select which Projects I want to show up on my Schedule?
+
+How do I select which Projects I want to show up on my Schedule?
+
+How do I select which Projects I want to show up on my Schedule?
+
+How do I select which Projects I want to show up on my Schedule?
+
+If you have multiple projects running simultaneously, you may want to control which ones appear on your scheduling dashboard. This can help reduce clutter and improve performance, especially if some projects are large or resource-intensive. Here’s a step-by-step guide on how to select which projects are displayed on your schedule.
+
+From the main Menu, click on the Schedule module. This will open the scheduling dashboard where your Gantt charts and task lists are managed.
+
+On the upper left-hand side of the Schedule module, you will see a button labeled Projects. Click this button to bring up a list of all the projects in your Contractor Foreman account.
+
+From the list that appears, you can select which projects you want to show on the Gantt chart. You can toggle the projects on or off by checking or unchecking them. This allows you to filter which projects appear on your schedule.
+
+It’s important to note that selecting too many projects, particularly large or complex ones, can slow down the performance of the Schedule module. This issue is typically related to the capacity of your graphics card.
+
+Once you’ve selected the projects you want to display, your Schedule will automatically update to reflect only those projects. You can now proceed to view, edit, and manage the Gantt charts and timelines for the selected projects.
+
+If you have multiple projects running simultaneously, you may want to control which ones appear on your scheduling dashboard. This can help reduce clutter and improve performance, especially if some projects are large or resource-intensive. Here’s a step-by-step guide on how to select which projects are displayed on your schedule.
+
+From the main Menu, click on the Schedule module. This will open the scheduling dashboard where your Gantt charts and task lists are managed.
+
+On the upper left-hand side of the Schedule module, you will see a button labeled Projects. Click this button to bring up a list of all the projects in your Contractor Foreman account.
+
+From the list that appears, you can select which projects you want to show on the Gantt chart. You can toggle the projects on or off by checking or unchecking them. This allows you to filter which projects appear on your schedule.
+
+It’s important to note that selecting too many projects, particularly large or complex ones, can slow down the performance of the Schedule module. This issue is typically related to the capacity of your graphics card.
+
+Once you’ve selected the projects you want to display, your Schedule will automatically update to reflect only those projects. You can now proceed to view, edit, and manage the Gantt charts and timelines for the selected projects.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

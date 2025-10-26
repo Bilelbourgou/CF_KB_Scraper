@@ -1,0 +1,92 @@
+Title: How to Un-Archive an Item? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-un-archive-an-item/
+Module: Main
+================================================================================
+
+How to Un-Archive an Item?
+< All Topics
+Main Getting Started How to Un-Archive an Item?
+
+How to Un-Archive an Item?
+< All Topics
+Main Getting Started How to Un-Archive an Item?
+
+How to Un-Archive an Item?
+< All Topics
+Main Getting Started How to Un-Archive an Item?
+
+How to Un-Archive an Item?
+
+How to Un-Archive an Item?
+
+Main Getting Started How to Un-Archive an Item?
+
+Main Getting Started How to Un-Archive an Item?
+
+How to Un-Archive an Item?
+
+How to Un-Archive an Item?
+
+How to Un-Archive an Item?
+
+Archiving Items is a handy way to keep your data out of the way, yet have access to when it’s needed. To Un-Archive an Item, please follow the below steps:
+
+Menu > Select Module > Click the Filter icon (to the right of the search field) > Change Status to Archived > Select Filter to Apply Changes > Select the Item within the list that you want to make Active. Once done, click on the > Action Button > Change Status to Active.
+
+Archiving Items is a handy way to keep your data out of the way, yet have access to when it’s needed. To Un-Archive an Item, please follow the below steps:
+
+Menu > Select Module > Click the Filter icon (to the right of the search field) > Change Status to Archived > Select Filter to Apply Changes > Select the Item within the list that you want to make Active. Once done, click on the > Action Button > Change Status to Active.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,408 @@
+Title: Adding a New Punchlist – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/adding-a-new-punchlist/
+Module: Main
+================================================================================
+
+Adding a New Punchlist
+< All Topics
+Main Punchlists Adding a New Punchlist
+
+Adding a New Punchlist
+< All Topics
+Main Punchlists Adding a New Punchlist
+
+Adding a New Punchlist
+< All Topics
+Main Punchlists Adding a New Punchlist
+
+Adding a New Punchlist
+
+Adding a New Punchlist
+
+Main Punchlists Adding a New Punchlist
+
+Main Punchlists Adding a New Punchlist
+
+Adding a New Punchlist
+
+Adding a New Punchlist
+
+Adding a New Punchlist
+
+Punchlists Module – Creating and Managing a New Punchlist
+
+Overview: Purpose of the Punchlist Feature
+
+The Punchlist Module in Contractor Foreman is a structured tool designed to help teams manage and track outstanding work items—often referred to as “punchlist items” or “deficiencies”—that must be addressed prior to project closeout. These items are typically identified during walkthroughs or final inspections, and can span across multiple trades, disciplines, and project phases.
+
+Using this module, project teams can:
+
+Log individual punch list items with detailed descriptions.
+Assign responsibility to subcontractors, vendors, or internal team members.
+Track completion status and deadlines.
+Communicate directly by emailing punch list reports from the system.
+
+Accessing the Punchlist Module
+
+To access the Punchlist Module:
+
+Navigate to the Main Menu,
+
+then select Punchlists from the Project Management category.
+
+This action will open the Punchlist dashboard where users can view existing punchlists, add new records, and filter based on project, status, or assigned company.
+
+Understanding Punchlists
+
+A Punchlist is a comprehensive record that includes:
+
+General project-level (project name, status, punchlist number).
+A list of individual items that require corrective work, input, or verification.
+Documentation including images, deadlines, and assigned responsibilities.
+
+Each Punchlist can contain one or more Punchlist Items, each treated as a distinct task with its own area, description, deadline, and company assignment.
+
+Note: Fields marked with an asterisk (*) are mandatory and must be completed in order to save the record.
+
+Steps to Add a New Punchlist
+
+Step 1: Access the Punchlist Section
+
+From the Main Menu:
+
+Click on Punchlists under the Project Management section.
+
+The Punchlist screen will appear showing existing punchlists and options to filter or create new entries.
+
+Click the “+ New Punchlist” button (typically located at the top or side of the interface depending on your view mode).
+
+Step 2: Complete the General Punchlist Information
+
+The initial punchlist form includes high-level fields that define the scope for the punchlist record.
+
+Field
+
+	
+
+Description
+
+
+
+
+Project*
+
+	
+
+Use the drop-down menu to select the project associated with this punchlist. This ensures that the punchlist is tied to the correct jobsite, client, and set of users.
+
+
+
+
+Status
+
+	
+
+Choose the current status of the punchlist (e.g., Open, In Progress, Completed). Do not set the status to Archive until all associated punchlist items are fully resolved.
+
+
+
+
+Title
+
+	
+
+A title for the punchlist.
+
+
+
+
+Punchlist #
+
+	
+
+The system will automatically generate a unique punchlist number for tracking and reference. This ensures consistency and avoids manual errors.
+
+Step 3: Add Punchlist Items
+
+After entering general punchlist data, you must populate the list with specific items that require attention.
+
+Click the “Add Item to Punchlist” button.
+This action opens a dedicated pop-up form to enter details for a single punchlist item.
+
+Fields in the Punchlist Item Form:
+
+Field
+
+	
+
+Definition and Best Practice
+
+
+
+
+Area*
+
+	
+
+Specify the precise location of the issue. Examples: “Bath #2,” “Southwest corner of Room 204,” or “Emergency Exit Signage near lobby.” Providing detailed spatial references helps the responsible party identify the issue location without confusion.
+
+
+
+
+Completion Date
+
+	
+
+Define the date by which the task should be completed. This creates accountability and helps prioritize urgent items.
+
+
+
+
+Assigned To*
+
+	
+
+Select the responsible party (company or individual) from the drop-down. Best practice: If more than one company is involved in resolving the issue, create separate punchlist items for each party. This maintains clarity and independent tracking.
+
+
+
+
+Description*
+
+	
+
+Provide a thorough explanation of the deficiency, task, or problem. Include necessary measurements, instructions, or references to specifications/drawings. Well-written descriptions reduce delays and misunderstandings.
+
+
+
+
+Images
+
+	
+
+Upload one or more images of the issue. Photos may be taken in real-time from your mobile device or uploaded from an existing gallery. Photos should clearly document the issue for review and record-keeping.
+
+Once the form is complete, click Confirm to save the punchlist item to the current punchlist.
+Repeat the process for each additional item you wish to include.
+
+Step 4: Submit or Save the Punchlist
+
+Once all necessary items have been added:
+
+Click the Submit button to save the full punchlist record.
+Alternatively, click the Blue Checkmark Box in the upper right-hand corner of the screen to save.
+
+Saving the punchlist locks in all entered information and makes the punchlist available for viewing, printing, or emailing.
+
+Step 5: Editing Existing Punchlists
+
+To modify a punchlist after it has been saved:
+
+Open the Punchlist record from the Punchlist dashboard.
+Select any Punchlist from the list of punchlist in the menu.
+
+Make necessary edits to either the general punchlist data or individual punchlist items.
+
+Click Submit again to save your changes.
+
+Additional Notes and Recommendations
+
+Data Accuracy: Ensure all descriptions and deadlines are accurate before submitting. Once shared, any inaccuracies can lead to confusion or delays.
+Audit Trail: Each punchlist and its associated items are time-stamped and user-attributed, forming an auditable trail of responsibility and timelines.
+Exporting/Emailing Punchlists: After creation, punchlists can be emailed directly to assigned companies or printed/exported as PDF reports. This promotes accountability and communication.
+Mobile Functionality: Punchlist items can be created directly from mobile devices in the field, including photo capture and voice-to-text for hands-free use.
+Project Status Integration: Items marked “Completed” may be reflected in the overall project completion tracking if integrated.
+
+Conclusion
+
+The Punchlist Module in Contractor Foreman offers an intuitive and structured way to manage post-construction and mid-project deficiencies, ensuring nothing falls through the cracks before final project delivery. By clearly defining areas, assigning responsible parties, and setting deadlines, teams can drive resolution effectively and maintain high standards of accountability across the jobsite.
+
+Punchlists Module – Creating and Managing a New Punchlist
+
+Punchlists Module – Creating and Managing a New Punchlist
+
+Overview: Purpose of the Punchlist Feature
+
+The Punchlist Module in Contractor Foreman is a structured tool designed to help teams manage and track outstanding work items—often referred to as “punchlist items” or “deficiencies”—that must be addressed prior to project closeout. These items are typically identified during walkthroughs or final inspections, and can span across multiple trades, disciplines, and project phases.
+
+Using this module, project teams can:
+
+Log individual punch list items with detailed descriptions.
+
+Assign responsibility to subcontractors, vendors, or internal team members.
+
+Track completion status and deadlines.
+
+Communicate directly by emailing punch list reports from the system.
+
+Accessing the Punchlist Module
+
+To access the Punchlist Module:
+
+Navigate to the Main Menu,
+
+then select Punchlists from the Project Management category.
+
+This action will open the Punchlist dashboard where users can view existing punchlists, add new records, and filter based on project, status, or assigned company.
+
+Understanding Punchlists
+
+A Punchlist is a comprehensive record that includes:
+
+General project-level (project name, status, punchlist number).
+
+A list of individual items that require corrective work, input, or verification.
+
+Documentation including images, deadlines, and assigned responsibilities.
+
+Each Punchlist can contain one or more Punchlist Items, each treated as a distinct task with its own area, description, deadline, and company assignment.
+
+Note: Fields marked with an asterisk (*) are mandatory and must be completed in order to save the record.
+
+Steps to Add a New Punchlist
+
+Step 1: Access the Punchlist Section
+
+From the Main Menu:
+
+Click on Punchlists under the Project Management section.
+
+The Punchlist screen will appear showing existing punchlists and options to filter or create new entries.
+
+Click the “+ New Punchlist” button (typically located at the top or side of the interface depending on your view mode).
+
+Step 2: Complete the General Punchlist Information
+
+The initial punchlist form includes high-level fields that define the scope for the punchlist record.
+
+Use the drop-down menu to select the project associated with this punchlist. This ensures that the punchlist is tied to the correct jobsite, client, and set of users.
+
+Choose the current status of the punchlist (e.g., Open, In Progress, Completed). Do not set the status to Archive until all associated punchlist items are fully resolved.
+
+A title for the punchlist.
+
+The system will automatically generate a unique punchlist number for tracking and reference. This ensures consistency and avoids manual errors.
+
+Step 3: Add Punchlist Items
+
+After entering general punchlist data, you must populate the list with specific items that require attention.
+
+Click the “Add Item to Punchlist” button.
+This action opens a dedicated pop-up form to enter details for a single punchlist item.
+
+Fields in the Punchlist Item Form:
+
+Definition and Best Practice
+
+Specify the precise location of the issue. Examples: “Bath #2,” “Southwest corner of Room 204,” or “Emergency Exit Signage near lobby.” Providing detailed spatial references helps the responsible party identify the issue location without confusion.
+
+Define the date by which the task should be completed. This creates accountability and helps prioritize urgent items.
+
+Select the responsible party (company or individual) from the drop-down. Best practice: If more than one company is involved in resolving the issue, create separate punchlist items for each party. This maintains clarity and independent tracking.
+
+Provide a thorough explanation of the deficiency, task, or problem. Include necessary measurements, instructions, or references to specifications/drawings. Well-written descriptions reduce delays and misunderstandings.
+
+Upload one or more images of the issue. Photos may be taken in real-time from your mobile device or uploaded from an existing gallery. Photos should clearly document the issue for review and record-keeping.
+
+Once the form is complete, click Confirm to save the punchlist item to the current punchlist.
+
+Repeat the process for each additional item you wish to include.
+
+Step 4: Submit or Save the Punchlist
+
+Once all necessary items have been added:
+
+Click the Submit button to save the full punchlist record.
+
+Alternatively, click the Blue Checkmark Box in the upper right-hand corner of the screen to save.
+
+Saving the punchlist locks in all entered information and makes the punchlist available for viewing, printing, or emailing.
+
+Step 5: Editing Existing Punchlists
+
+To modify a punchlist after it has been saved:
+
+Open the Punchlist record from the Punchlist dashboard.
+
+Select any Punchlist from the list of punchlist in the menu.
+
+Make necessary edits to either the general punchlist data or individual punchlist items.
+
+Click Submit again to save your changes.
+
+Additional Notes and Recommendations
+
+Data Accuracy: Ensure all descriptions and deadlines are accurate before submitting. Once shared, any inaccuracies can lead to confusion or delays.
+
+Audit Trail: Each punchlist and its associated items are time-stamped and user-attributed, forming an auditable trail of responsibility and timelines.
+
+Exporting/Emailing Punchlists: After creation, punchlists can be emailed directly to assigned companies or printed/exported as PDF reports. This promotes accountability and communication.
+
+Mobile Functionality: Punchlist items can be created directly from mobile devices in the field, including photo capture and voice-to-text for hands-free use.
+
+Project Status Integration: Items marked “Completed” may be reflected in the overall project completion tracking if integrated.
+
+The Punchlist Module in Contractor Foreman offers an intuitive and structured way to manage post-construction and mid-project deficiencies, ensuring nothing falls through the cracks before final project delivery. By clearly defining areas, assigning responsible parties, and setting deadlines, teams can drive resolution effectively and maintain high standards of accountability across the jobsite.
+
+Was this article helpful?
+    
+Tags:
+Add Punchlist
+New Punchlist
+Punchlist
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Add Punchlist
+New Punchlist
+Punchlist
+

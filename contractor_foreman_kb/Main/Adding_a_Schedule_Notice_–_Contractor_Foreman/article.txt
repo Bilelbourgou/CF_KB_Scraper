@@ -1,0 +1,198 @@
+Title: Adding a Schedule Notice – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/adding-a-schedule-notice/
+Module: Main
+================================================================================
+
+Adding a Schedule Notice
+< All Topics
+Main RFI & Notices Adding a Schedule Notice
+
+Adding a Schedule Notice
+< All Topics
+Main RFI & Notices Adding a Schedule Notice
+
+Adding a Schedule Notice
+< All Topics
+Main RFI & Notices Adding a Schedule Notice
+
+Adding a Schedule Notice
+
+Adding a Schedule Notice
+
+Main RFI & Notices Adding a Schedule Notice
+
+Main RFI & Notices Adding a Schedule Notice
+
+Adding a Schedule Notice
+
+Adding a Schedule Notice
+
+Adding a Schedule Notice
+
+Adding a Schedule Notice
+
+Purpose
+
+A Schedule Notice is used to communicate potential delays, changes, or concerns related to the construction schedule. Whether caused by weather, labor shortages, material delivery issues, or scope changes, schedule notices document the impact on timelines and help maintain accountability. These notices are key to managing expectations and avoiding disputes over project duration.
+
+Why Use a Schedule Notice?
+
+Construction schedules are dynamic, and many factors can cause changes. Using a Schedule Notice allows you to formally document and communicate these changes in real-time. It helps keep all stakeholders aligned, provides justification for time extensions when needed, and protects your company against potential liability for project delays.
+
+Steps to Add a Schedule Notice
+
+Navigate to the Main Menu
+
+Click on RFI & Notices
+
+From the submenu, select RFI & Notice
+
+Click:
+Schedule Notice
+
+Fill Out the Compliance Notice Form
+
+The form includes several important fields:
+
+Project*:
+Select the relevant project from the dropdown list.
+Title*:
+Enter the title.
+To*:
+Click the View/Select button to choose the recipient. These contacts will appear on the PDF version and any emails sent.
+Item #*:
+Enter the item number.
+Notice Type*:
+For schedule notices, choose between Update, Delay by Sub, or Delay by Weather.
+
+Date/Time*:
+Enter the date and time when the Compliance Notice is being issued.
+
+Final Steps
+
+Click Submit to save the Schedule Notice.
+
+Best Practices
+
+Always include photo documentation to support your description.
+Be as specific as possible in the issue and resolution fields to ensure clear communication.
+Use consistent naming for “From” and “To” fields for better tracking across reports.
+Archive notices only after the issue has been resolved and verified.
+
+Adding a Schedule Notice
+
+Adding a Schedule Notice
+
+A Schedule Notice is used to communicate potential delays, changes, or concerns related to the construction schedule. Whether caused by weather, labor shortages, material delivery issues, or scope changes, schedule notices document the impact on timelines and help maintain accountability. These notices are key to managing expectations and avoiding disputes over project duration.
+
+Why Use a Schedule Notice?
+
+Construction schedules are dynamic, and many factors can cause changes. Using a Schedule Notice allows you to formally document and communicate these changes in real-time. It helps keep all stakeholders aligned, provides justification for time extensions when needed, and protects your company against potential liability for project delays.
+
+Steps to Add a Schedule Notice
+
+Navigate to the Main Menu
+
+Click on RFI & Notices
+
+From the submenu, select RFI & Notice
+
+Click:
+Schedule Notice
+
+Fill Out the Compliance Notice Form
+
+The form includes several important fields:
+
+Project*:
+Select the relevant project from the dropdown list.
+
+Title*:
+Enter the title.
+
+To*:
+Click the View/Select button to choose the recipient. These contacts will appear on the PDF version and any emails sent.
+
+Item #*:
+Enter the item number.
+
+Notice Type*:
+For schedule notices, choose between Update, Delay by Sub, or Delay by Weather.
+
+Date/Time*:
+Enter the date and time when the Compliance Notice is being issued.
+
+Click Submit to save the Schedule Notice.
+
+Always include photo documentation to support your description.
+
+Be as specific as possible in the issue and resolution fields to ensure clear communication.
+
+Use consistent naming for “From” and “To” fields for better tracking across reports.
+
+Archive notices only after the issue has been resolved and verified.
+
+Was this article helpful?
+    
+Tags:
+Delay
+Notice
+Notifications
+Schedule
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Delay
+Notice
+Notifications
+Schedule
+

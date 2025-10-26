@@ -1,0 +1,108 @@
+Title: How can I display my Crew Schedule on the Monthly view of the Calendar? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-display-my-crew-schedule-on-the-monthly-view-of-the-calendar/
+Module: Main
+================================================================================
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+< All Topics
+Main Calendar How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+< All Topics
+Main Calendar How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+< All Topics
+Main Calendar How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+Main Calendar How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+Main Calendar How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+How can I display my Crew Schedule on the Monthly view of the Calendar?
+
+To display Crew Schedule on the monthly view of the Calendar, please go to the Calendar Module (Main Menu>Calendar) and on the top left, you will see a dropdown called Display options.
+
+Once that is selected, there should be a list of items in which Crew Schedule is one of them. Once this is checked, the Calendar should display the items in the month view. To ensure that it is the monthly view, the Month option must be selected as shown in the picture above.
+
+ 
+
+If the activities are not showing up, please make sure the employees and the Projects are selected from the top left corner buttons. Also, keep in mind that the crew schedule tasks/projects that were added from within the Crew Schedule will be shown. Tasks/Projects added to the Crew Schedule from the Service Tickets, Work Orders, time off request (directory) and Gantt chart, those will not be shown in the Crew Schedule, you will need to display Service Tickets or the module in question.
+
+To display Crew Schedule on the monthly view of the Calendar, please go to the Calendar Module (Main Menu>Calendar) and on the top left, you will see a dropdown called Display options.
+
+Once that is selected, there should be a list of items in which Crew Schedule is one of them. Once this is checked, the Calendar should display the items in the month view. To ensure that it is the monthly view, the Month option must be selected as shown in the picture above.
+
+If the activities are not showing up, please make sure the employees and the Projects are selected from the top left corner buttons. Also, keep in mind that the crew schedule tasks/projects that were added from within the Crew Schedule will be shown. Tasks/Projects added to the Crew Schedule from the Service Tickets, Work Orders, time off request (directory) and Gantt chart, those will not be shown in the Crew Schedule, you will need to display Service Tickets or the module in question.
+
+Was this article helpful?
+    
+Tags:
+Crew Schedule Monthly View
+Monthly View
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.5 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						25%
+					 					
+						4 Stars
+						 							
+						
+						25%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						50%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Crew Schedule Monthly View
+Monthly View
+
+Crew Schedule Monthly View
+

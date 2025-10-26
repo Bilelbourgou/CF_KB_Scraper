@@ -1,0 +1,91 @@
+Title: How to create daily log record from Time card? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-create-daily-log-record-from-time-card/
+Module: Main
+================================================================================
+
+How to create daily log record from Time card?
+< All Topics
+Main Daily Logs How to create daily log record from Time card?
+
+How to create daily log record from Time card?
+< All Topics
+Main Daily Logs How to create daily log record from Time card?
+
+How to create daily log record from Time card?
+< All Topics
+Main Daily Logs How to create daily log record from Time card?
+
+How to create daily log record from Time card?
+
+How to create daily log record from Time card?
+
+Main Daily Logs How to create daily log record from Time card?
+
+Main Daily Logs How to create daily log record from Time card?
+
+How to create daily log record from Time card?
+
+How to create daily log record from Time card?
+
+How to create daily log record from Time card?
+
+Firs you have the option to specify if a certain type of Role should be prompted to create a Daily Log when locking out. To enable this option, go to the Daily Logs Module, then click on the “gear” icon, which is at the top right corner of the screen. This will open the module settings, the daily log settings. Once there, under general settings you will see the “Daily Log Reminder”. Make sure you check the boxes for those roles to which you would like Contractor Foreman to remind to create a Daily Log when they clock out. In the image below you can see that we have enabled this function to Admin/Main, Admin, Lead Guy and Foreman.
+
+Next time any of your users with the roles selected clock out, they will be prompted to create a daily log as shown below. If you say yes, it will take you to the Daily Logs module and you will have to populate the required fields.
+
+Firs you have the option to specify if a certain type of Role should be prompted to create a Daily Log when locking out. To enable this option, go to the Daily Logs Module, then click on the “gear” icon, which is at the top right corner of the screen. This will open the module settings, the daily log settings. Once there, under general settings you will see the “Daily Log Reminder”. Make sure you check the boxes for those roles to which you would like Contractor Foreman to remind to create a Daily Log when they clock out. In the image below you can see that we have enabled this function to Admin/Main, Admin, Lead Guy and Foreman.
+
+Next time any of your users with the roles selected clock out, they will be prompted to create a daily log as shown below. If you say yes, it will take you to the Daily Logs module and you will have to populate the required fields.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

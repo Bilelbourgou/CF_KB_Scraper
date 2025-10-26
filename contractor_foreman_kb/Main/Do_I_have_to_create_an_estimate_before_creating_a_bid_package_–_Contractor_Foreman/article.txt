@@ -1,0 +1,128 @@
+Title: Do I have to create an estimate before creating a bid package? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/do-i-have-to-create-an-estimate-before-creating-a-bid-package/
+Module: Main
+================================================================================
+
+Do I have to create an estimate before creating a bid package?
+< All Topics
+Main Bid Manager Do I have to create an estimate before creating a bid package?
+
+Do I have to create an estimate before creating a bid package?
+< All Topics
+Main Bid Manager Do I have to create an estimate before creating a bid package?
+
+Do I have to create an estimate before creating a bid package?
+< All Topics
+Main Bid Manager Do I have to create an estimate before creating a bid package?
+
+Do I have to create an estimate before creating a bid package?
+
+Do I have to create an estimate before creating a bid package?
+
+Main Bid Manager Do I have to create an estimate before creating a bid package?
+
+Main Bid Manager Do I have to create an estimate before creating a bid package?
+
+Do I have to create an estimate before creating a bid package?
+
+Do I have to create an estimate before creating a bid package?
+
+Do I have to create an estimate before creating a bid package?
+
+Do I Have to Create an Estimate Before Creating a Bid Package?
+
+Yes, it is important to create an Estimate before creating a Bid Package in Contractor Foreman.
+
+Creating the Estimate first ensures that your scope of work, quantities, and cost structure are properly defined before you begin inviting bids. The Bid Package will then pull its information directly from the Estimate, allowing for accurate and consistent pricing across all bidders.
+
+Why This Step Matters
+
+By creating the Estimate first:
+
+You ensure the Bid Package reflects the most accurate and up-to-date scope.
+
+Bidders receive clear and complete information.
+
+You avoid duplicate entry or inconsistencies between your Estimate and Bid Package.
+
+Summary
+
+Always start by creating your Estimate. Once complete, you can use it to build your Bid Package, helping you maintain data consistency and streamline the bidding process.
+
+Do I Have to Create an Estimate Before Creating a Bid Package?
+
+Yes, it is important to create an Estimate before creating a Bid Package in Contractor Foreman.
+
+Creating the Estimate first ensures that your scope of work, quantities, and cost structure are properly defined before you begin inviting bids. The Bid Package will then pull its information directly from the Estimate, allowing for accurate and consistent pricing across all bidders.
+
+Why This Step Matters
+
+By creating the Estimate first:
+
+You ensure the Bid Package reflects the most accurate and up-to-date scope.
+
+You ensure the Bid Package reflects the most accurate and up-to-date scope.
+
+Bidders receive clear and complete information.
+
+Bidders receive clear and complete information.
+
+You avoid duplicate entry or inconsistencies between your Estimate and Bid Package.
+
+You avoid duplicate entry or inconsistencies between your Estimate and Bid Package.
+
+Always start by creating your Estimate. Once complete, you can use it to build your Bid Package, helping you maintain data consistency and streamline the bidding process.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.5 out of 5 stars
+			6 ratings		 					
+						5 Stars
+						 							
+						
+						33%
+					 					
+						4 Stars
+						 							
+						
+						33%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						33%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

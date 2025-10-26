@@ -1,0 +1,222 @@
+Title: How do I print a Punchlist? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-print-a-punchlist/
+Module: Main
+================================================================================
+
+How do I print a Punchlist?
+< All Topics
+Main Punchlists How do I print a Punchlist?
+
+How do I print a Punchlist?
+< All Topics
+Main Punchlists How do I print a Punchlist?
+
+How do I print a Punchlist?
+< All Topics
+Main Punchlists How do I print a Punchlist?
+
+How do I print a Punchlist?
+
+How do I print a Punchlist?
+
+Main Punchlists How do I print a Punchlist?
+
+Main Punchlists How do I print a Punchlist?
+
+How do I print a Punchlist?
+
+How do I print a Punchlist?
+
+How do I print a Punchlist?
+
+How to Print a Punchlist
+
+Purpose
+
+Printing a punchlist allows users to generate a physical or digital hard copy of all punchlist items associated with a specific project. This is essential for field coordination, contractor accountability, project closeout meetings, and documentation. A printed punchlist can be distributed during on-site inspections, used for manual sign-off, or kept for compliance and audit purposes.
+
+Contractor Foreman offers an intuitive method to generate and print punchlists through its integrated PDF generation and export features.
+
+Step-by-Step Process to Print a Punchlist
+
+Step 1: Navigate to the Punchlist Module
+
+From the Main Menu, select Punchlists under the Project Management section.
+
+This opens the Punchlists dashboard where all created punchlists are displayed in a list or tile view.
+
+Step 2: Select the Punchlist to Print
+
+Locate the specific Punchlist you wish to print.
+You can use available filters (by project, date, or status) to narrow down the search.
+Click on the desired Punchlist to open it and see additional detailed for the punchlist.
+
+Step 3: Generate the Printable Version (PDF)
+
+While viewing the punchlist in  , locate the Actions dropdown menu.
+
+Click on Actions, then choose View PDF.
+This command opens a formatted PDF preview of the punchlist.
+The PDF includes punchlist information (project, punchlist number, status, created by) and all associated punchlist items, each with descriptions, assigned parties, due dates, and images (if added).
+Once the PDF is displayed, look in the upper-right corner of the PDF viewer window.
+Click the Print icon or use your browser’s print command
+In the Print Dialog:
+Choose your preferred printer.
+Set page orientation (portrait or landscape) depending on the layout.
+Adjust margins or scale as needed.
+Click Print to generate a hard copy.
+
+Optional: Email the PDF Directly
+
+In addition to printing, you can also email the PDF directly from within Contractor Foreman:
+
+Instead of choosing View PDF, click Email PDF from the same Actions dropdown.
+A dialog box will open allowing you to:
+Enter the recipient’s email address.
+Include a message.
+Send the punchlist PDF as an attachment instantly.
+
+This is particularly useful for distributing punchlists to subcontractors or field personnel without downloading or printing.
+
+Summary of Benefits
+
+Convenience: Print or email directly from the system with minimal steps.
+Consistency: Automatically formatted reports ensure standardization across teams.
+Accountability: Printed punchlists provide a clear record of responsibilities and deadlines.
+Compliance: Maintains documentation required for final walkthroughs and project handover.
+
+How to Print a Punchlist
+
+How to Print a Punchlist
+
+Printing a punchlist allows users to generate a physical or digital hard copy of all punchlist items associated with a specific project. This is essential for field coordination, contractor accountability, project closeout meetings, and documentation. A printed punchlist can be distributed during on-site inspections, used for manual sign-off, or kept for compliance and audit purposes.
+
+Contractor Foreman offers an intuitive method to generate and print punchlists through its integrated PDF generation and export features.
+
+Step-by-Step Process to Print a Punchlist
+
+Step 1: Navigate to the Punchlist Module
+
+From the Main Menu, select Punchlists under the Project Management section.
+
+This opens the Punchlists dashboard where all created punchlists are displayed in a list or tile view.
+
+Step 2: Select the Punchlist to Print
+
+Locate the specific Punchlist you wish to print.
+
+You can use available filters (by project, date, or status) to narrow down the search.
+
+Click on the desired Punchlist to open it and see additional detailed for the punchlist.
+
+Step 3: Generate the Printable Version (PDF)
+
+While viewing the punchlist in  , locate the Actions dropdown menu.
+
+Click on Actions, then choose View PDF.
+This command opens a formatted PDF preview of the punchlist.
+The PDF includes punchlist information (project, punchlist number, status, created by) and all associated punchlist items, each with descriptions, assigned parties, due dates, and images (if added).
+
+This command opens a formatted PDF preview of the punchlist.
+
+The PDF includes punchlist information (project, punchlist number, status, created by) and all associated punchlist items, each with descriptions, assigned parties, due dates, and images (if added).
+
+Once the PDF is displayed, look in the upper-right corner of the PDF viewer window.
+
+Click the Print icon or use your browser’s print command
+
+In the Print Dialog:
+Choose your preferred printer.
+Set page orientation (portrait or landscape) depending on the layout.
+Adjust margins or scale as needed.
+Click Print to generate a hard copy.
+
+Choose your preferred printer.
+
+Set page orientation (portrait or landscape) depending on the layout.
+
+Adjust margins or scale as needed.
+
+Click Print to generate a hard copy.
+
+Optional: Email the PDF Directly
+
+In addition to printing, you can also email the PDF directly from within Contractor Foreman:
+
+Instead of choosing View PDF, click Email PDF from the same Actions dropdown.
+
+A dialog box will open allowing you to:
+Enter the recipient’s email address.
+Include a message.
+Send the punchlist PDF as an attachment instantly.
+
+Enter the recipient’s email address.
+
+Include a message.
+
+Send the punchlist PDF as an attachment instantly.
+
+This is particularly useful for distributing punchlists to subcontractors or field personnel without downloading or printing.
+
+Summary of Benefits
+
+Convenience: Print or email directly from the system with minimal steps.
+
+Consistency: Automatically formatted reports ensure standardization across teams.
+
+Accountability: Printed punchlists provide a clear record of responsibilities and deadlines.
+
+Compliance: Maintains documentation required for final walkthroughs and project handover.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

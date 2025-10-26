@@ -1,0 +1,133 @@
+Title: How do I avoid duplicate Cost Codes when I import a new CSV file? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-avoid-duplicate-cost-codes-when-i-import-a-new-csv-file/
+Module: Main
+================================================================================
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+< All Topics
+Main Cost Codes How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+< All Topics
+Main Cost Codes How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+< All Topics
+Main Cost Codes How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+Main Cost Codes How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+Main Cost Codes How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+How do I avoid duplicate Cost Codes when I import a new CSV file?
+
+When importing cost codes from a CSV file into Contractor Foreman, it’s important to avoid creating duplicate cost codes that could lead to confusion or disorganization within your system. Contractor Foreman has built-in features to prevent exact duplicates from being imported. However, it’s always good to follow a few steps to ensure smooth importing and accurate management of your cost codes.
+
+How Contractor Foreman Handles Duplicate Cost Codes
+
+Exact Matches Not Imported: If a cost code already exists in your system with the exact parent code and child code numbering, it will not be re-imported from the CSV file.
+
+But if the parent code is different, or the child code number varies (even slightly), and it doesn’t already exist under that specific parent code, the system will treat it as a new entry and import it.
+
+Steps to Avoid Duplicate Cost Codes
+
+Export Your Current Cost Codes List: Before importing a new CSV file, first export your existing cost codes to ensure you have a reference of what’s already in the system.
+
+Go to Settings and then to the Cost Codes section. Click the Action button in the upper left corner of the screen and select Export Cost Codes. This will download a CSV file of your current cost codes.
+
+Adjust and Review Your New List: Open the exported CSV file and compare it with your new list of cost codes that you intend to import. If you find any cost codes that already exist, you can remove them from your new list to avoid importing duplicates.
+
+Import the Adjusted List: Once you’ve reviewed and adjusted your list, you can proceed with importing it. Ensure the file follows the correct CSV template format for cost code imports in Contractor Foreman. To import, go to Settings > Cost Codes, click the Action button, and select Import Cost Codes (From File).
+
+Important Notes
+
+Used Cost Codes Cannot Be Deleted: Once a cost code has been used in any module of Contractor Foreman, it cannot be deleted. However, you can archive it if it’s no longer needed.
+
+Archiving Cost Codes: To archive a cost code, go to Settings > Cost Codes and click the archive icon next to the cost code you wish to hide. Archived codes will no longer appear in your active lists but remain in your system for reference.
+
+By following these steps, you can efficiently avoid duplicates while importing new cost codes into Contractor Foreman and maintain a clean and organized list of codes.
+
+When importing cost codes from a CSV file into Contractor Foreman, it’s important to avoid creating duplicate cost codes that could lead to confusion or disorganization within your system. Contractor Foreman has built-in features to prevent exact duplicates from being imported. However, it’s always good to follow a few steps to ensure smooth importing and accurate management of your cost codes.
+
+How Contractor Foreman Handles Duplicate Cost Codes
+
+Exact Matches Not Imported: If a cost code already exists in your system with the exact parent code and child code numbering, it will not be re-imported from the CSV file.
+
+But if the parent code is different, or the child code number varies (even slightly), and it doesn’t already exist under that specific parent code, the system will treat it as a new entry and import it.
+
+Steps to Avoid Duplicate Cost Codes
+
+Export Your Current Cost Codes List: Before importing a new CSV file, first export your existing cost codes to ensure you have a reference of what’s already in the system.
+
+Go to Settings and then to the Cost Codes section. Click the Action button in the upper left corner of the screen and select Export Cost Codes. This will download a CSV file of your current cost codes.
+
+Adjust and Review Your New List: Open the exported CSV file and compare it with your new list of cost codes that you intend to import. If you find any cost codes that already exist, you can remove them from your new list to avoid importing duplicates.
+
+Import the Adjusted List: Once you’ve reviewed and adjusted your list, you can proceed with importing it. Ensure the file follows the correct CSV template format for cost code imports in Contractor Foreman. To import, go to Settings > Cost Codes, click the Action button, and select Import Cost Codes (From File).
+
+Used Cost Codes Cannot Be Deleted: Once a cost code has been used in any module of Contractor Foreman, it cannot be deleted. However, you can archive it if it’s no longer needed.
+
+Archiving Cost Codes: To archive a cost code, go to Settings > Cost Codes and click the archive icon next to the cost code you wish to hide. Archived codes will no longer appear in your active lists but remain in your system for reference.
+
+By following these steps, you can efficiently avoid duplicates while importing new cost codes into Contractor Foreman and maintain a clean and organized list of codes.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

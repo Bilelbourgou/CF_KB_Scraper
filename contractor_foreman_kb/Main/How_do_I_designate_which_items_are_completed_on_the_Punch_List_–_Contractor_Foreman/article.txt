@@ -1,0 +1,124 @@
+Title: How do I designate which items are completed on the Punch List? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-designate-which-items-are-completed-on-the-punch-list/
+Module: Main
+================================================================================
+
+How do I designate which items are completed on the Punch List?
+< All Topics
+Main Punchlists How do I designate which items are completed on the Punch List?
+
+How do I designate which items are completed on the Punch List?
+< All Topics
+Main Punchlists How do I designate which items are completed on the Punch List?
+
+How do I designate which items are completed on the Punch List?
+< All Topics
+Main Punchlists How do I designate which items are completed on the Punch List?
+
+How do I designate which items are completed on the Punch List?
+
+How do I designate which items are completed on the Punch List?
+
+Main Punchlists How do I designate which items are completed on the Punch List?
+
+Main Punchlists How do I designate which items are completed on the Punch List?
+
+How do I designate which items are completed on the Punch List?
+
+How do I designate which items are completed on the Punch List?
+
+How do I designate which items are completed on the Punch List?
+
+Punch List Completion
+
+A Punch List will always have a list of items that need to be completed. When these items are checked, they are automatically marked as complete.
+
+However, the Punch List itself will only change to “Completed” once:
+
+All items have been checked, and
+
+The Completed date is selected.
+
+1. Ensure All Items Are Checked
+
+The Punch List status will only change to “Complete” once every item in all checklists within the Punch List is checked. Double-check that you have marked every item as completed.
+
+2. Automatic Status Update
+
+Once all items are checked and the Completed date is selected, the status of the Punch List should automatically update to “Complete.” There is no need to manually change the status—this is handled by the system.
+
+Punch List Completion
+
+A Punch List will always have a list of items that need to be completed. When these items are checked, they are automatically marked as complete.
+
+However, the Punch List itself will only change to “Completed” once:
+
+All items have been checked, and
+
+All items have been checked, and
+
+The Completed date is selected.
+
+The Completed date is selected.
+
+1. Ensure All Items Are Checked
+
+The Punch List status will only change to “Complete” once every item in all checklists within the Punch List is checked. Double-check that you have marked every item as completed.
+
+2. Automatic Status Update
+
+Once all items are checked and the Completed date is selected, the status of the Punch List should automatically update to “Complete.” There is no need to manually change the status—this is handled by the system.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

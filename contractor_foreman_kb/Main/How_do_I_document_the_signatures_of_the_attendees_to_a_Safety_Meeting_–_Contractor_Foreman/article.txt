@@ -1,0 +1,200 @@
+Title: How do I document the signatures of the attendees to a Safety Meeting? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-document-the-signatures-of-the-attendees-to-a-safety-meeting/
+Module: Main
+================================================================================
+
+How do I document the signatures of the attendees to a Safety Meeting?
+< All Topics
+Main Safety Meetings How do I document the signatures of the attendees to a Safety Meeting?
+
+How do I document the signatures of the attendees to a Safety Meeting?
+< All Topics
+Main Safety Meetings How do I document the signatures of the attendees to a Safety Meeting?
+
+How do I document the signatures of the attendees to a Safety Meeting?
+< All Topics
+Main Safety Meetings How do I document the signatures of the attendees to a Safety Meeting?
+
+How do I document the signatures of the attendees to a Safety Meeting?
+
+How do I document the signatures of the attendees to a Safety Meeting?
+
+Main Safety Meetings How do I document the signatures of the attendees to a Safety Meeting?
+
+Main Safety Meetings How do I document the signatures of the attendees to a Safety Meeting?
+
+How do I document the signatures of the attendees to a Safety Meeting?
+
+How do I document the signatures of the attendees to a Safety Meeting?
+
+How do I document the signatures of the attendees to a Safety Meeting?
+
+How to Document Attendee Signatures in a Safety Meeting
+
+Purpose
+
+Capturing attendee signatures is an important part of safety compliance. It shows that participants were present, understood the safety topic discussed, and acknowledged their responsibility on the jobsite. These signatures serve as legal and professional proof of meeting participation and are especially helpful during audits, inspections, or internal reviews.
+
+Why You Should Capture Signatures
+
+Meet OSHA and jobsite compliance requirements
+Provide proof of training or safety orientation
+Reinforce accountability among field staff
+Ensure that workers are aware of hazards discussed
+Keep a digital record instead of using paperwork that could get lost
+
+Steps to Add Attendee Signatures
+
+Go to the Main Menu
+
+Select Safety Meetings from the menu options
+
+In the list view, find the Safety Meeting you want to update
+Use search or filters if needed
+Click on the meeting title to open it
+
+Scroll down through the Safety Meeting details until you reach the Signatures section to see who has signed their signature.
+
+5.        Review the meeting details and make sure all required fields (like Topic, Attendees, and Notes) are filled out
+
+Download the meeting as a PDF
+Click the 3-dot icon on the top right and select View/Email PDF
+
+Choose “Download PDF” from the dropdown
+
+7.        Print the downloaded PDF
+
+You’ll see signature fields at the bottom
+Hand this printed form to each attendee for manual signature
+
+8.        Once signed, you can scan or take a photo of the signed form and upload it back into the Safety Meeting using “Add Attachment”
+
+Helpful Tips
+
+If a worker is not listed in the dropdown, make sure they are added as a contact or employee in your system
+Consider using mobile or tablet devices in the field to make live signing faster and easier
+You can also take a photo of a physical sign-in sheet and attach it under the “Add an Attachment” section if needed (as a backup or visual proof)
+
+Why This Matters
+
+Digital signatures remove the hassle of managing paperwork and provide secure, time-stamped evidence that your team is receiving proper safety briefings. It’s also a professional way to ensure that all workers are aligned with your site-specific safety expectations.
+
+How to Document Attendee Signatures in a Safety Meeting
+
+How to Document Attendee Signatures in a Safety Meeting
+
+Capturing attendee signatures is an important part of safety compliance. It shows that participants were present, understood the safety topic discussed, and acknowledged their responsibility on the jobsite. These signatures serve as legal and professional proof of meeting participation and are especially helpful during audits, inspections, or internal reviews.
+
+Why You Should Capture Signatures
+
+Meet OSHA and jobsite compliance requirements
+
+Provide proof of training or safety orientation
+
+Reinforce accountability among field staff
+
+Ensure that workers are aware of hazards discussed
+
+Keep a digital record instead of using paperwork that could get lost
+
+Steps to Add Attendee Signatures
+
+Go to the Main Menu
+
+Select Safety Meetings from the menu options
+
+In the list view, find the Safety Meeting you want to update
+Use search or filters if needed
+Click on the meeting title to open it
+
+Use search or filters if needed
+
+Click on the meeting title to open it
+
+Scroll down through the Safety Meeting details until you reach the Signatures section to see who has signed their signature.
+
+5.        Review the meeting details and make sure all required fields (like Topic, Attendees, and Notes) are filled out
+
+Download the meeting as a PDF
+Click the 3-dot icon on the top right and select View/Email PDF
+
+Click the 3-dot icon on the top right and select View/Email PDF
+
+Choose “Download PDF” from the dropdown
+
+Choose “Download PDF” from the dropdown
+
+7.        Print the downloaded PDF
+
+You’ll see signature fields at the bottom
+Hand this printed form to each attendee for manual signature
+
+You’ll see signature fields at the bottom
+
+Hand this printed form to each attendee for manual signature
+
+8.        Once signed, you can scan or take a photo of the signed form and upload it back into the Safety Meeting using “Add Attachment”
+
+If a worker is not listed in the dropdown, make sure they are added as a contact or employee in your system
+
+Consider using mobile or tablet devices in the field to make live signing faster and easier
+
+You can also take a photo of a physical sign-in sheet and attach it under the “Add an Attachment” section if needed (as a backup or visual proof)
+
+Why This Matters
+
+Digital signatures remove the hassle of managing paperwork and provide secure, time-stamped evidence that your team is receiving proper safety briefings. It’s also a professional way to ensure that all workers are aligned with your site-specific safety expectations.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.5 out of 5 stars
+			5 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						20%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						80%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

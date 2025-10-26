@@ -1,0 +1,144 @@
+Title: How do I calculate Payroll? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-calculate-payroll/?seq_no=2
+Module: Main
+================================================================================
+
+How do I calculate Payroll?
+< All Topics
+Main Time Cards How do I calculate Payroll?
+
+How do I calculate Payroll?
+< All Topics
+Main Time Cards How do I calculate Payroll?
+
+How do I calculate Payroll?
+< All Topics
+Main Time Cards How do I calculate Payroll?
+
+How do I calculate Payroll?
+
+How do I calculate Payroll?
+
+Main Time Cards How do I calculate Payroll?
+
+Main Time Cards How do I calculate Payroll?
+
+How do I calculate Payroll?
+
+How do I calculate Payroll?
+
+How do I calculate Payroll?
+
+The Time Card can total up the hours for the employees and the payout amount based on the Wage Rate. Also, as a complementary feature, you can get reports with the Burden Rate and Billing Rate of your labor force.
+
+How do I get a report from Contractor Foreman that shows the total amount of hours and the payout amount based on the Wage Rate?
+
+Go to the Main Menu, Documents section, Reports. Once here, at the bottom of the screen you can see a whole section named “Time Card Report”. Expand the section and you will have the option to download 4 different reports.
+
+In this article, we encourage you to download and try the report “Time Activity (Most Popular)”. Click on the blue view button of the “Time Activity (Most Popular)” report and a pop-up window will appear.
+
+Select the Date Range, the Employee(s), Project(s), pick your Optional Columns, use the Labor Rate of your preference and group the information however you would like to get this report, then click on the blue button “Generate Report”.
+
+If you picked the Excel format, you will get a spreadsheet that will contain all the information that comes from the Time Cards Module.
+
+Another thing to remember is that the reports can be exported from Contractor Foreman and imported into a payroll processing system such as Gusto for wage payments. Also, if you integrate Contractor Foreman with QuickBooks, Time Card data only syncs one-way from Contractor Foreman to QuickBooks. We do not transfer how much your employee is to be paid – QuickBooks handles that.
+
+Also, you can read: Basics of Directory
+
+Also, you can read: How Do I Integrate with QuickBooks?
+
+The Time Card can total up the hours for the employees and the payout amount based on the Wage Rate. Also, as a complementary feature, you can get reports with the Burden Rate and Billing Rate of your labor force.
+
+How do I get a report from Contractor Foreman that shows the total amount of hours and the payout amount based on the Wage Rate?
+
+Go to the Main Menu, Documents section, Reports. Once here, at the bottom of the screen you can see a whole section named “Time Card Report”. Expand the section and you will have the option to download 4 different reports.
+
+In this article, we encourage you to download and try the report “Time Activity (Most Popular)”. Click on the blue view button of the “Time Activity (Most Popular)” report and a pop-up window will appear.
+
+Select the Date Range, the Employee(s), Project(s), pick your Optional Columns, use the Labor Rate of your preference and group the information however you would like to get this report, then click on the blue button “Generate Report”.
+
+If you picked the Excel format, you will get a spreadsheet that will contain all the information that comes from the Time Cards Module.
+
+Another thing to remember is that the reports can be exported from Contractor Foreman and imported into a payroll processing system such as Gusto for wage payments. Also, if you integrate Contractor Foreman with QuickBooks, Time Card data only syncs one-way from Contractor Foreman to QuickBooks. We do not transfer how much your employee is to be paid – QuickBooks handles that.
+
+Also, you can read: Basics of Directory
+
+Also, you can read: How Do I Integrate with QuickBooks?
+
+Was this article helpful?
+    
+Tags:
+Burden Rate
+Hours per week
+Hours worked
+Time card report
+Time Cards
+Timecards reports
+Wage
+Wage Rate
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.2 out of 5 stars
+			13 ratings		 					
+						5 Stars
+						 							
+						
+						8%
+					 					
+						4 Stars
+						 							
+						
+						31%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						62%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Burden Rate
+Hours per week
+Hours worked
+Time card report
+Time Cards
+Timecards reports
+Wage
+Wage Rate
+
+Time card report
+
+Timecards reports
+

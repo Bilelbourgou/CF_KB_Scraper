@@ -1,0 +1,108 @@
+Title: How do I create a Schedule from the line items in my Estimate? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-create-a-schedule-from-the-line-items-in-my-estimate/
+Module: Main
+================================================================================
+
+How do I create a Schedule from the line items in my Estimate?
+< All Topics
+Main Schedule How do I create a Schedule from the line items in my Estimate?
+
+How do I create a Schedule from the line items in my Estimate?
+< All Topics
+Main Schedule How do I create a Schedule from the line items in my Estimate?
+
+How do I create a Schedule from the line items in my Estimate?
+< All Topics
+Main Schedule How do I create a Schedule from the line items in my Estimate?
+
+How do I create a Schedule from the line items in my Estimate?
+
+How do I create a Schedule from the line items in my Estimate?
+
+Main Schedule How do I create a Schedule from the line items in my Estimate?
+
+Main Schedule How do I create a Schedule from the line items in my Estimate?
+
+How do I create a Schedule from the line items in my Estimate?
+
+How do I create a Schedule from the line items in my Estimate?
+
+How do I create a Schedule from the line items in my Estimate?
+
+Creating a schedule directly from your Estimate in Contractor Foreman reduces manual data entry and ensures that all costed work items are accounted for in your project schedule.
+
+When you manually change the Estimate Status to Approved, the system will display a pop-up window with several options.
+
+Select the option “Create Schedule from Estimate?” and click Confirm to proceed. Contractor Foreman will automatically generate schedule tasks based on the line items in your estimate, allowing for a smoother transition from planning to execution.
+
+However, this feature is not Available for Online-Approved Estimates. If a customer approves the estimate online, the “Create Schedule from Estimate” option will not be triggered.
+
+You can manually change the Estimate Status back to Estimating and then re-approve it to get the pop-up box again. However, it is not recommended to repeatedly change the estimate status after approval, as it may affect reporting and workflow accuracy.
+
+By utilising this feature, you can enhance project planning efficiency and ensure that all estimated work is properly scheduled.
+
+Creating a schedule directly from your Estimate in Contractor Foreman reduces manual data entry and ensures that all costed work items are accounted for in your project schedule.
+
+When you manually change the Estimate Status to Approved, the system will display a pop-up window with several options.
+
+Select the option “Create Schedule from Estimate?” and click Confirm to proceed. Contractor Foreman will automatically generate schedule tasks based on the line items in your estimate, allowing for a smoother transition from planning to execution.
+
+However, this feature is not Available for Online-Approved Estimates. If a customer approves the estimate online, the “Create Schedule from Estimate” option will not be triggered.
+
+You can manually change the Estimate Status back to Estimating and then re-approve it to get the pop-up box again. However, it is not recommended to repeatedly change the estimate status after approval, as it may affect reporting and workflow accuracy.
+
+By utilising this feature, you can enhance project planning efficiency and ensure that all estimated work is properly scheduled.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.4 out of 5 stars
+			7 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						43%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						14%
+					 					
+						1 Stars
+						 							
+						
+						43%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

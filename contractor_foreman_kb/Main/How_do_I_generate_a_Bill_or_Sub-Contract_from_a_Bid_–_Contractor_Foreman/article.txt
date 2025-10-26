@@ -1,0 +1,132 @@
+Title: How do I generate a Bill or Sub-Contract from a Bid? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-a-bill-or-sub-contract-from-a-bid/
+Module: Main
+================================================================================
+
+How do I generate a Bill or Sub-Contract from a Bid?
+< All Topics
+Main Bills How do I generate a Bill or Sub-Contract from a Bid?
+
+How do I generate a Bill or Sub-Contract from a Bid?
+< All Topics
+Main Bills How do I generate a Bill or Sub-Contract from a Bid?
+
+How do I generate a Bill or Sub-Contract from a Bid?
+< All Topics
+Main Bills How do I generate a Bill or Sub-Contract from a Bid?
+
+How do I generate a Bill or Sub-Contract from a Bid?
+
+How do I generate a Bill or Sub-Contract from a Bid?
+
+Main Bills How do I generate a Bill or Sub-Contract from a Bid?
+
+Main Bills How do I generate a Bill or Sub-Contract from a Bid?
+
+How do I generate a Bill or Sub-Contract from a Bid?
+
+How do I generate a Bill or Sub-Contract from a Bid?
+
+How do I generate a Bill or Sub-Contract from a Bid?
+
+Creating a Subcontract or Purchase Order from an Estimate
+
+In Contractor Foreman, you cannot create a Bill directly from an Estimate. However, you can create a Subcontract (SC) or Purchase Order (PO) from an Estimate using one of two methods. Both options make it easy to transition from estimating to procurement once your bid is approved.
+
+Method 1: Using the Bid Manager
+
+When bids are received through the Bid Manager, you can mark one of the bids as Awarded.
+Once your Estimate is marked as Approved, check the “Create Procurement Tab” option. Contractor Foreman will automatically generate the corresponding Purchase Order (PO) or Subcontract (SC) for you.
+
+Method 2: Using the Assigned-To Field
+
+Alternatively, you can use the Assigned To field within the Estimate line item pop-up box.
+After assigning a vendor or subcontractor in this field, mark your Estimate as Approved and again check the “Create Procurement Tab” option. Contractor Foreman will then write the PO or SC automatically.
+
+Summary
+Action	Result
+Award bid in Bid Manager, approve Estimate, check “Create Procurement Tab”	Automatically creates PO or SC
+Assign vendor/subcontractor in Estimate line item, approve Estimate, check “Create Procurement Tab”	Automatically creates PO or SC
+Key Takeaway
+
+ 
+
+While Bills cannot be created from Estimates, these two methods ensure a smooth and automated workflow from Estimating → Procurement, minimizing manual entry and keeping your project documentation consistent.
+
+Creating a Subcontract or Purchase Order from an Estimate
+
+In Contractor Foreman, you cannot create a Bill directly from an Estimate. However, you can create a Subcontract (SC) or Purchase Order (PO) from an Estimate using one of two methods. Both options make it easy to transition from estimating to procurement once your bid is approved.
+
+Method 1: Using the Bid Manager
+
+When bids are received through the Bid Manager, you can mark one of the bids as Awarded.
+Once your Estimate is marked as Approved, check the “Create Procurement Tab” option. Contractor Foreman will automatically generate the corresponding Purchase Order (PO) or Subcontract (SC) for you.
+
+Method 2: Using the Assigned-To Field
+
+Alternatively, you can use the Assigned To field within the Estimate line item pop-up box.
+After assigning a vendor or subcontractor in this field, mark your Estimate as Approved and again check the “Create Procurement Tab” option. Contractor Foreman will then write the PO or SC automatically.
+
+Action	Result
+Award bid in Bid Manager, approve Estimate, check “Create Procurement Tab”	Automatically creates PO or SC
+Assign vendor/subcontractor in Estimate line item, approve Estimate, check “Create Procurement Tab”	Automatically creates PO or SC
+
+Action	Result
+Award bid in Bid Manager, approve Estimate, check “Create Procurement Tab”	Automatically creates PO or SC
+Assign vendor/subcontractor in Estimate line item, approve Estimate, check “Create Procurement Tab”	Automatically creates PO or SC
+
+While Bills cannot be created from Estimates, these two methods ensure a smooth and automated workflow from Estimating → Procurement, minimizing manual entry and keeping your project documentation consistent.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.2 out of 5 stars
+			6 ratings		 					
+						5 Stars
+						 							
+						
+						17%
+					 					
+						4 Stars
+						 							
+						
+						17%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,118 @@
+Title: How to get all Opportunity line items to Estimate and SOV? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-get-all-opportunity-line-items-to-estimate-and-sov/
+Module: Main
+================================================================================
+
+How to get all Opportunity line items to Estimate and SOV?
+< All Topics
+Main Opportunities How to get all Opportunity line items to Estimate and SOV?
+
+How to get all Opportunity line items to Estimate and SOV?
+< All Topics
+Main Opportunities How to get all Opportunity line items to Estimate and SOV?
+
+How to get all Opportunity line items to Estimate and SOV?
+< All Topics
+Main Opportunities How to get all Opportunity line items to Estimate and SOV?
+
+How to get all Opportunity line items to Estimate and SOV?
+
+How to get all Opportunity line items to Estimate and SOV?
+
+Main Opportunities How to get all Opportunity line items to Estimate and SOV?
+
+Main Opportunities How to get all Opportunity line items to Estimate and SOV?
+
+How to get all Opportunity line items to Estimate and SOV?
+
+How to get all Opportunity line items to Estimate and SOV?
+
+How to get all Opportunity line items to Estimate and SOV?
+
+Let’s first clarify, Opportunities do not have line items. The Opportunity record is meant to serve as a place to organize and attach all related files, notes, drawings, or photos for a potential project. It helps you track and manage the pre-construction stage but does not hold cost or quantity data.
+
+Here’s how the workflow actually works:
+
+Create an Opportunity – This is where you gather all project-related information before it becomes official.
+Create an Estimate from the Opportunity – Within the Opportunity, use the three-dot (⋮) icon to create an Estimate. This links both records together.
+Add Line Items to the Estimate – Inside the Estimate, add your cost items, including Cost Code, Item Type, Description, Quantity, Unit Cost, and Total.
+Approve the Estimate – Once the Estimate is approved, the Opportunity is converted into a Project.
+Generate the Schedule of Values (SOV) – During the conversion, you’ll be given the option to import all the Estimate line items into the SOV, allowing you to manage progress billing and track your invoicing accurately.
+
+In short, the flow goes:
+Opportunity → Estimate → Project → Schedule of Values (SOV)
+
+This process keeps your financial data clean, ensures continuity, and helps you easily move from the sales stage to project execution and invoicing.
+
+Let’s first clarify, Opportunities do not have line items. The Opportunity record is meant to serve as a place to organize and attach all related files, notes, drawings, or photos for a potential project. It helps you track and manage the pre-construction stage but does not hold cost or quantity data.
+
+Here’s how the workflow actually works:
+
+Create an Opportunity – This is where you gather all project-related information before it becomes official.
+
+Create an Estimate from the Opportunity – Within the Opportunity, use the three-dot (⋮) icon to create an Estimate. This links both records together.
+
+Add Line Items to the Estimate – Inside the Estimate, add your cost items, including Cost Code, Item Type, Description, Quantity, Unit Cost, and Total.
+
+Approve the Estimate – Once the Estimate is approved, the Opportunity is converted into a Project.
+
+Generate the Schedule of Values (SOV) – During the conversion, you’ll be given the option to import all the Estimate line items into the SOV, allowing you to manage progress billing and track your invoicing accurately.
+
+In short, the flow goes:
+Opportunity → Estimate → Project → Schedule of Values (SOV)
+
+This process keeps your financial data clean, ensures continuity, and helps you easily move from the sales stage to project execution and invoicing.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,179 @@
+Title: Correspondence Overview – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/correspondence/
+Module: Main
+================================================================================
+
+Correspondence Overview
+< All Topics
+Main RFI & Notices Correspondence Overview
+
+Correspondence Overview
+< All Topics
+Main RFI & Notices Correspondence Overview
+
+Correspondence Overview
+< All Topics
+Main RFI & Notices Correspondence Overview
+
+Correspondence Overview
+
+Correspondence Overview
+
+Main RFI & Notices Correspondence Overview
+
+Main RFI & Notices Correspondence Overview
+
+Correspondence Overview
+
+Correspondence Overview
+
+Correspondence Overview
+
+Correspondence Overview
+
+In Contractor Foreman, the Correspondence section is designed to streamline formal communication on your projects by organizing it into three key categories: Schedule Notices, Compliance Notices, and Requests for Information (RFIs). Each serves a specific function in project management and documentation, helping ensure all parties are informed, accountable, and operating under the same expectations.
+
+Schedule Notices
+
+Use a Schedule Notice when a delay or change is affecting your project timeline, whether caused by a subcontractor, vendor, weather, or even the client. It also works well for sharing regular schedule updates. These notices create a dated, verifiable record that you notified the appropriate party of an impact to the schedule.
+
+Common uses include:
+
+Delays caused by subcontractors/vendors
+Project holdups due to weather conditions
+Sharing revised or updated project schedules
+
+Compliance Notices
+
+A Compliance Notice is used to formally document when a subcontractor or vendor is not meeting expectations set forth in your contract documents. This could include performing work outside of scope, not following specifications, or delivering poor workmanship. Sending a Compliance Notice creates a formal record of the issue and helps initiate a resolution process.
+
+Typical reasons to issue a Compliance Notice:
+
+Work is not meeting project specs
+Installation is substandard or incorrect
+Tasks are being performed without proper authorization
+
+Request for Information (RFI)
+
+An RFI is your go-to communication tool when something in the project plans, drawings, or specifications is unclear, missing, or conflicting. Creating an RFI helps establish a clear paper trail, provides transparency, and ensures your team is working with the right information before proceeding. RFIs are especially useful when resolving issues that may later lead to a Change Order.
+
+Examples of when to use an RFI:
+
+Plans or specs contain discrepancies
+Critical project information is missing
+Clarification is needed before continuing work
+
+Using these correspondence tools in Contractor Foreman ensures that important project communication is properly recorded, easy to retrieve, and clearly organized, protecting both your project and your team from miscommunication or liability.
+
+Correspondence Overview
+
+Correspondence Overview
+
+In Contractor Foreman, the Correspondence section is designed to streamline formal communication on your projects by organizing it into three key categories: Schedule Notices, Compliance Notices, and Requests for Information (RFIs). Each serves a specific function in project management and documentation, helping ensure all parties are informed, accountable, and operating under the same expectations.
+
+Schedule Notices
+
+Use a Schedule Notice when a delay or change is affecting your project timeline, whether caused by a subcontractor, vendor, weather, or even the client. It also works well for sharing regular schedule updates. These notices create a dated, verifiable record that you notified the appropriate party of an impact to the schedule.
+
+Common uses include:
+
+Delays caused by subcontractors/vendors
+
+Project holdups due to weather conditions
+
+Sharing revised or updated project schedules
+
+Compliance Notices
+
+A Compliance Notice is used to formally document when a subcontractor or vendor is not meeting expectations set forth in your contract documents. This could include performing work outside of scope, not following specifications, or delivering poor workmanship. Sending a Compliance Notice creates a formal record of the issue and helps initiate a resolution process.
+
+Typical reasons to issue a Compliance Notice:
+
+Work is not meeting project specs
+
+Installation is substandard or incorrect
+
+Tasks are being performed without proper authorization
+
+Request for Information (RFI)
+
+An RFI is your go-to communication tool when something in the project plans, drawings, or specifications is unclear, missing, or conflicting. Creating an RFI helps establish a clear paper trail, provides transparency, and ensures your team is working with the right information before proceeding. RFIs are especially useful when resolving issues that may later lead to a Change Order.
+
+Examples of when to use an RFI:
+
+Plans or specs contain discrepancies
+
+Critical project information is missing
+
+Clarification is needed before continuing work
+
+Using these correspondence tools in Contractor Foreman ensures that important project communication is properly recorded, easy to retrieve, and clearly organized, protecting both your project and your team from miscommunication or liability.
+
+Was this article helpful?
+    
+Tags:
+Correspondence
+Delay
+Notice
+Notifications
+RFI
+Schedule
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Correspondence
+Delay
+Notice
+Notifications
+RFI
+Schedule
+

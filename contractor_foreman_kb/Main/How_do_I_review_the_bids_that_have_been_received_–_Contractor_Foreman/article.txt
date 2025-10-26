@@ -1,0 +1,163 @@
+Title: How do I review the bids that have been received? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-review-the-bids-that-have-been-received/
+Module: Main
+================================================================================
+
+How do I review the bids that have been received?
+< All Topics
+Main Bid Manager How do I review the bids that have been received?
+
+How do I review the bids that have been received?
+< All Topics
+Main Bid Manager How do I review the bids that have been received?
+
+How do I review the bids that have been received?
+< All Topics
+Main Bid Manager How do I review the bids that have been received?
+
+How do I review the bids that have been received?
+
+How do I review the bids that have been received?
+
+Main Bid Manager How do I review the bids that have been received?
+
+Main Bid Manager How do I review the bids that have been received?
+
+How do I review the bids that have been received?
+
+How do I review the bids that have been received?
+
+How do I review the bids that have been received?
+
+How Do I Review the Bids That Have Been Received?
+
+To review bids that have been received in Contractor Foreman, use the Bidding section within the Estimates module. This allows you to easily view and compare all bids submitted for your Bid Package.
+
+Steps to Review Received Bids
+
+Go to the Estimates module.
+
+
+Select the Bidding section.
+Within Estimates, click on the Bidding tab to access all active Bid Packages.
+ 
+
+Open the Bid Package you created.
+Locate and select the specific Bid Package you want to review.
+
+
+Click on the Bidders tab.
+Inside the Bid Package, open the Bidders tab to see all bidders associated with this package.
+
+
+Review the new bids.
+Any new bids received will appear at the bottom of the list. You can open each one to review pricing and details.
+
+
+Summary
+
+All bids submitted by subcontractors are found under the Bidders tab within the selected Bid Package. From this screen, you can:
+
+Review newly received bids
+
+Compare prices
+
+Manage awarded bids
+
+How Do I Review the Bids That Have Been Received?
+
+To review bids that have been received in Contractor Foreman, use the Bidding section within the Estimates module. This allows you to easily view and compare all bids submitted for your Bid Package.
+
+Steps to Review Received Bids
+
+Go to the Estimates module.
+
+Go to the Estimates module.
+
+Select the Bidding section.
+Within Estimates, click on the Bidding tab to access all active Bid Packages.
+
+Select the Bidding section.
+Within Estimates, click on the Bidding tab to access all active Bid Packages.
+
+Open the Bid Package you created.
+Locate and select the specific Bid Package you want to review.
+
+Open the Bid Package you created.
+Locate and select the specific Bid Package you want to review.
+
+Click on the Bidders tab.
+Inside the Bid Package, open the Bidders tab to see all bidders associated with this package.
+
+Click on the Bidders tab.
+Inside the Bid Package, open the Bidders tab to see all bidders associated with this package.
+
+Review the new bids.
+Any new bids received will appear at the bottom of the list. You can open each one to review pricing and details.
+
+Review the new bids.
+Any new bids received will appear at the bottom of the list. You can open each one to review pricing and details.
+
+All bids submitted by subcontractors are found under the Bidders tab within the selected Bid Package. From this screen, you can:
+
+Review newly received bids
+
+Review newly received bids
+
+Manage awarded bids
+
+Manage awarded bids
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.2 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						33%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

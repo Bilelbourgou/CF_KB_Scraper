@@ -1,0 +1,100 @@
+Title: How do I assign a Project Manager to a Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-assign-a-project-manager-to-a-project/
+Module: Main
+================================================================================
+
+How do I assign a Project Manager to a Project?
+< All Topics
+Main Projects How do I assign a Project Manager to a Project?
+
+How do I assign a Project Manager to a Project?
+< All Topics
+Main Projects How do I assign a Project Manager to a Project?
+
+How do I assign a Project Manager to a Project?
+< All Topics
+Main Projects How do I assign a Project Manager to a Project?
+
+How do I assign a Project Manager to a Project?
+
+How do I assign a Project Manager to a Project?
+
+Main Projects How do I assign a Project Manager to a Project?
+
+Main Projects How do I assign a Project Manager to a Project?
+
+How do I assign a Project Manager to a Project?
+
+How do I assign a Project Manager to a Project?
+
+How do I assign a Project Manager to a Project?
+
+Contractor Foreman allows you to assign a Project Manager easily (as well as other key roles like Site Manager and Safety Contact) directly within the project.
+
+To begin, open the specific project where you want to assign a Project Manager. You can do this by navigating to the Projects module from the main menu and selecting the project from the projects menu.
+
+Once inside the project go to the Contacts Tab, where you can assign the Project Manager. In order to assign a Project Manager, Click Select Project Manager, or click on the name if there’s already a project manager assigned and if you want to change it. Select an individual from your existing contact list and click Save.
+
+In the Contacts Tab, you can assign not only the Project Manager but also several other roles crucial to project success, including Site Manager, Safety Contact, Sales Representative, and an Estimator.
+
+Contractor Foreman allows you to assign a Project Manager easily (as well as other key roles like Site Manager and Safety Contact) directly within the project.
+
+To begin, open the specific project where you want to assign a Project Manager. You can do this by navigating to the Projects module from the main menu and selecting the project from the projects menu.
+
+Once inside the project go to the Contacts Tab, where you can assign the Project Manager. In order to assign a Project Manager, Click Select Project Manager, or click on the name if there’s already a project manager assigned and if you want to change it. Select an individual from your existing contact list and click Save.
+
+In the Contacts Tab, you can assign not only the Project Manager but also several other roles crucial to project success, including Site Manager, Safety Contact, Sales Representative, and an Estimator.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.3 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						33%
+					 					
+						4 Stars
+						 							
+						
+						33%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						33%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

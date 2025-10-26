@@ -1,0 +1,114 @@
+Title: How do I link or reference the Incident data to an Employee Write-up record? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-link-or-reference-the-incident-data-to-an-employee-write-up-record/
+Module: Main
+================================================================================
+
+How do I link or reference the Incident data to an Employee Write-up record?
+< All Topics
+Main Incidents How do I link or reference the Incident data to an Employee Write-up record?
+
+How do I link or reference the Incident data to an Employee Write-up record?
+< All Topics
+Main Incidents How do I link or reference the Incident data to an Employee Write-up record?
+
+How do I link or reference the Incident data to an Employee Write-up record?
+< All Topics
+Main Incidents How do I link or reference the Incident data to an Employee Write-up record?
+
+How do I link or reference the Incident data to an Employee Write-up record?
+
+How do I link or reference the Incident data to an Employee Write-up record?
+
+Main Incidents How do I link or reference the Incident data to an Employee Write-up record?
+
+Main Incidents How do I link or reference the Incident data to an Employee Write-up record?
+
+How do I link or reference the Incident data to an Employee Write-up record?
+
+How do I link or reference the Incident data to an Employee Write-up record?
+
+How do I link or reference the Incident data to an Employee Write-up record?
+
+Keeping your Incident and Employee Write-Up records properly linked is essential for maintaining accurate documentation, accountability, and compliance. It ensures that all events related to a specific employee are stored in one place, helping management make informed decisions, identify recurring issues, and demonstrate due diligence during audits or reviews.
+
+When adding either an Incident Record or an Employee Write-Up, you’ll find a field labeled “People Involved.”
+
+By selecting the employee(s) in this field, you are automatically linking the Incident or Write-Up to that employee’s profile in the Employee Directory.
+
+This link allows you to:
+
+Keep all related records organized under the employee’s history.
+Track repeated safety or behavioral events.
+Maintain clear, consistent, and compliant documentation.
+
+In short, selecting a person under People Involved automatically connects the Incident or Write-Up to that employee’s record, ensuring everything stays properly referenced and easy to review.
+
+Keeping your Incident and Employee Write-Up records properly linked is essential for maintaining accurate documentation, accountability, and compliance. It ensures that all events related to a specific employee are stored in one place, helping management make informed decisions, identify recurring issues, and demonstrate due diligence during audits or reviews.
+
+When adding either an Incident Record or an Employee Write-Up, you’ll find a field labeled “People Involved.”
+
+By selecting the employee(s) in this field, you are automatically linking the Incident or Write-Up to that employee’s profile in the Employee Directory.
+
+This link allows you to:
+
+Keep all related records organized under the employee’s history.
+
+Track repeated safety or behavioral events.
+
+Maintain clear, consistent, and compliant documentation.
+
+In short, selecting a person under People Involved automatically connects the Incident or Write-Up to that employee’s record, ensuring everything stays properly referenced and easy to review.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

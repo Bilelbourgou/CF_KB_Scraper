@@ -1,0 +1,147 @@
+Title: How can I upload files to a work order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-upload-files-to-a-work-order/
+Module: Main
+================================================================================
+
+How can I upload files to a work order?
+< All Topics
+Main Work Orders How can I upload files to a work order?
+
+How can I upload files to a work order?
+< All Topics
+Main Work Orders How can I upload files to a work order?
+
+How can I upload files to a work order?
+< All Topics
+Main Work Orders How can I upload files to a work order?
+
+How can I upload files to a work order?
+
+How can I upload files to a work order?
+
+Main Work Orders How can I upload files to a work order?
+
+Main Work Orders How can I upload files to a work order?
+
+How can I upload files to a work order?
+
+How can I upload files to a work order?
+
+How can I upload files to a work order?
+
+When you’re working inside a Work Order, chances are you’ll need to attach supporting documents, things like photos from the jobsite, design sketches, vendor quotes, or even links to external resources. Contractor Foreman makes this process straightforward, and everything stays organized within the Work Order itself.
+
+To upload files:
+
+Open the Work Order.
+
+In the left-hand panel, select Files.
+
+Look just below the Files header—you’ll see a small plus (+) icon. Click it, and a new window will appear on the right side of your screen.
+
+From there, you have several ways to bring your documents in:
+
+Drag & Drop – simply drag the file from your computer into the upload area.
+
+Browse & Upload – click inside the space to browse your device and select the file.
+
+Contractor Foreman Gallery – pull in files or photos that are already stored in your CF account.
+
+Cloud Storage Sync – upload directly from Google Drive or Dropbox.
+
+Paste a Link – if your file is hosted online, just drop the link into the field provided.
+
+Once uploaded, your files are instantly tied to the Work Order, making it easy for your team and clients to find the information they need without digging through emails or folders.
+
+When you’re working inside a Work Order, chances are you’ll need to attach supporting documents, things like photos from the jobsite, design sketches, vendor quotes, or even links to external resources. Contractor Foreman makes this process straightforward, and everything stays organized within the Work Order itself.
+
+To upload files:
+
+Open the Work Order.
+
+Open the Work Order.
+
+In the left-hand panel, select Files.
+
+In the left-hand panel, select Files.
+
+Look just below the Files header—you’ll see a small plus (+) icon. Click it, and a new window will appear on the right side of your screen.
+
+Look just below the Files header—you’ll see a small plus (+) icon. Click it, and a new window will appear on the right side of your screen.
+
+From there, you have several ways to bring your documents in:
+
+Drag & Drop – simply drag the file from your computer into the upload area.
+
+Drag & Drop – simply drag the file from your computer into the upload area.
+
+Browse & Upload – click inside the space to browse your device and select the file.
+
+Browse & Upload – click inside the space to browse your device and select the file.
+
+Contractor Foreman Gallery – pull in files or photos that are already stored in your CF account.
+
+Contractor Foreman Gallery – pull in files or photos that are already stored in your CF account.
+
+Cloud Storage Sync – upload directly from Google Drive or Dropbox.
+
+Cloud Storage Sync – upload directly from Google Drive or Dropbox.
+
+Paste a Link – if your file is hosted online, just drop the link into the field provided.
+
+Paste a Link – if your file is hosted online, just drop the link into the field provided.
+
+Once uploaded, your files are instantly tied to the Work Order, making it easy for your team and clients to find the information they need without digging through emails or folders.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

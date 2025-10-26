@@ -1,0 +1,104 @@
+Title: How do I add a vehicle to the vehicle log? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-a-vehicle-to-the-vehicle-log/
+Module: Main
+================================================================================
+
+How do I add a vehicle to the vehicle log?
+< All Topics
+Main Vehicle Logs How do I add a vehicle to the vehicle log?
+
+How do I add a vehicle to the vehicle log?
+< All Topics
+Main Vehicle Logs How do I add a vehicle to the vehicle log?
+
+How do I add a vehicle to the vehicle log?
+< All Topics
+Main Vehicle Logs How do I add a vehicle to the vehicle log?
+
+How do I add a vehicle to the vehicle log?
+
+How do I add a vehicle to the vehicle log?
+
+Main Vehicle Logs How do I add a vehicle to the vehicle log?
+
+Main Vehicle Logs How do I add a vehicle to the vehicle log?
+
+How do I add a vehicle to the vehicle log?
+
+How do I add a vehicle to the vehicle log?
+
+How do I add a vehicle to the vehicle log?
+
+This Module helps you keep track of all your vehicles, it can keep track of Miles, Hours, Oil Change, Maintenance Required & even if toll was paid. Before you go on to Creating a Vehicle Log you need to add the Vehicles in Company Settings, go to:
+
+Menu > Company Settings > Vehicle Tab > Add Vehicle (on the right in Blue) > Fill out the info needed > Submit.
+
+Once that is done you can go on to Creating a new Vehicle Log, go to:
+
+Menu > Vehicle Logs > Create a New Log > Fill out info needed > Submit.
+
+NOTE: Please keep in mind on the App the Add Attachment is like a camera button.
+
+This Module helps you keep track of all your vehicles, it can keep track of Miles, Hours, Oil Change, Maintenance Required & even if toll was paid. Before you go on to Creating a Vehicle Log you need to add the Vehicles in Company Settings, go to:
+
+Menu > Company Settings > Vehicle Tab > Add Vehicle (on the right in Blue) > Fill out the info needed > Submit.
+
+Once that is done you can go on to Creating a new Vehicle Log, go to:
+
+Menu > Vehicle Logs > Create a New Log > Fill out info needed > Submit.
+
+NOTE: Please keep in mind on the App the Add Attachment is like a camera button.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,133 @@
+Title: How to set Opportunity each stage of a custom theme for general view list of records? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-set-opportunity-each-stage-of-a-custom-theme-for-general-view-list-of-records/
+Module: Main
+================================================================================
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+< All Topics
+Main Opportunities How to set Opportunity each stage of a custom theme for general view list of records?
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+< All Topics
+Main Opportunities How to set Opportunity each stage of a custom theme for general view list of records?
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+< All Topics
+Main Opportunities How to set Opportunity each stage of a custom theme for general view list of records?
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+
+Main Opportunities How to set Opportunity each stage of a custom theme for general view list of records?
+
+Main Opportunities How to set Opportunity each stage of a custom theme for general view list of records?
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+
+How to set Opportunity each stage of a custom theme for general view list of records?
+
+The Opportunities module in Contractor Foreman includes both a List View and a Kanban (Card) View, which allow you to visually track your sales pipeline. This feature helps you organize and manage your potential jobs by stages, from the first contact with a lead to closing the deal.
+
+While Contractor Foreman is primarily a construction management system, not a CRM, it includes some CRM-like features to help you stay organized and make your sales process more efficient.
+
+To customize your Opportunity stages, follow these steps:
+
+Go to the Opportunities module.
+Click on the Settings (gear icon) at the top right corner of the screen.
+
+Under Custom Status Labels, click the green pencil icon to edit.
+Rename the stages according to your workflow — for example:
+Received
+In Review
+Estimating
+Proposal Sent
+Negotiation
+Won
+Lost
+
+You can name these stages however it best fits your business and sales process.
+
+Why this feature is valuable:
+Customizing your Opportunity stages gives you a clear visual workflow of where each potential project stands. It helps your team quickly identify priorities, track progress, and focus efforts on opportunities that are more likely to convert, ultimately making your sales process smoother, faster, and more organized.
+
+The Opportunities module in Contractor Foreman includes both a List View and a Kanban (Card) View, which allow you to visually track your sales pipeline. This feature helps you organize and manage your potential jobs by stages, from the first contact with a lead to closing the deal.
+
+While Contractor Foreman is primarily a construction management system, not a CRM, it includes some CRM-like features to help you stay organized and make your sales process more efficient.
+
+To customize your Opportunity stages, follow these steps:
+
+Go to the Opportunities module.
+
+Click on the Settings (gear icon) at the top right corner of the screen.
+
+Under Custom Status Labels, click the green pencil icon to edit.
+
+Rename the stages according to your workflow — for example:
+Received
+In Review
+Estimating
+Proposal Sent
+Negotiation
+Won
+Lost
+
+You can name these stages however it best fits your business and sales process.
+
+Why this feature is valuable:
+Customizing your Opportunity stages gives you a clear visual workflow of where each potential project stands. It helps your team quickly identify priorities, track progress, and focus efforts on opportunities that are more likely to convert, ultimately making your sales process smoother, faster, and more organized.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

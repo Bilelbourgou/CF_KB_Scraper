@@ -1,0 +1,95 @@
+Title: What happens to the associated estimates of the opportunity once it gets converted? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-happens-to-the-associated-estimates-of-the-opportunity-once-it-gets-converted/
+Module: Main
+================================================================================
+
+What happens to the associated estimates of the opportunity once it gets converted?
+< All Topics
+Main Opportunities What happens to the associated estimates of the opportunity once it gets converted?
+
+What happens to the associated estimates of the opportunity once it gets converted?
+< All Topics
+Main Opportunities What happens to the associated estimates of the opportunity once it gets converted?
+
+What happens to the associated estimates of the opportunity once it gets converted?
+< All Topics
+Main Opportunities What happens to the associated estimates of the opportunity once it gets converted?
+
+What happens to the associated estimates of the opportunity once it gets converted?
+
+What happens to the associated estimates of the opportunity once it gets converted?
+
+Main Opportunities What happens to the associated estimates of the opportunity once it gets converted?
+
+Main Opportunities What happens to the associated estimates of the opportunity once it gets converted?
+
+What happens to the associated estimates of the opportunity once it gets converted?
+
+What happens to the associated estimates of the opportunity once it gets converted?
+
+What happens to the associated estimates of the opportunity once it gets converted?
+
+Once an Opportunity is converted to a Project, the Estimate linked to that Opportunity is automatically assigned and connected to the new Project.
+
+If the Estimate has not yet been approved, you will still need to go through the approval process within the Estimate. Keep in mind that the project budget and total contract value come directly from the approved estimate.
+
+No matter what your workflow looks like, it’s essential that the estimate is approved—this ensures all financial values such as cost, markup, and total contract amount populate correctly in the Project. This process keeps your financial tracking accurate, your reports reliable, and your project setup seamless from start to finish.
+
+Once an Opportunity is converted to a Project, the Estimate linked to that Opportunity is automatically assigned and connected to the new Project.
+
+If the Estimate has not yet been approved, you will still need to go through the approval process within the Estimate. Keep in mind that the project budget and total contract value come directly from the approved estimate.
+
+No matter what your workflow looks like, it’s essential that the estimate is approved—this ensures all financial values such as cost, markup, and total contract amount populate correctly in the Project. This process keeps your financial tracking accurate, your reports reliable, and your project setup seamless from start to finish.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

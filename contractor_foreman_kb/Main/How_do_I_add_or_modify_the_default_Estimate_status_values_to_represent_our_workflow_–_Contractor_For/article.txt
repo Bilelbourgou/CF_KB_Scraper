@@ -1,0 +1,92 @@
+Title: How do I add or modify the default Estimate status values to represent our workflow? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-or-modify-the-default-estimate-status-values-to-represent-our-workflow/
+Module: Main
+================================================================================
+
+How do I add or modify the default Estimate status values to represent our workflow?
+< All Topics
+Main Estimates How do I add or modify the default Estimate status values to represent our workflow?
+
+How do I add or modify the default Estimate status values to represent our workflow?
+< All Topics
+Main Estimates How do I add or modify the default Estimate status values to represent our workflow?
+
+How do I add or modify the default Estimate status values to represent our workflow?
+< All Topics
+Main Estimates How do I add or modify the default Estimate status values to represent our workflow?
+
+How do I add or modify the default Estimate status values to represent our workflow?
+
+How do I add or modify the default Estimate status values to represent our workflow?
+
+Main Estimates How do I add or modify the default Estimate status values to represent our workflow?
+
+Main Estimates How do I add or modify the default Estimate status values to represent our workflow?
+
+How do I add or modify the default Estimate status values to represent our workflow?
+
+How do I add or modify the default Estimate status values to represent our workflow?
+
+How do I add or modify the default Estimate status values to represent our workflow?
+
+To modify the Default Estimate Status values, go to Estimates from the Menu and click on the Gear icon which is on the top right corner and then open the Estimate Settings page.
+
+Scroll down to Custom Status Labels and you can change the name and color to modify.
+
+To modify the Default Estimate Status values, go to Estimates from the Menu and click on the Gear icon which is on the top right corner and then open the Estimate Settings page.
+
+Scroll down to Custom Status Labels and you can change the name and color to modify.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,87 @@
+Title: How do I generate a Total Billings Report with $ amounts? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-a-total-billings-report-with-amounts/
+Module: Main
+================================================================================
+
+How do I generate a Total Billings Report with $ amounts?
+< All Topics
+Main Reports How do I generate a Total Billings Report with $ amounts?
+
+How do I generate a Total Billings Report with $ amounts?
+< All Topics
+Main Reports How do I generate a Total Billings Report with $ amounts?
+
+How do I generate a Total Billings Report with $ amounts?
+< All Topics
+Main Reports How do I generate a Total Billings Report with $ amounts?
+
+How do I generate a Total Billings Report with $ amounts?
+
+How do I generate a Total Billings Report with $ amounts?
+
+Main Reports How do I generate a Total Billings Report with $ amounts?
+
+Main Reports How do I generate a Total Billings Report with $ amounts?
+
+How do I generate a Total Billings Report with $ amounts?
+
+How do I generate a Total Billings Report with $ amounts?
+
+How do I generate a Total Billings Report with $ amounts?
+
+To show the total billings (i.e. Invoice amounts) over a particular time period or for a particular project. Run the “invoices” report. Reports => Finances Report => Invoice.
+
+To show the total billings (i.e. Invoice amounts) over a particular time period or for a particular project. Run the “invoices” report. Reports => Finances Report => Invoice.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

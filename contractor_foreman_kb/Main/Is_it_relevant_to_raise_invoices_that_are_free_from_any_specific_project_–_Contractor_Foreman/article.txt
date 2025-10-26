@@ -1,0 +1,96 @@
+Title: Is it relevant to raise invoices that are free from any specific project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/is-it-relevant-to-raise-invoices-that-are-free-from-any-specific-project/
+Module: Main
+================================================================================
+
+Is it relevant to raise invoices that are free from any specific project?
+< All Topics
+Main Invoicing Is it relevant to raise invoices that are free from any specific project?
+
+Is it relevant to raise invoices that are free from any specific project?
+< All Topics
+Main Invoicing Is it relevant to raise invoices that are free from any specific project?
+
+Is it relevant to raise invoices that are free from any specific project?
+< All Topics
+Main Invoicing Is it relevant to raise invoices that are free from any specific project?
+
+Is it relevant to raise invoices that are free from any specific project?
+
+Is it relevant to raise invoices that are free from any specific project?
+
+Main Invoicing Is it relevant to raise invoices that are free from any specific project?
+
+Main Invoicing Is it relevant to raise invoices that are free from any specific project?
+
+Is it relevant to raise invoices that are free from any specific project?
+
+Is it relevant to raise invoices that are free from any specific project?
+
+Is it relevant to raise invoices that are free from any specific project?
+
+Yes, it is possible and often relevant to raise invoices that are not tied to any specific project in Contractor Foreman. This functionality allows users to create and send invoices for various purposes that may not be directly related to a project. For instance, you may need to bill a client for services or materials outside of a formal project scope, or for recurring services that don’t require project tracking.
+
+In these cases, you can use the Invoices module to generate an invoice without associating it with any particular project. To do so, simply leave the “Project” field blank when creating the invoice. However, it’s important to note that while the project field is optional, you must still associate the invoice with a customer.
+
+This flexibility ensures that you can handle a wide range of billing scenarios efficiently, even those that fall outside the typical project framework.
+
+Yes, it is possible and often relevant to raise invoices that are not tied to any specific project in Contractor Foreman. This functionality allows users to create and send invoices for various purposes that may not be directly related to a project. For instance, you may need to bill a client for services or materials outside of a formal project scope, or for recurring services that don’t require project tracking.
+
+In these cases, you can use the Invoices module to generate an invoice without associating it with any particular project. To do so, simply leave the “Project” field blank when creating the invoice. However, it’s important to note that while the project field is optional, you must still associate the invoice with a customer.
+
+This flexibility ensures that you can handle a wide range of billing scenarios efficiently, even those that fall outside the typical project framework.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

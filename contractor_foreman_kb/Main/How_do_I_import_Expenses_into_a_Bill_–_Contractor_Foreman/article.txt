@@ -1,0 +1,123 @@
+Title: How do I import Expenses into a Bill? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-import-expenses-into-a-bill/
+Module: Main
+================================================================================
+
+How do I import Expenses into a Bill?
+< All Topics
+Main Bills How do I import Expenses into a Bill?
+
+How do I import Expenses into a Bill?
+< All Topics
+Main Bills How do I import Expenses into a Bill?
+
+How do I import Expenses into a Bill?
+< All Topics
+Main Bills How do I import Expenses into a Bill?
+
+How do I import Expenses into a Bill?
+
+How do I import Expenses into a Bill?
+
+Main Bills How do I import Expenses into a Bill?
+
+Main Bills How do I import Expenses into a Bill?
+
+How do I import Expenses into a Bill?
+
+How do I import Expenses into a Bill?
+
+How do I import Expenses into a Bill?
+
+In Contractor Foreman, the ability to import expenses into a Bill streamlines the process of consolidating project costs. This feature allows you to pull in previously recorded expenses directly into a Bill, making sure your financial records stay accurate and organized without requiring you to manually re-enter data.
+
+Start by navigating to the Bills module from the main menu. Create a new Bill or Locate and click on the Bill to which you want to add the expense. This will open the Bill’s details.
+
+Once in side of the Bill, whether you created it or opened an existing one look for the “Add Item to Bill” dropdown menu and from there, select “Import from Expenses”. This menu can be accessed by clicking the 3-dot icon in the Lump Sum/Item Costs table.
+
+This will open a window showing the list of recorded expenses that are eligible for import. These are typically expenses that have been logged under the same project but are not yet associated with any Bill.
+
+Choose the Expense(s) to Import, from the list, review and select the expense(s) that you want to bring into the Bill. You can select one or multiple items depending on your needs.
+
+After selecting the expenses, click Save & Close. The imported expenses will now appear as line items in the Bill, ready for review, adjustment, or further processing.
+
+Once imported:
+
+The expense(s) become part of the Bill and are tracked as part of that Bill’s total.
+The original expense entries remain in the system, but now have a clear association with the Bill.
+This helps maintain traceability between incidental purchases and formal billing documents.
+
+Importing expenses into a Bill in Contractor Foreman is a practical feature for keeping your job costing and vendor payments accurate. It saves time, ensures consistency, and reduces administrative workload by leveraging previously recorded information.
+
+In Contractor Foreman, the ability to import expenses into a Bill streamlines the process of consolidating project costs. This feature allows you to pull in previously recorded expenses directly into a Bill, making sure your financial records stay accurate and organized without requiring you to manually re-enter data.
+
+Start by navigating to the Bills module from the main menu. Create a new Bill or Locate and click on the Bill to which you want to add the expense. This will open the Bill’s details.
+
+Once in side of the Bill, whether you created it or opened an existing one look for the “Add Item to Bill” dropdown menu and from there, select “Import from Expenses”. This menu can be accessed by clicking the 3-dot icon in the Lump Sum/Item Costs table.
+
+This will open a window showing the list of recorded expenses that are eligible for import. These are typically expenses that have been logged under the same project but are not yet associated with any Bill.
+
+Choose the Expense(s) to Import, from the list, review and select the expense(s) that you want to bring into the Bill. You can select one or multiple items depending on your needs.
+
+After selecting the expenses, click Save & Close. The imported expenses will now appear as line items in the Bill, ready for review, adjustment, or further processing.
+
+The expense(s) become part of the Bill and are tracked as part of that Bill’s total.
+
+The original expense entries remain in the system, but now have a clear association with the Bill.
+
+This helps maintain traceability between incidental purchases and formal billing documents.
+
+Importing expenses into a Bill in Contractor Foreman is a practical feature for keeping your job costing and vendor payments accurate. It saves time, ensures consistency, and reduces administrative workload by leveraging previously recorded information.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

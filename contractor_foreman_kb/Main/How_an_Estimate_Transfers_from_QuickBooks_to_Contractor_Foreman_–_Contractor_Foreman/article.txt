@@ -1,0 +1,272 @@
+Title: How an Estimate Transfers from QuickBooks to Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-an-estimate-transfers-from-quickbooks-to-contractor-foreman/
+Module: Main
+================================================================================
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+Main Contractor Foreman & QuickBooks How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+Main Contractor Foreman & QuickBooks How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+How an Estimate Transfers from QuickBooks to Contractor Foreman
+
+When using Contractor Foreman integrated with QuickBooks, it’s possible to create estimates in QuickBooks and have them sync over to Contractor Foreman. While the integration works well, there are some important limitations to understand, especially if you’re used to creating lump-sum estimates in QuickBooks.
+
+This article walks you through the full process, what transfers, what doesn’t, and how to get the most out of the integration.
+
+Step 1: Create an Estimate in QuickBooks
+
+Start by creating a new estimate in QuickBooks using your preferred method. Be sure to include all the essential information:
+
+Customer
+Email
+Billing Address
+Estimate Date
+Expiration Date
+Estimate Number
+
+ Important: The Estimate Number must be unique. If that number has already been used in Contractor Foreman, the sync will fail.
+
+Step 2: Add Line Items to the Estimate
+
+After entering the basic info, begin adding line items. This is a critical step—especially for QuickBooks users accustomed to lump-sum estimates with only one line item. While lump-sum entries will sync, they limit the project management and job costing capabilities in Contractor Foreman.
+
+For each line item in QuickBooks:
+
+QuickBooks Field	Contractor Foreman Equivalent
+Product/Service	Parent Code / Child Code (Cost Codes)
+Description	Item Name
+QTY	Quantity
+Rate	Unit Cost (without markup)
+Amount	Total Cost
+
+ Assigning Cost Codes (Product/Service) is essential for job costing in Contractor Foreman.
+
+Limitations of QuickBooks → Contractor Foreman Estimate Sync
+
+QuickBooks doesn’t support several fields that are essential for fully utilizing Contractor Foreman’s estimating features. As a result, when the estimate is synced to Contractor Foreman:
+
+ No Title is transferred (QuickBooks doesn’t have a title field)
+
+ Item Type defaults to “Other” (no way to set this in QuickBooks)
+
+ Units and Markups do not transfer (QuickBooks doesn’t support these)
+
+ Item Names, Cost Codes, Quantity, Unit Cost, and Total all transfer seamlessly
+
+ Attachments added in QuickBooks do transfer to Contractor Foreman
+
+Additionally, while the estimate might show as Pending in QuickBooks, in Contractor Foreman it will automatically appear as Approved. However, no Project is created from the synced estimate unless done manually.
+
+Once the estimate has synced to Contractor Foreman, open it and scroll to the bottom. There, you’ll find a legend:
+
+“Synced with QuickBooks”, showing the date, time, and a link that takes you directly to the estimate in QuickBooks.
+
+Summary: What Transfers and What Doesn’t
+Feature	Transfers to Contractor Foreman?
+Estimate Number	 Yes
+Customer Info	 Yes
+Cost Codes (Product/Service)	 Yes
+Description (Item Name)	 Yes
+Quantity	 Yes
+Rate (Unit Cost)	 Yes
+Amount	 Yes
+Attachment(s)	 Yes
+Title	 No
+Item Type	 Defaults to “Other”
+Units	 No
+Markup	 No
+Project Creation	 Must be manual
+Best Practice Recommendation
+
+While QuickBooks-to-Contractor Foreman syncing works well for basic estimate data, we highly recommend creating your estimates directly in Contractor Foreman for a more complete and powerful experience. This gives you full control over:
+
+Markups
+Units
+Item types
+Job costing integration
+Project creation
+
+Creating estimates in Contractor Foreman ensures seamless sync back to QuickBooks and maximizes your control over project finances.
+
+When using Contractor Foreman integrated with QuickBooks, it’s possible to create estimates in QuickBooks and have them sync over to Contractor Foreman. While the integration works well, there are some important limitations to understand, especially if you’re used to creating lump-sum estimates in QuickBooks.
+
+This article walks you through the full process, what transfers, what doesn’t, and how to get the most out of the integration.
+
+Step 1: Create an Estimate in QuickBooks
+
+Start by creating a new estimate in QuickBooks using your preferred method. Be sure to include all the essential information:
+
+Important: The Estimate Number must be unique. If that number has already been used in Contractor Foreman, the sync will fail.
+
+Step 2: Add Line Items to the Estimate
+
+After entering the basic info, begin adding line items. This is a critical step—especially for QuickBooks users accustomed to lump-sum estimates with only one line item. While lump-sum entries will sync, they limit the project management and job costing capabilities in Contractor Foreman.
+
+For each line item in QuickBooks:
+
+QuickBooks Field	Contractor Foreman Equivalent
+Product/Service	Parent Code / Child Code (Cost Codes)
+Description	Item Name
+QTY	Quantity
+Rate	Unit Cost (without markup)
+Amount	Total Cost
+
+QuickBooks Field	Contractor Foreman Equivalent
+Product/Service	Parent Code / Child Code (Cost Codes)
+Description	Item Name
+QTY	Quantity
+Rate	Unit Cost (without markup)
+Amount	Total Cost
+
+Assigning Cost Codes (Product/Service) is essential for job costing in Contractor Foreman.
+
+Limitations of QuickBooks → Contractor Foreman Estimate Sync
+
+QuickBooks doesn’t support several fields that are essential for fully utilizing Contractor Foreman’s estimating features. As a result, when the estimate is synced to Contractor Foreman:
+
+No Title is transferred (QuickBooks doesn’t have a title field)
+
+No Title is transferred (QuickBooks doesn’t have a title field)
+
+Item Type defaults to “Other” (no way to set this in QuickBooks)
+
+Item Type defaults to “Other” (no way to set this in QuickBooks)
+
+Units and Markups do not transfer (QuickBooks doesn’t support these)
+
+Units and Markups do not transfer (QuickBooks doesn’t support these)
+
+Item Names, Cost Codes, Quantity, Unit Cost, and Total all transfer seamlessly
+
+Item Names, Cost Codes, Quantity, Unit Cost, and Total all transfer seamlessly
+
+Attachments added in QuickBooks do transfer to Contractor Foreman
+
+Attachments added in QuickBooks do transfer to Contractor Foreman
+
+Additionally, while the estimate might show as Pending in QuickBooks, in Contractor Foreman it will automatically appear as Approved. However, no Project is created from the synced estimate unless done manually.
+
+Once the estimate has synced to Contractor Foreman, open it and scroll to the bottom. There, you’ll find a legend:
+
+“Synced with QuickBooks”, showing the date, time, and a link that takes you directly to the estimate in QuickBooks.
+
+Summary: What Transfers and What Doesn’t
+
+Feature	Transfers to Contractor Foreman?
+Estimate Number	 Yes
+Customer Info	 Yes
+Cost Codes (Product/Service)	 Yes
+Description (Item Name)	 Yes
+Quantity	 Yes
+Rate (Unit Cost)	 Yes
+Amount	 Yes
+Attachment(s)	 Yes
+Title	 No
+Item Type	 Defaults to “Other”
+Units	 No
+Markup	 No
+Project Creation	 Must be manual
+
+Feature	Transfers to Contractor Foreman?
+Estimate Number	 Yes
+Customer Info	 Yes
+Cost Codes (Product/Service)	 Yes
+Description (Item Name)	 Yes
+Quantity	 Yes
+Rate (Unit Cost)	 Yes
+Amount	 Yes
+Attachment(s)	 Yes
+Title	 No
+Item Type	 Defaults to “Other”
+Units	 No
+Markup	 No
+Project Creation	 Must be manual
+
+Best Practice Recommendation
+
+While QuickBooks-to-Contractor Foreman syncing works well for basic estimate data, we highly recommend creating your estimates directly in Contractor Foreman for a more complete and powerful experience. This gives you full control over:
+
+Job costing integration
+
+Project creation
+
+Creating estimates in Contractor Foreman ensures seamless sync back to QuickBooks and maximizes your control over project finances.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

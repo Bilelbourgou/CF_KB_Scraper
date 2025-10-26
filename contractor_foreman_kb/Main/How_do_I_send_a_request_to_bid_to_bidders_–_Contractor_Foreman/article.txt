@@ -1,0 +1,91 @@
+Title: How do I send a request to bid to bidders? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-send-a-request-to-bid-to-bidders/
+Module: Main
+================================================================================
+
+How do I send a request to bid to bidders?
+< All Topics
+Main Bid Manager How do I send a request to bid to bidders?
+
+How do I send a request to bid to bidders?
+< All Topics
+Main Bid Manager How do I send a request to bid to bidders?
+
+How do I send a request to bid to bidders?
+< All Topics
+Main Bid Manager How do I send a request to bid to bidders?
+
+How do I send a request to bid to bidders?
+
+How do I send a request to bid to bidders?
+
+Main Bid Manager How do I send a request to bid to bidders?
+
+Main Bid Manager How do I send a request to bid to bidders?
+
+How do I send a request to bid to bidders?
+
+How do I send a request to bid to bidders?
+
+How do I send a request to bid to bidders?
+
+To send a request, you would need to add the bidders. Once the Bid Package is created, open the Bidding package and select the Bidders tab.
+
+Click on the Add Bidder option and start adding Bidders. Once this is complete, you will see an email option and that will enable you to email the bid package to the bidders.
+
+To send a request, you would need to add the bidders. Once the Bid Package is created, open the Bidding package and select the Bidders tab.
+
+Click on the Add Bidder option and start adding Bidders. Once this is complete, you will see an email option and that will enable you to email the bid package to the bidders.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

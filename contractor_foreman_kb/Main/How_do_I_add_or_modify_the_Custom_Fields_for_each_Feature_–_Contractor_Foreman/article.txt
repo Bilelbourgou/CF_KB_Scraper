@@ -1,0 +1,92 @@
+Title: How do I add or modify the Custom Fields for each Feature? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-or-modify-the-custom-fields-for-each-feature/
+Module: Main
+================================================================================
+
+How do I add or modify the Custom Fields for each Feature?
+< All Topics
+Main Settings How do I add or modify the Custom Fields for each Feature?
+
+How do I add or modify the Custom Fields for each Feature?
+< All Topics
+Main Settings How do I add or modify the Custom Fields for each Feature?
+
+How do I add or modify the Custom Fields for each Feature?
+< All Topics
+Main Settings How do I add or modify the Custom Fields for each Feature?
+
+How do I add or modify the Custom Fields for each Feature?
+
+How do I add or modify the Custom Fields for each Feature?
+
+Main Settings How do I add or modify the Custom Fields for each Feature?
+
+Main Settings How do I add or modify the Custom Fields for each Feature?
+
+How do I add or modify the Custom Fields for each Feature?
+
+How do I add or modify the Custom Fields for each Feature?
+
+How do I add or modify the Custom Fields for each Feature?
+
+To add or modify the Custom Fields for each Feature, go to any of the respective modules and click on the Gear icon on the top right to enter Settings. Scroll down and locate Custom Fields.
+
+Here, you will find plenty of options to drag and drop to add the fields desired. Simply drag, drop and customize these fields and click Save for it to be added to the module as a new tab.
+
+To add or modify the Custom Fields for each Feature, go to any of the respective modules and click on the Gear icon on the top right to enter Settings. Scroll down and locate Custom Fields.
+
+Here, you will find plenty of options to drag and drop to add the fields desired. Simply drag, drop and customize these fields and click Save for it to be added to the module as a new tab.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,94 @@
+Title: How do I enable the Timecard feature for a Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-enable-the-timecard-feature-for-a-project/
+Module: Main
+================================================================================
+
+How do I enable the Timecard feature for a Project?
+< All Topics
+Main Time Cards How do I enable the Timecard feature for a Project?
+
+How do I enable the Timecard feature for a Project?
+< All Topics
+Main Time Cards How do I enable the Timecard feature for a Project?
+
+How do I enable the Timecard feature for a Project?
+< All Topics
+Main Time Cards How do I enable the Timecard feature for a Project?
+
+How do I enable the Timecard feature for a Project?
+
+How do I enable the Timecard feature for a Project?
+
+Main Time Cards How do I enable the Timecard feature for a Project?
+
+Main Time Cards How do I enable the Timecard feature for a Project?
+
+How do I enable the Timecard feature for a Project?
+
+How do I enable the Timecard feature for a Project?
+
+How do I enable the Timecard feature for a Project?
+
+Time Card feature is activated by default for all Projects so you can start a Time Card and simply assign it to a Project so that it logs it to the Project.
+
+We highly recommend you watching this training video that will explain a little better the use of the Time Cards in Contractor Foreman.
+
+Time Cards
+
+Time Card feature is activated by default for all Projects so you can start a Time Card and simply assign it to a Project so that it logs it to the Project.
+
+We highly recommend you watching this training video that will explain a little better the use of the Time Cards in Contractor Foreman.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,182 @@
+Title: How do I markup a Bill and generate an Invoice directly to my Customer? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-markup-a-bill-and-generate-an-invoice-directly-to-my-customer/
+Module: Main
+================================================================================
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+< All Topics
+Main Bills How do I markup a Bill and generate an Invoice directly to my Customer?
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+< All Topics
+Main Bills How do I markup a Bill and generate an Invoice directly to my Customer?
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+< All Topics
+Main Bills How do I markup a Bill and generate an Invoice directly to my Customer?
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+
+Main Bills How do I markup a Bill and generate an Invoice directly to my Customer?
+
+Main Bills How do I markup a Bill and generate an Invoice directly to my Customer?
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+
+How do I markup a Bill and generate an Invoice directly to my Customer?
+
+In many construction projects, costs incurred from vendors or subcontractors may need to be passed on to the client, often with a markup to account for overhead or profit. Contractor Foreman makes this easy by allowing you to generate an Invoice directly from a Bill and apply markup to individual line items before sending it to your customer.
+
+This article will guide you through the process of creating an invoice from a Bill, marking up the relevant items, and submitting it to your customer.
+
+Open the Bill
+
+From the Main Menu, go to the Bills module. Find and open the Bill that you would like to invoice to your customer.
+
+This Bill should reflect the costs you have incurred and now wish to pass on to the client.
+
+Generate an Invoice from the Bill
+
+Inside the Bill, look to the top-right corner of the screen. Click the three-dot icon (⋮) to open the actions menu. Select Generate Invoice from the drop-down.
+
+This will automatically create a new Invoice that includes the same line items as the Bill, linking both documents together for tracking purposes.
+
+Apply Markup to Line Items
+
+In the newly created Invoice, go to the Items tab. You will see a list of all the items that were pulled from the Bill. Click on the preview button (eyeball icon) of each individual line item to open it.
+
+Within the item details, apply your desired markup percentage or dollar amount.
+
+This allows you to customize how much profit or overhead you want to include in the final customer-facing invoice.
+
+Add a Customer to the Invoice
+
+At the details tab of the invoice, top of the Invoice screen, select the Customer if not already selected. Choose the correct customer from your Directory or add a new one if needed.
+
+This links the Invoice to the appropriate client in the system and ensures that it appears under their account history.
+
+Submit the Invoice to the Customer
+
+Once you have finalized the line items and markup, click the three-dot icon (⋮) on the Invoice screen. Select Submit to Client from the actions drop-down. This will open the email sending screen where you can. An easier way is just to click on the Orange Button that says “Submit to Client”:
+
+Select a template.
+Customize the subject and message body.
+Optionally, CC yourself and save a copy of the PDF to the project folder.
+
+Click Send to email the Invoice directly to your customer.
+
+Marking up a Bill and invoicing your customer directly in Contractor Foreman allows you to:
+
+Efficiently transfer costs with transparency.
+Apply your company’s markup to maintain profitability.
+Keep billing records tied to real project expenses for accurate job costing.
+
+By following the steps above, you can ensure your billing process is smooth, professional, and fully aligned with your internal accounting and client communication.
+
+In many construction projects, costs incurred from vendors or subcontractors may need to be passed on to the client, often with a markup to account for overhead or profit. Contractor Foreman makes this easy by allowing you to generate an Invoice directly from a Bill and apply markup to individual line items before sending it to your customer.
+
+This article will guide you through the process of creating an invoice from a Bill, marking up the relevant items, and submitting it to your customer.
+
+From the Main Menu, go to the Bills module. Find and open the Bill that you would like to invoice to your customer.
+
+This Bill should reflect the costs you have incurred and now wish to pass on to the client.
+
+Generate an Invoice from the Bill
+
+Inside the Bill, look to the top-right corner of the screen. Click the three-dot icon (⋮) to open the actions menu. Select Generate Invoice from the drop-down.
+
+This will automatically create a new Invoice that includes the same line items as the Bill, linking both documents together for tracking purposes.
+
+Apply Markup to Line Items
+
+In the newly created Invoice, go to the Items tab. You will see a list of all the items that were pulled from the Bill. Click on the preview button (eyeball icon) of each individual line item to open it.
+
+Within the item details, apply your desired markup percentage or dollar amount.
+
+This allows you to customize how much profit or overhead you want to include in the final customer-facing invoice.
+
+Add a Customer to the Invoice
+
+At the details tab of the invoice, top of the Invoice screen, select the Customer if not already selected. Choose the correct customer from your Directory or add a new one if needed.
+
+This links the Invoice to the appropriate client in the system and ensures that it appears under their account history.
+
+Submit the Invoice to the Customer
+
+Once you have finalized the line items and markup, click the three-dot icon (⋮) on the Invoice screen. Select Submit to Client from the actions drop-down. This will open the email sending screen where you can. An easier way is just to click on the Orange Button that says “Submit to Client”:
+
+Select a template.
+
+Customize the subject and message body.
+
+Optionally, CC yourself and save a copy of the PDF to the project folder.
+
+Click Send to email the Invoice directly to your customer.
+
+Marking up a Bill and invoicing your customer directly in Contractor Foreman allows you to:
+
+Efficiently transfer costs with transparency.
+
+Apply your company’s markup to maintain profitability.
+
+Keep billing records tied to real project expenses for accurate job costing.
+
+By following the steps above, you can ensure your billing process is smooth, professional, and fully aligned with your internal accounting and client communication.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,91 @@
+Title: How do I attach files to the Submittal Items? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-attach-files-to-the-submittal-items/
+Module: Main
+================================================================================
+
+How do I attach files to the Submittal Items?
+< All Topics
+Main Submittals How do I attach files to the Submittal Items?
+
+How do I attach files to the Submittal Items?
+< All Topics
+Main Submittals How do I attach files to the Submittal Items?
+
+How do I attach files to the Submittal Items?
+< All Topics
+Main Submittals How do I attach files to the Submittal Items?
+
+How do I attach files to the Submittal Items?
+
+How do I attach files to the Submittal Items?
+
+Main Submittals How do I attach files to the Submittal Items?
+
+Main Submittals How do I attach files to the Submittal Items?
+
+How do I attach files to the Submittal Items?
+
+How do I attach files to the Submittal Items?
+
+How do I attach files to the Submittal Items?
+
+To attach files to the Submittal Items, go to the Menu and choose Submittals after which open the Submittal that you wish to edit.
+
+Click on the pencil icon on the top right and then go into Edit mode and then on the Items present in Submittal, choose the one you wish to add an attachment too by clicking on the Actions button on the right. From here, choose Add an attachment and in the pop up that appears, you can either attach a photo or upload one via a link or attach one from the gallery. Once finished, click Save and it should be saved!
+
+To attach files to the Submittal Items, go to the Menu and choose Submittals after which open the Submittal that you wish to edit.
+
+Click on the pencil icon on the top right and then go into Edit mode and then on the Items present in Submittal, choose the one you wish to add an attachment too by clicking on the Actions button on the right. From here, choose Add an attachment and in the pop up that appears, you can either attach a photo or upload one via a link or attach one from the gallery. Once finished, click Save and it should be saved!
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,100 @@
+Title: How do I cross reference to an RFI in Change Order Request? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-cross-reference-to-an-rfi-in-change-order-request/
+Module: Main
+================================================================================
+
+How do I cross reference to an RFI in Change Order Request?
+< All Topics
+Main Change Orders How do I cross reference to an RFI in Change Order Request?
+
+How do I cross reference to an RFI in Change Order Request?
+< All Topics
+Main Change Orders How do I cross reference to an RFI in Change Order Request?
+
+How do I cross reference to an RFI in Change Order Request?
+< All Topics
+Main Change Orders How do I cross reference to an RFI in Change Order Request?
+
+How do I cross reference to an RFI in Change Order Request?
+
+How do I cross reference to an RFI in Change Order Request?
+
+Main Change Orders How do I cross reference to an RFI in Change Order Request?
+
+Main Change Orders How do I cross reference to an RFI in Change Order Request?
+
+How do I cross reference to an RFI in Change Order Request?
+
+How do I cross reference to an RFI in Change Order Request?
+
+How do I cross reference to an RFI in Change Order Request?
+
+When you create a Change Order Request (COR), there is an option in the Details widget to link an existing RFI directly to it. This feature enables you to provide a clear reference between the RFI and the COR, showing that the COR is a result of the information requested in the RFI. By linking the two, you can easily see how an RFI has influenced a potential change in the contract or project scope.
+
+However, it is important to note that this linking feature is only available in the Change Order Request creation process and not when creating a Change Order (CO) directly. However, after a Change Order Request is created with a linked RFI, you can still carry that reference over when moving to a Change Order. When you’re ready to create a Change Order based on the Change Order Request, you can import items from the Change Order Request into the Change Order by using the “Add Items to Change Order” dropdown menu and selecting the “Import From Change Order Requests”. This action allows you to import items easily from the Change Order Request without having to duplicate them manually.
+
+This cross-referencing feature is useful for maintaining clear documentation and communication between various project stakeholders, ensuring that all decisions made during the project are well-documented and easy to trace.
+
+Also, feel free to read this article to learn How do I convert a Change Order Request to a Change Order?
+
+When you create a Change Order Request (COR), there is an option in the Details widget to link an existing RFI directly to it. This feature enables you to provide a clear reference between the RFI and the COR, showing that the COR is a result of the information requested in the RFI. By linking the two, you can easily see how an RFI has influenced a potential change in the contract or project scope.
+
+However, it is important to note that this linking feature is only available in the Change Order Request creation process and not when creating a Change Order (CO) directly. However, after a Change Order Request is created with a linked RFI, you can still carry that reference over when moving to a Change Order. When you’re ready to create a Change Order based on the Change Order Request, you can import items from the Change Order Request into the Change Order by using the “Add Items to Change Order” dropdown menu and selecting the “Import From Change Order Requests”. This action allows you to import items easily from the Change Order Request without having to duplicate them manually.
+
+This cross-referencing feature is useful for maintaining clear documentation and communication between various project stakeholders, ensuring that all decisions made during the project are well-documented and easy to trace.
+
+Also, feel free to read this article to learn How do I convert a Change Order Request to a Change Order?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

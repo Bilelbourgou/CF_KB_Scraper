@@ -1,0 +1,194 @@
+Title: Cost Code Setup and QuickBooks Integration – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/cost-code-setup-and-quickbooks-integration/
+Module: Main
+================================================================================
+
+Cost Code Setup and QuickBooks Integration
+< All Topics
+Main Webinars Cost Code Setup and QuickBooks Integration
+
+Cost Code Setup and QuickBooks Integration
+< All Topics
+Main Webinars Cost Code Setup and QuickBooks Integration
+
+Cost Code Setup and QuickBooks Integration
+< All Topics
+Main Webinars Cost Code Setup and QuickBooks Integration
+
+Cost Code Setup and QuickBooks Integration
+
+Cost Code Setup and QuickBooks Integration
+
+Main Webinars Cost Code Setup and QuickBooks Integration
+
+Main Webinars Cost Code Setup and QuickBooks Integration
+
+Cost Code Setup and QuickBooks Integration
+
+Cost Code Setup and QuickBooks Integration
+
+Cost Code Setup and QuickBooks Integration
+
+This webinar, held on June 27th and led by Tayo Akinwale, a seasoned and experienced Project Manager,  features special guest Amber Wells, an expert accountant with extensive hands-on experience in Contractor Foreman, QuickBooks, and integration workflows.
+
+ 
+
+Together, they deliver a clear, accountant-approved roadmap for setting up cost codes in Contractor Foreman and ensuring a smooth, accurate integration with QuickBooks Online. Whether you’re preparing to connect both platforms or troubleshooting an existing setup, this session helps you avoid data mismatches, accounting headaches, and costly errors.
+
+Video Player
+00:00
+58:52
+
+ 
+
+Webinar Structure
+1. Introduction
+
+This section sets the stage for the webinar. Tayo introduces Amber as the expert accountant leading the session. He outlines the main topic, setting up cost codes and integrating them with QuickBooks.
+
+Amber introduces herself and explains the purpose of the training. The focus is to help users understand how cost codes are structured in Contractor Foreman, and how those codes interact with accounting data in QuickBooks. She also outlines what attendees can expect to learn by the end of the session.
+
+2. Cost Code Setup
+
+Description:
+
+This section covers how to properly create, organize, and manage cost codes in Contractor Foreman. Topics include:
+
+Accessing the Cost Code module.
+Creating new cost codes or importing existing ones.
+Structuring cost codes into categories or groups for better organization.
+Aligning cost codes with project needs and company standards.
+Best practices for naming conventions and future scalability.
+3. QuickBooks Integration
+
+Here, Amber explains how Contractor Foreman integrates with QuickBooks. The topics include:
+
+Overview of the sync process between both platforms.
+How cost codes are mapped to accounts in QuickBooks.
+What to expect during the first sync.
+Handling common sync issues or mismatches.
+Ensuring that data flows accurately between systems to prevent accounting errors.
+4. Accounting Best Practices & Common Mistakes
+
+This section focuses on accounting guidance and strategic advice. Topics include:
+
+Common mistakes in cost code setups and how to avoid them.
+How inaccurate cost codes can affect project budgeting and reporting.
+Auditing your cost code structure for financial accuracy.
+Recommendations to align cost code usage with accounting goals.
+5. Live Q&A and Closing
+
+Amber answers attendee questions submitted through the Zoom Q&A feature. These questions often involve real-life use cases or integration issues. Amber provides clarification, walks through specific examples, and notes which inquiries will be followed up via email due to time constraints.
+
+This webinar, held on June 27th and led by Tayo Akinwale, a seasoned and experienced Project Manager,  features special guest Amber Wells, an expert accountant with extensive hands-on experience in Contractor Foreman, QuickBooks, and integration workflows.
+
+Together, they deliver a clear, accountant-approved roadmap for setting up cost codes in Contractor Foreman and ensuring a smooth, accurate integration with QuickBooks Online. Whether you’re preparing to connect both platforms or troubleshooting an existing setup, this session helps you avoid data mismatches, accounting headaches, and costly errors.
+
+Video Player
+00:00
+58:52
+
+Use Up/Down Arrow keys to increase or decrease volume.
+
+Webinar Structure
+
+This section sets the stage for the webinar. Tayo introduces Amber as the expert accountant leading the session. He outlines the main topic, setting up cost codes and integrating them with QuickBooks.
+
+Amber introduces herself and explains the purpose of the training. The focus is to help users understand how cost codes are structured in Contractor Foreman, and how those codes interact with accounting data in QuickBooks. She also outlines what attendees can expect to learn by the end of the session.
+
+2. Cost Code Setup
+
+This section covers how to properly create, organize, and manage cost codes in Contractor Foreman. Topics include:
+
+Accessing the Cost Code module.
+
+Creating new cost codes or importing existing ones.
+
+Structuring cost codes into categories or groups for better organization.
+
+Aligning cost codes with project needs and company standards.
+
+Best practices for naming conventions and future scalability.
+
+3. QuickBooks Integration
+
+Here, Amber explains how Contractor Foreman integrates with QuickBooks. The topics include:
+
+Overview of the sync process between both platforms.
+
+How cost codes are mapped to accounts in QuickBooks.
+
+What to expect during the first sync.
+
+Handling common sync issues or mismatches.
+
+Ensuring that data flows accurately between systems to prevent accounting errors.
+
+4. Accounting Best Practices & Common Mistakes
+
+This section focuses on accounting guidance and strategic advice. Topics include:
+
+Common mistakes in cost code setups and how to avoid them.
+
+How inaccurate cost codes can affect project budgeting and reporting.
+
+Auditing your cost code structure for financial accuracy.
+
+Recommendations to align cost code usage with accounting goals.
+
+5. Live Q&A and Closing
+
+Amber answers attendee questions submitted through the Zoom Q&A feature. These questions often involve real-life use cases or integration issues. Amber provides clarification, walks through specific examples, and notes which inquiries will be followed up via email due to time constraints.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

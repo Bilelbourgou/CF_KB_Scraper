@@ -1,0 +1,95 @@
+Title: How do I add Tax to a Change Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-tax-to-a-change-order/
+Module: Main
+================================================================================
+
+How do I add Tax to a Change Order?
+< All Topics
+Main Change Orders How do I add Tax to a Change Order?
+
+How do I add Tax to a Change Order?
+< All Topics
+Main Change Orders How do I add Tax to a Change Order?
+
+How do I add Tax to a Change Order?
+< All Topics
+Main Change Orders How do I add Tax to a Change Order?
+
+How do I add Tax to a Change Order?
+
+How do I add Tax to a Change Order?
+
+Main Change Orders How do I add Tax to a Change Order?
+
+Main Change Orders How do I add Tax to a Change Order?
+
+How do I add Tax to a Change Order?
+
+How do I add Tax to a Change Order?
+
+How do I add Tax to a Change Order?
+
+When you’re in the Change Order (CO) Record, review the line items listed. For each item that is taxable, simply check the “Tax” tick-box. This action indicates that the item is subject to tax. Below the line items, you will find a widget called “Tax/Amount” where you can select the applicable tax rate and preview the tax amount. The tax rate you choose will automatically be applied to all taxable items in the Change Order.
+
+It is important to note that tax rates in Contractor Foreman must be pre-configured. To do this, go to the main Settings and click on the Financial settings. From there, you can set up the different tax rates your company might use. Once these rates are established in the system, they will appear in the tax rate selection box when creating or editing a Change Order.
+
+After applying the tax rate to the relevant items in your Change Order, ensure that you save the record to reflect these changes. This helps ensure that all tax obligations are correctly accounted for in your project financials, providing accurate invoicing and cost tracking.
+
+When you’re in the Change Order (CO) Record, review the line items listed. For each item that is taxable, simply check the “Tax” tick-box. This action indicates that the item is subject to tax. Below the line items, you will find a widget called “Tax/Amount” where you can select the applicable tax rate and preview the tax amount. The tax rate you choose will automatically be applied to all taxable items in the Change Order.
+
+It is important to note that tax rates in Contractor Foreman must be pre-configured. To do this, go to the main Settings and click on the Financial settings. From there, you can set up the different tax rates your company might use. Once these rates are established in the system, they will appear in the tax rate selection box when creating or editing a Change Order.
+
+After applying the tax rate to the relevant items in your Change Order, ensure that you save the record to reflect these changes. This helps ensure that all tax obligations are correctly accounted for in your project financials, providing accurate invoicing and cost tracking.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,101 @@
+Title: How do I see what Events are assigned to each Employee? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-see-what-events-are-assigned-to-each-employee/
+Module: Main
+================================================================================
+
+How do I see what Events are assigned to each Employee?
+< All Topics
+Main Calendar How do I see what Events are assigned to each Employee?
+
+How do I see what Events are assigned to each Employee?
+< All Topics
+Main Calendar How do I see what Events are assigned to each Employee?
+
+How do I see what Events are assigned to each Employee?
+< All Topics
+Main Calendar How do I see what Events are assigned to each Employee?
+
+How do I see what Events are assigned to each Employee?
+
+How do I see what Events are assigned to each Employee?
+
+Main Calendar How do I see what Events are assigned to each Employee?
+
+Main Calendar How do I see what Events are assigned to each Employee?
+
+How do I see what Events are assigned to each Employee?
+
+How do I see what Events are assigned to each Employee?
+
+How do I see what Events are assigned to each Employee?
+
+To view the events assigned to a specific employee, follow these steps:
+
+Go to the left side menu and click on Employees.
+Select the employee whose events you want to view.
+In the Month View, you will see all the events that are assigned to that employee only.
+
+Tip: The Calendar in Contractor Foreman acts as a powerful filter across your account. This means that any filters or selections you apply will affect what you see in other areas of the system as well.
+
+To view the events assigned to a specific employee, follow these steps:
+
+Go to the left side menu and click on Employees.
+
+Select the employee whose events you want to view.
+
+In the Month View, you will see all the events that are assigned to that employee only.
+
+Tip: The Calendar in Contractor Foreman acts as a powerful filter across your account. This means that any filters or selections you apply will affect what you see in other areas of the system as well.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

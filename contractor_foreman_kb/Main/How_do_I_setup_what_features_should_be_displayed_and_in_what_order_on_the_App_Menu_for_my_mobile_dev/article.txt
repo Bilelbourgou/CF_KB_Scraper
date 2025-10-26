@@ -1,0 +1,91 @@
+Title: How do I setup what features should be displayed and in what order on the App Menu for my mobile device? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-setup-what-features-should-be-displayed-and-in-what-order-on-the-app-menu-for-my-mobile-device/
+Module: Main
+================================================================================
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+< All Topics
+Main Settings How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+< All Topics
+Main Settings How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+< All Topics
+Main Settings How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+Main Settings How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+Main Settings How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+How do I setup what features should be displayed and in what order on the App Menu for my mobile device?
+
+To set up what features should be displayed, go to the Menu in the App and choose User Settings. On the bottom you will see two tabs and from those, choose Preferences. Here you will find all the Dashboard Widgets. Go to Edit button which is the top button on the top right.
+
+Once here, choose the hamburger icon on the right of each widget and move them around as desired to customize the dashboard based on preference.
+
+To set up what features should be displayed, go to the Menu in the App and choose User Settings. On the bottom you will see two tabs and from those, choose Preferences. Here you will find all the Dashboard Widgets. Go to Edit button which is the top button on the top right.
+
+Once here, choose the hamburger icon on the right of each widget and move them around as desired to customize the dashboard based on preference.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

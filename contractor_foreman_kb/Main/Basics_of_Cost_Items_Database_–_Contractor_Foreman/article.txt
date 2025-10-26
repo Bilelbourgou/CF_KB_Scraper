@@ -1,0 +1,492 @@
+Title: Basics of Cost Items Database – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basics-of-cost-items-database/
+Module: Main
+================================================================================
+
+Basics of Cost Items Database
+< All Topics
+Main Cost Items Database Basics of Cost Items Database
+
+Basics of Cost Items Database
+< All Topics
+Main Cost Items Database Basics of Cost Items Database
+
+Basics of Cost Items Database
+< All Topics
+Main Cost Items Database Basics of Cost Items Database
+
+Basics of Cost Items Database
+
+Basics of Cost Items Database
+
+Main Cost Items Database Basics of Cost Items Database
+
+Main Cost Items Database Basics of Cost Items Database
+
+Cost Items Database
+
+Cost Items Database
+
+Cost Items Database
+
+Basics of Cost Items Database
+
+Basics of Cost Items Database
+
+Basics of Cost Items Database
+
+Basics of Cost Items Database
+
+Navigation: How to Access the Cost Items Database
+
+To manage your database of materials, labor, and more:
+
+Go to the Main Menu
+
+Scroll down and click Cost Items Database
+
+Purpose
+
+The Cost Items Database (CIDB) in Contractor Foreman allows you to create and manage reusable entries for Materials, Labor, Equipment, Subcontractors, and Other costs. These entries can then be quickly imported into:
+
+Estimates
+Invoices
+Change Orders
+Purchase Orders
+Timecards, and more
+
+Overview of the Module
+
+The CIDB is broken down into 5 key categories (MLESO):
+
+Materials
+Labor
+Equipment
+Subcontractors
+Other
+
+Each category is managed on its own tab and supports import/export, editing, and template tools.
+
+You can:
+
+Add items manually or in bulk via CSV
+Apply global or item-specific markups
+Edit any line item (name, unit cost, markup, notes, status, etc.)
+Switch between table and grid view
+Use search to locate existing items
+Access training videos and import templates from the dropdown
+
+Adding New Items to the Database
+
+To add a new item:
+
+Click the “+ Add New Item” button (top right)
+Select the item type tab (Material, Labor, etc.)
+Complete the required fields
+
+1. Material Items
+
+Fields to Fill:
+
+Name (Required)
+Status (Required)
+Unit Cost / Unit (Required)
+Markup %
+Cost Code (from dropdown)
+Notes
+
+2. Equipment Items
+
+Fields to Fill:
+
+Name / ID (Required)
+Unit Cost / Unit
+Markup % / Status (Status Required)
+Plate # / Registration Expiration
+Insurance Carrier / Inspection Expiration
+Policy # / Expiration
+Purchase Date / Warranty
+Cost Code
+Last Master Reading / Oil Change / Tire Rotation
+Notes
+
+3. Labor Items
+
+Fields to Fill:
+
+Name (Required)
+Status (Required)
+Unit Cost / Unit (Required)
+Markup %
+Cost Code
+Notes
+
+4. Subcontractors
+
+Fields to Fill:
+
+Name (Required)
+Status (Required)
+Unit Cost / Unit (Required)
+Markup %
+Cost Code
+Notes
+
+5. Other Items
+
+Fields to Fill:
+
+Name (Required)
+Status (Required)
+Unit Cost / Unit (Required)
+Markup %
+Cost Code
+Notes
+
+Working With Templates and Imports
+
+Access dropdown menu (top right)
+Options include:
+View Import Template
+Upload & Preview CSV
+Export List
+Bulk Markup Tool
+Help Video
+
+Each item type (MLESO) has its own template to ensure correct formatting.
+
+
+
+
+Important: CSVs must retain their format (especially column headers) when uploading.
+
+Editing Existing Items
+
+To edit any item:
+
+Click the the item row
+Update fields such as:
+SKU, Name, Unit Cost, Unit
+Markup, Total, Cost Code, Notes, Status
+
+Cost Codes: Setup and Relationship to CIDB
+
+Where to Set Cost Codes
+
+Go to Main Menu > Company Settings
+
+Click on Cost/Work Codes
+
+Cost Code System Details
+
+2-tier hierarchy:
+Parent Division (e.g., Water)
+Child Code (e.g., Water Supply)
+Editable fields: Code, Name, Status, Details
+Archive, edit, or assign to Timecards
+Import sample code lists:
+NAHB (National Association of Home Builders)
+CSI 2016 (Construction Specifications Institute)
+Upload your own codes using the Cost Code Template (CSV format required)
+
+Understanding Cost Items vs Cost Codes
+
+Feature
+
+	
+
+Cost Items
+
+	
+
+Cost Codes
+
+
+
+
+Location
+
+	
+
+Main Menu > Cost Items Database
+
+	
+
+Company Settings > Cost/Work Codes
+
+
+
+
+Purpose
+
+	
+
+Line-item pricing data (Materials, Labor, etc)
+
+	
+
+Categorization for budgeting and tracking
+
+
+
+
+Used In
+
+	
+
+Estimates, POs, Invoices
+
+	
+
+Timecards, Budgets, Estimates
+
+
+
+
+Structure
+
+	
+
+Itemized by MLESO
+
+	
+
+Hierarchical (Parent → Child)
+
+Pro Tips
+
+Use templates to batch-import common items at project startup
+Apply bulk markups to entire categories from the dropdown
+Keep descriptions consistent for better tracking
+Assign Cost Codes to each item for more detailed reporting
+
+Basics of Cost Items Database
+
+Basics of Cost Items Database
+
+Navigation: How to Access the Cost Items Database
+
+To manage your database of materials, labor, and more:
+
+Go to the Main Menu
+
+Scroll down and click Cost Items Database
+
+The Cost Items Database (CIDB) in Contractor Foreman allows you to create and manage reusable entries for Materials, Labor, Equipment, Subcontractors, and Other costs. These entries can then be quickly imported into:
+
+Timecards, and more
+
+Overview of the Module
+
+The CIDB is broken down into 5 key categories (MLESO):
+
+Each category is managed on its own tab and supports import/export, editing, and template tools.
+
+Add items manually or in bulk via CSV
+
+Apply global or item-specific markups
+
+Edit any line item (name, unit cost, markup, notes, status, etc.)
+
+Switch between table and grid view
+
+Use search to locate existing items
+
+Access training videos and import templates from the dropdown
+
+Adding New Items to the Database
+
+To add a new item:
+
+Click the “+ Add New Item” button (top right)
+
+Select the item type tab (Material, Labor, etc.)
+
+Complete the required fields
+
+1. Material Items
+
+Status (Required)
+
+Unit Cost / Unit (Required)
+
+Cost Code (from dropdown)
+
+2. Equipment Items
+
+Name / ID (Required)
+
+Unit Cost / Unit
+
+Markup % / Status (Status Required)
+
+Plate # / Registration Expiration
+
+Insurance Carrier / Inspection Expiration
+
+Policy # / Expiration
+
+Purchase Date / Warranty
+
+Last Master Reading / Oil Change / Tire Rotation
+
+Status (Required)
+
+Unit Cost / Unit (Required)
+
+4. Subcontractors
+
+Status (Required)
+
+Unit Cost / Unit (Required)
+
+Status (Required)
+
+Unit Cost / Unit (Required)
+
+Working With Templates and Imports
+
+Access dropdown menu (top right)
+
+Options include:
+View Import Template
+Upload & Preview CSV
+Export List
+Bulk Markup Tool
+Help Video
+
+View Import Template
+
+Upload & Preview CSV
+
+Bulk Markup Tool
+
+Each item type (MLESO) has its own template to ensure correct formatting.
+
+Important: CSVs must retain their format (especially column headers) when uploading.
+
+Editing Existing Items
+
+To edit any item:
+
+Click the the item row
+
+Update fields such as:
+SKU, Name, Unit Cost, Unit
+Markup, Total, Cost Code, Notes, Status
+
+SKU, Name, Unit Cost, Unit
+
+Markup, Total, Cost Code, Notes, Status
+
+Cost Codes: Setup and Relationship to CIDB
+
+Where to Set Cost Codes
+
+Go to Main Menu > Company Settings
+
+Click on Cost/Work Codes
+
+Cost Code System Details
+
+2-tier hierarchy:
+Parent Division (e.g., Water)
+Child Code (e.g., Water Supply)
+
+Parent Division (e.g., Water)
+
+Child Code (e.g., Water Supply)
+
+Editable fields: Code, Name, Status, Details
+
+Archive, edit, or assign to Timecards
+
+Import sample code lists:
+NAHB (National Association of Home Builders)
+CSI 2016 (Construction Specifications Institute)
+
+NAHB (National Association of Home Builders)
+
+CSI 2016 (Construction Specifications Institute)
+
+Upload your own codes using the Cost Code Template (CSV format required)
+
+Understanding Cost Items vs Cost Codes
+
+Main Menu > Cost Items Database
+
+Company Settings > Cost/Work Codes
+
+Line-item pricing data (Materials, Labor, etc)
+
+Categorization for budgeting and tracking
+
+Estimates, POs, Invoices
+
+Timecards, Budgets, Estimates
+
+Itemized by MLESO
+
+Hierarchical (Parent → Child)
+
+Use templates to batch-import common items at project startup
+
+Apply bulk markups to entire categories from the dropdown
+
+Keep descriptions consistent for better tracking
+
+Assign Cost Codes to each item for more detailed reporting
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.2 out of 5 stars
+			5 ratings		 					
+						5 Stars
+						 							
+						
+						20%
+					 					
+						4 Stars
+						 							
+						
+						20%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						60%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

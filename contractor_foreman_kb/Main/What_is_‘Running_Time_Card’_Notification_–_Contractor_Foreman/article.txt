@@ -1,0 +1,103 @@
+Title: What is ‘Running Time Card’ Notification? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-running-time-card-notification/
+Module: Main
+================================================================================
+
+What is ‘Running Time Card’ Notification?
+< All Topics
+Main Time Cards What is 'Running Time Card' Notification?
+
+What is ‘Running Time Card’ Notification?
+< All Topics
+Main Time Cards What is 'Running Time Card' Notification?
+
+What is ‘Running Time Card’ Notification?
+< All Topics
+Main Time Cards What is 'Running Time Card' Notification?
+
+What is ‘Running Time Card’ Notification?
+
+What is ‘Running Time Card’ Notification?
+
+Main Time Cards What is 'Running Time Card' Notification?
+
+Main Time Cards What is 'Running Time Card' Notification?
+
+What is 'Running Time Card' Notification?
+
+What is 'Running Time Card' Notification?
+
+What is 'Running Time Card' Notification?
+
+This notification gets sent to the employee, who has been clocked in for a given time.
+
+To enable it, go to the Time Cards Settings, and make sure the “Running Time Card Notification” is enabled, “On” selected. Also, make sure you set the alarm to an employee who has been clocked in for the amount of hours of your preference. In this case, ours is set up to 8 hours.
+
+For “X” exployee, this is the counter of their time clocked in.
+
+At the 8th hour, they get the”Running Time Card Notification” as shown below:
+
+Since this is just a notification, it will not do anything to the counter. The employee now is aware that has been clocked in for 8 hours, notice that the counter kept counting the time clocked in.
+
+This notification gets sent to the employee, who has been clocked in for a given time.
+
+To enable it, go to the Time Cards Settings, and make sure the “Running Time Card Notification” is enabled, “On” selected. Also, make sure you set the alarm to an employee who has been clocked in for the amount of hours of your preference. In this case, ours is set up to 8 hours.
+
+For “X” exployee, this is the counter of their time clocked in.
+
+At the 8th hour, they get the”Running Time Card Notification” as shown below:
+
+Since this is just a notification, it will not do anything to the counter. The employee now is aware that has been clocked in for 8 hours, notice that the counter kept counting the time clocked in.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

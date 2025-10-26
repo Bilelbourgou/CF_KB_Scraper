@@ -1,0 +1,102 @@
+Title: Job Costing Calculations Explained – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/job-costing-calculations-explained/
+Module: Main
+================================================================================
+
+Job Costing Calculations Explained
+< All Topics
+Main Reports Job Costing Calculations Explained
+
+Job Costing Calculations Explained
+< All Topics
+Main Reports Job Costing Calculations Explained
+
+Job Costing Calculations Explained
+< All Topics
+Main Reports Job Costing Calculations Explained
+
+Job Costing Calculations Explained
+
+Job Costing Calculations Explained
+
+Main Reports Job Costing Calculations Explained
+
+Main Reports Job Costing Calculations Explained
+
+Job Costing Calculations Explained
+
+Job Costing Calculations Explained
+
+Job Costing Calculations Explained
+
+Accurate job costing is often the difference between making money and losing money.  Our job costing reports make it easy for you to stay on track of your budget, commitments, and actual expenditures so that at all times you know where things stand.  Is more being spent on labor then expected?  Are materials costing more then you budgeted?  Don’t just guess, know!
+
+The guide below shows each module and the status that is necessary and how it impacts your Estimated, Committed, or Actual cost.
+
+PDF: How are Job Costs Calculated
+
+For cost transactions where the cost code is blank, the cost code is associated with an “Unassigned” value.
+For cost transactions where the item type is blank, the item type is associated with an “Unassigned” value.
+
+Accurate job costing is often the difference between making money and losing money.  Our job costing reports make it easy for you to stay on track of your budget, commitments, and actual expenditures so that at all times you know where things stand.  Is more being spent on labor then expected?  Are materials costing more then you budgeted?  Don’t just guess, know!
+
+The guide below shows each module and the status that is necessary and how it impacts your Estimated, Committed, or Actual cost.
+
+PDF: How are Job Costs Calculated
+
+For cost transactions where the cost code is blank, the cost code is associated with an “Unassigned” value.
+For cost transactions where the item type is blank, the item type is associated with an “Unassigned” value.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

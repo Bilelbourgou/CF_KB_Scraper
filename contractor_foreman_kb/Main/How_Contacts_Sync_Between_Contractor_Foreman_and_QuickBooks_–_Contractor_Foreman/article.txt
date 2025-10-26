@@ -1,0 +1,299 @@
+Title: How Contacts Sync Between Contractor Foreman and QuickBooks – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-contacts-sync-between-contractor-foreman-and-quickbooks/
+Module: Main
+================================================================================
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+< All Topics
+Main Contractor Foreman & QuickBooks How Contacts Sync Between Contractor Foreman and QuickBooks
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+< All Topics
+Main Contractor Foreman & QuickBooks How Contacts Sync Between Contractor Foreman and QuickBooks
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+< All Topics
+Main Contractor Foreman & QuickBooks How Contacts Sync Between Contractor Foreman and QuickBooks
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+
+Main Contractor Foreman & QuickBooks How Contacts Sync Between Contractor Foreman and QuickBooks
+
+Main Contractor Foreman & QuickBooks How Contacts Sync Between Contractor Foreman and QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+
+How Contacts Sync Between Contractor Foreman and QuickBooks
+
+When integrating Contractor Foreman with QuickBooks, understanding how contact data syncs between the two platforms is key for smooth operations. This article outlines how contacts transfer between Contractor Foreman and QuickBooks, both ways.
+
+Understanding Contact Types in Contractor Foreman
+
+Contractor Foreman categorizes contacts into five types, each with its own purpose:
+
+Employees: Users or non-users who are part of your workforce.
+
+Contractors: Subcontractors, either users or non-users.
+
+Customers: Clients, developers, homeowners, or general contractors who hire your company.
+
+Vendors: Material suppliers, equipment providers, or rental companies.
+
+Misc Contacts: Architects, inspectors, consultants, and third-party participants.
+
+Which Contacts Transfer Between the Systems?
+From Contractor Foreman to QuickBooks
+
+Employees → Employees
+
+Contractors & Vendors → Suppliers
+
+Customers → Customers
+
+From QuickBooks to Contractor Foreman
+
+Employees → Employees
+
+Suppliers → Contractors & Vendors
+
+Customers → Customers
+
+Employee Sync Behavior
+Contractor Foreman to QuickBooks
+
+When an Employee is created in Contractor Foreman, it is automatically synced to QuickBooks with the following details:
+
+First Name
+Last Name
+Phone
+Cell Phone
+Email
+Address
+Billing Rate
+Hire Date
+Birth Date
+Employee ID
+
+All fields are transferred seamlessly.
+
+QuickBooks to Contractor Foreman
+
+When an Employee is added in QuickBooks, the sync sends the following fields to Contractor Foreman (typically within 5 minutes):
+
+First Name
+Last Name
+Phone
+Cell Phone
+Email
+Address
+Billing Rate
+Hire Date
+Birth Date
+Employee ID
+
+Customer Sync Behavior
+Contractor Foreman to QuickBooks
+
+When a Customer is created in Contractor Foreman, it immediately appears in QuickBooks with:
+
+First Name
+Last Name
+Phone
+Cell Phone
+Email
+Address
+
+QuickBooks to Contractor Foreman
+
+The same fields as above are transferred from QuickBooks to Contractor Foreman, with a typical sync time of 5 minutes.
+
+Vendor and Subcontractor Sync Behavior (Suppliers)
+Contractor Foreman to QuickBooks
+
+When a Vendor or Subcontractor is added in Contractor Foreman, it gets synced as a Supplier in QuickBooks. All basic contact details transfer:
+
+First Name
+Last Name
+Phone
+Cell Phone
+Email
+Address
+
+QuickBooks to Contractor Foreman
+
+Suppliers from QuickBooks appear in Contractor Foreman as Vendors by default, regardless of whether they were originally vendors or subcontractors.
+
+ Important: QuickBooks doesn’t differentiate between vendors and subcontractors. However, in Contractor Foreman, you can manually convert a vendor to a subcontractor or vice versa for proper categorization.
+
+Final Notes
+
+Syncing between QuickBooks and Contractor Foreman typically takes up to 5 minutes.
+
+All standard contact fields transfer automatically.
+
+Users should review and manually categorize vendors and subcontractors as needed after syncing from QuickBooks.
+
+When integrating Contractor Foreman with QuickBooks, understanding how contact data syncs between the two platforms is key for smooth operations. This article outlines how contacts transfer between Contractor Foreman and QuickBooks, both ways.
+
+Understanding Contact Types in Contractor Foreman
+
+Contractor Foreman categorizes contacts into five types, each with its own purpose:
+
+Employees: Users or non-users who are part of your workforce.
+
+Employees: Users or non-users who are part of your workforce.
+
+Contractors: Subcontractors, either users or non-users.
+
+Contractors: Subcontractors, either users or non-users.
+
+Customers: Clients, developers, homeowners, or general contractors who hire your company.
+
+Customers: Clients, developers, homeowners, or general contractors who hire your company.
+
+Vendors: Material suppliers, equipment providers, or rental companies.
+
+Vendors: Material suppliers, equipment providers, or rental companies.
+
+Misc Contacts: Architects, inspectors, consultants, and third-party participants.
+
+Misc Contacts: Architects, inspectors, consultants, and third-party participants.
+
+Which Contacts Transfer Between the Systems?
+
+From Contractor Foreman to QuickBooks
+
+Employees → Employees
+
+Employees → Employees
+
+Contractors & Vendors → Suppliers
+
+Contractors & Vendors → Suppliers
+
+Customers → Customers
+
+Customers → Customers
+
+From QuickBooks to Contractor Foreman
+
+Employees → Employees
+
+Employees → Employees
+
+Suppliers → Contractors & Vendors
+
+Suppliers → Contractors & Vendors
+
+Customers → Customers
+
+Customers → Customers
+
+Employee Sync Behavior
+
+Contractor Foreman to QuickBooks
+
+When an Employee is created in Contractor Foreman, it is automatically synced to QuickBooks with the following details:
+
+All fields are transferred seamlessly.
+
+QuickBooks to Contractor Foreman
+
+When an Employee is added in QuickBooks, the sync sends the following fields to Contractor Foreman (typically within 5 minutes):
+
+Customer Sync Behavior
+
+Contractor Foreman to QuickBooks
+
+When a Customer is created in Contractor Foreman, it immediately appears in QuickBooks with:
+
+QuickBooks to Contractor Foreman
+
+The same fields as above are transferred from QuickBooks to Contractor Foreman, with a typical sync time of 5 minutes.
+
+Vendor and Subcontractor Sync Behavior (Suppliers)
+
+Contractor Foreman to QuickBooks
+
+When a Vendor or Subcontractor is added in Contractor Foreman, it gets synced as a Supplier in QuickBooks. All basic contact details transfer:
+
+QuickBooks to Contractor Foreman
+
+Suppliers from QuickBooks appear in Contractor Foreman as Vendors by default, regardless of whether they were originally vendors or subcontractors.
+
+Important: QuickBooks doesn’t differentiate between vendors and subcontractors. However, in Contractor Foreman, you can manually convert a vendor to a subcontractor or vice versa for proper categorization.
+
+Syncing between QuickBooks and Contractor Foreman typically takes up to 5 minutes.
+
+Syncing between QuickBooks and Contractor Foreman typically takes up to 5 minutes.
+
+All standard contact fields transfer automatically.
+
+All standard contact fields transfer automatically.
+
+Users should review and manually categorize vendors and subcontractors as needed after syncing from QuickBooks.
+
+Users should review and manually categorize vendors and subcontractors as needed after syncing from QuickBooks.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

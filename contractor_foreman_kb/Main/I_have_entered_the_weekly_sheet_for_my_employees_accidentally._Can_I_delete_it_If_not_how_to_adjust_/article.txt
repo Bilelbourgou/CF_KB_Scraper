@@ -1,0 +1,108 @@
+Title: I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/i-have-entered-the-weekly-sheet-for-my-employees-accidentally-can-i-delete-it-if-not-how-to-adjust-that-cost-in-my-contract-amount/
+Module: Main
+================================================================================
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+< All Topics
+Main Time Cards I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+< All Topics
+Main Time Cards I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+< All Topics
+Main Time Cards I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+Main Time Cards I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+Main Time Cards I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+I have entered the weekly sheet for my employees accidentally. Can I delete it? If not how to adjust that cost in my contract amount?
+
+If time is entered on a weekly sheet by accident, it could be changed from whatever additional hours that was added back to zero.
+
+Let’s say the screenshot below represents the time of my employee, this is before I enter accidentally the additional hours for him. Notice that we are on the “Weekly Sheet” view.
+
+After I entered the time accidentally, the weekly sheet looks like the screenshot below.
+
+We entered 10 hours from Tuesday to Friday, and let’s say this is incorrect, how do I fix it? Click on the number you would like to modify and delete or type the actual number of hours.
+
+Please noticed this can be done only with the time entered in the Weekly Sheet, this means that we cannot change the time that comes from another source. 
+
+Look at Monday’s time, if you click on it, it will take you to the source of origin, in this case, a regular “Time Card”.
+
+If time is entered on a weekly sheet by accident, it could be changed from whatever additional hours that was added back to zero.
+
+Let’s say the screenshot below represents the time of my employee, this is before I enter accidentally the additional hours for him. Notice that we are on the “Weekly Sheet” view.
+
+After I entered the time accidentally, the weekly sheet looks like the screenshot below.
+
+We entered 10 hours from Tuesday to Friday, and let’s say this is incorrect, how do I fix it? Click on the number you would like to modify and delete or type the actual number of hours.
+
+Please noticed this can be done only with the time entered in the Weekly Sheet, this means that we cannot change the time that comes from another source.
+
+Look at Monday’s time, if you click on it, it will take you to the source of origin, in this case, a regular “Time Card”.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.5 out of 5 stars
+			14 ratings		 					
+						5 Stars
+						 							
+						
+						21%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						79%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

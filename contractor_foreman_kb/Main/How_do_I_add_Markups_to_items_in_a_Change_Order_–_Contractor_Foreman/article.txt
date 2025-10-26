@@ -1,0 +1,102 @@
+Title: How do I add Markups to items in a Change Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-markups-to-items-in-a-change-order/
+Module: Main
+================================================================================
+
+How do I add Markups to items in a Change Order?
+< All Topics
+Main Change Orders How do I add Markups to items in a Change Order?
+
+How do I add Markups to items in a Change Order?
+< All Topics
+Main Change Orders How do I add Markups to items in a Change Order?
+
+How do I add Markups to items in a Change Order?
+< All Topics
+Main Change Orders How do I add Markups to items in a Change Order?
+
+How do I add Markups to items in a Change Order?
+
+How do I add Markups to items in a Change Order?
+
+Main Change Orders How do I add Markups to items in a Change Order?
+
+Main Change Orders How do I add Markups to items in a Change Order?
+
+How do I add Markups to items in a Change Order?
+
+How do I add Markups to items in a Change Order?
+
+How do I add Markups to items in a Change Order?
+
+In Contractor Foreman, adding markups to items in a Change Order can be done either automatically to multiple items at once or manually on an item-by-item basis, depending on your needs. This functionality helps to ensure that you can quickly add costs for additional work or materials by applying a markup percentage, which reflects profit, overhead or any other type of indirect cost on top of the base costs.
+
+To apply markups in bulk: When you’re in the Change Order, navigate to the “Add Item to Change Order” dropdown. From there, select the option labelled “Apply Automatic/Bulk
+Markup.” This feature allows you to apply a markup percentage to the types of items you want to adjust, such as materials, labour, or equipment.
+
+Simply input your desired percentage for each category, and once you’re finished, select an option from “Apply to all items where markup is not set (or is set to 0)”, “Apply to all items where markup is set and greater than 0%”, or “Apply to all items (with or without an existing markup)”, and click “Apply” to implement the changes. Make sure to save the record to ensure that the changes are reflected in the Change Order.
+
+To apply markup to individual items: After opening the Change Order, locate the specific line item that requires a markup adjustment, click the “eyeball” view icon next to that line item, and a pop-up will appear where you can input your markup in the “Markup” field. This allows you to fine-tune markups for individual line items based on specific costs or client agreements. By following this method, you can set up a markup by either a percentage or by setting a total amount.
+
+In Contractor Foreman, adding markups to items in a Change Order can be done either automatically to multiple items at once or manually on an item-by-item basis, depending on your needs. This functionality helps to ensure that you can quickly add costs for additional work or materials by applying a markup percentage, which reflects profit, overhead or any other type of indirect cost on top of the base costs.
+
+To apply markups in bulk: When you’re in the Change Order, navigate to the “Add Item to Change Order” dropdown. From there, select the option labelled “Apply Automatic/Bulk
+Markup.” This feature allows you to apply a markup percentage to the types of items you want to adjust, such as materials, labour, or equipment.
+
+Simply input your desired percentage for each category, and once you’re finished, select an option from “Apply to all items where markup is not set (or is set to 0)”, “Apply to all items where markup is set and greater than 0%”, or “Apply to all items (with or without an existing markup)”, and click “Apply” to implement the changes. Make sure to save the record to ensure that the changes are reflected in the Change Order.
+
+To apply markup to individual items: After opening the Change Order, locate the specific line item that requires a markup adjustment, click the “eyeball” view icon next to that line item, and a pop-up will appear where you can input your markup in the “Markup” field. This allows you to fine-tune markups for individual line items based on specific costs or client agreements. By following this method, you can set up a markup by either a percentage or by setting a total amount.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						50%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

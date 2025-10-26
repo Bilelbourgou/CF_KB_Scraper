@@ -1,0 +1,99 @@
+Title: How do I see all To-Do’s on the Calendar? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-see-all-to-dos-on-the-calendar/
+Module: Main
+================================================================================
+
+How do I see all To-Do’s on the Calendar?
+< All Topics
+Main To-Do's How do I see all To-Do's on the Calendar?
+
+How do I see all To-Do’s on the Calendar?
+< All Topics
+Main To-Do's How do I see all To-Do's on the Calendar?
+
+How do I see all To-Do’s on the Calendar?
+< All Topics
+Main To-Do's How do I see all To-Do's on the Calendar?
+
+How do I see all To-Do’s on the Calendar?
+
+How do I see all To-Do’s on the Calendar?
+
+Main To-Do's How do I see all To-Do's on the Calendar?
+
+Main To-Do's How do I see all To-Do's on the Calendar?
+
+How do I see all To-Do's on the Calendar?
+
+How do I see all To-Do's on the Calendar?
+
+How do I see all To-Do's on the Calendar?
+
+A calendar view of the To-Do List provides a visual timeline of tasks, making it easier to plan, track deadlines, and identify scheduling conflicts. It improves coordination, ensures timely task completion, and offers a clear overview of the project’s progress.
+
+To see the To-Do’s in the Calendar, go to the Calendar Module and select Display Options and choose To-Dos and all the To-Dos will display in the Calendar.
+
+Notice that the To-Do’s can be viewed by the title, in this example, “Go to the store and get Materials” on November 29th.
+
+If you double click on the To-Do’s, you will see a pop-up window, which will allow you to see more details about that To-Do’s list. Click on the “open in a new window” icon to also see the checklists within your To-Do’s list.
+
+A calendar view of the To-Do List provides a visual timeline of tasks, making it easier to plan, track deadlines, and identify scheduling conflicts. It improves coordination, ensures timely task completion, and offers a clear overview of the project’s progress.
+
+To see the To-Do’s in the Calendar, go to the Calendar Module and select Display Options and choose To-Dos and all the To-Dos will display in the Calendar.
+
+Notice that the To-Do’s can be viewed by the title, in this example, “Go to the store and get Materials” on November 29th.
+
+If you double click on the To-Do’s, you will see a pop-up window, which will allow you to see more details about that To-Do’s list. Click on the “open in a new window” icon to also see the checklists within your To-Do’s list.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

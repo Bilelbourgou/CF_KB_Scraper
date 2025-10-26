@@ -1,0 +1,218 @@
+Title: Basics of Company Settings – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basics-of-company-settings/
+Module: Main
+================================================================================
+
+Basics of Company Settings
+< All Topics
+Main Getting Started Basics of Company Settings
+
+Basics of Company Settings
+< All Topics
+Main Getting Started Basics of Company Settings
+
+Basics of Company Settings
+< All Topics
+Main Getting Started Basics of Company Settings
+
+Basics of Company Settings
+
+Basics of Company Settings
+
+Main Getting Started Basics of Company Settings
+
+Main Getting Started Basics of Company Settings
+
+Basics of Company Settings
+
+Basics of Company Settings
+
+Basics of Company Settings
+
+Purpose:
+
+To setup your company information and assign defaults and tweaks to get the most out of your account.
+
+Background:
+
+Use these setting to designate your Currency, Date and Number format. Add your local state and any other tax you need to account for here. You can have as many tax rates as you need.
+
+Points to Remember:
+
+To save your work, click the blue Submit button.
+
+All information added here helps the system run smoothly.
+
+Steps to Create a New Note:
+Navigate to Main Menu.
+Click on Company Settings.
+Enter the following information:
+Profile Tab:
+Company Details:
+Description:
+Slogan:
+License:
+Tax EIN #:
+Logo: Click on the Blue button Upload Logo to add your logo to documentation.
+Contact Information:
+Company Name:
+Street:
+City:
+State:
+Zip:
+Phone:
+Fax:
+Website:
+Default Tab:
+Remove Sample Data:
+General Settings:
+Currency Symbol:
+Date Format:
+Image Quality:
+Number Format:
+Phone Number Format: Use the phone number format that fits your country. If required format is not listed, select Custom Format.
+Time Cards: Select Yes or No.
+Retain Original Image:
+Use GPS Location for Time Card:
+Schedule: Block Out Weekends: Select Yes or No.
+Running Timecard Notification:
+Safety Meetings:
+Safety Topic Language:
+Safety Topic Categories:
+Show me all Topics:
+Project Selection Options:
+Do not show Projects with the Status of ˜Completed’ in the Project Drop-down for these Modules. Choose from the list.
+Schedule of Values: Automation
+When one of the items below matches the predefined status, automatically move it to the projects Schedule of Value.
+Estimate (Status = Approved):
+Work Orders (Complete):
+Change Orders (Billed & Unbilled/Approved)
+Terms:
+This will pre-select the chosen Term when creating a new record.
+Default: Select from drop-down.
+Calendar:
+Calendar Integration:
+
+To setup your company information and assign defaults and tweaks to get the most out of your account.
+
+Use these setting to designate your Currency, Date and Number format. Add your local state and any other tax you need to account for here. You can have as many tax rates as you need.
+
+Points to Remember:
+
+To save your work, click the blue Submit button.
+
+All information added here helps the system run smoothly.
+
+Steps to Create a New Note:
+
+Navigate to Main Menu.
+
+Click on Company Settings.
+
+Enter the following information:
+
+Company Details:
+
+Logo: Click on the Blue button Upload Logo to add your logo to documentation.
+
+Contact Information:
+
+Remove Sample Data:
+
+General Settings:
+
+Currency Symbol:
+
+Phone Number Format: Use the phone number format that fits your country. If required format is not listed, select Custom Format.
+
+Time Cards: Select Yes or No.
+
+Retain Original Image:
+
+Use GPS Location for Time Card:
+
+Schedule: Block Out Weekends: Select Yes or No.
+
+Running Timecard Notification:
+
+Safety Meetings:
+
+Safety Topic Language:
+
+Safety Topic Categories:
+
+Show me all Topics:
+
+Project Selection Options:
+
+Do not show Projects with the Status of ˜Completed’ in the Project Drop-down for these Modules. Choose from the list.
+
+Schedule of Values: Automation
+
+When one of the items below matches the predefined status, automatically move it to the projects Schedule of Value.
+
+Estimate (Status = Approved):
+
+Work Orders (Complete):
+
+Change Orders (Billed & Unbilled/Approved)
+
+This will pre-select the chosen Term when creating a new record.
+
+Default: Select from drop-down.
+
+Calendar Integration:
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,115 @@
+Title: How do I export the Estimate Items to a CSV file? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-export-the-estimate-items-to-a-csv-file/
+Module: Main
+================================================================================
+
+How do I export the Estimate Items to a CSV file?
+< All Topics
+Main Estimates How do I export the Estimate Items to a CSV file?
+
+How do I export the Estimate Items to a CSV file?
+< All Topics
+Main Estimates How do I export the Estimate Items to a CSV file?
+
+How do I export the Estimate Items to a CSV file?
+< All Topics
+Main Estimates How do I export the Estimate Items to a CSV file?
+
+How do I export the Estimate Items to a CSV file?
+
+How do I export the Estimate Items to a CSV file?
+
+Main Estimates How do I export the Estimate Items to a CSV file?
+
+Main Estimates How do I export the Estimate Items to a CSV file?
+
+How do I export the Estimate Items to a CSV file?
+
+How do I export the Estimate Items to a CSV file?
+
+How do I export the Estimate Items to a CSV file?
+
+To export the estimate items to a CSV file, first, go to the Main Menu and navigate to the Estimates Module, where you will find all the estimates you’ve created. In the Estimates module, find the specific estimate whose items you want to export into a CSV file. There are two methods to export the items from here:
+
+Method 1: Export from Estimate List
+
+In the list of estimates, locate the estimate you wish to export. Click the three dots to the right of the estimate.
+
+From the drop-down options, select “Export Items to CSV.” This will automatically generate and download a CSV file containing the estimate items.
+
+Method 2: Export from Inside the Estimate
+
+Click on the estimate’s name to open it. Once inside the estimate, click the three dots at the top-right corner of the estimate.
+
+From the drop-down menu, select “Export Items to CSV.” This will generate and download the CSV file for that estimate.
+
+After following either method, a CSV file containing the estimate’s line items will be generated and downloaded to your device. You can open this CSV file using spreadsheet software such as Microsoft Excel, Google Sheets, or any other CSV-compatible application.
+
+To export the estimate items to a CSV file, first, go to the Main Menu and navigate to the Estimates Module, where you will find all the estimates you’ve created. In the Estimates module, find the specific estimate whose items you want to export into a CSV file. There are two methods to export the items from here:
+
+Method 1: Export from Estimate List
+
+In the list of estimates, locate the estimate you wish to export. Click the three dots to the right of the estimate.
+
+From the drop-down options, select “Export Items to CSV.” This will automatically generate and download a CSV file containing the estimate items.
+
+Method 2: Export from Inside the Estimate
+
+Click on the estimate’s name to open it. Once inside the estimate, click the three dots at the top-right corner of the estimate.
+
+From the drop-down menu, select “Export Items to CSV.” This will generate and download the CSV file for that estimate.
+
+After following either method, a CSV file containing the estimate’s line items will be generated and downloaded to your device. You can open this CSV file using spreadsheet software such as Microsoft Excel, Google Sheets, or any other CSV-compatible application.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,92 @@
+Title: How do I add or modify the PDF templates for each of the Features? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-or-modify-the-pdf-templates-for-each-of-the-features/
+Module: Main
+================================================================================
+
+How do I add or modify the PDF templates for each of the Features?
+< All Topics
+Main Settings How do I add or modify the PDF templates for each of the Features?
+
+How do I add or modify the PDF templates for each of the Features?
+< All Topics
+Main Settings How do I add or modify the PDF templates for each of the Features?
+
+How do I add or modify the PDF templates for each of the Features?
+< All Topics
+Main Settings How do I add or modify the PDF templates for each of the Features?
+
+How do I add or modify the PDF templates for each of the Features?
+
+How do I add or modify the PDF templates for each of the Features?
+
+Main Settings How do I add or modify the PDF templates for each of the Features?
+
+Main Settings How do I add or modify the PDF templates for each of the Features?
+
+How do I add or modify the PDF templates for each of the Features?
+
+How do I add or modify the PDF templates for each of the Features?
+
+How do I add or modify the PDF templates for each of the Features?
+
+To add or modify the PDF template for any module, go to the Menu and select Settings. Once here, scroll down to Templates section in Settings.
+
+On the top right, click on the drop down and choose which module you want to edit the template for. Once selected, select a template that you wish to modify and make a copy. Once you make a copy, select the copied version and start making changes. Since you are making a copy, you are able to revert back changes if there are any mistakes done during the edits.
+
+To add or modify the PDF template for any module, go to the Menu and select Settings. Once here, scroll down to Templates section in Settings.
+
+On the top right, click on the drop down and choose which module you want to edit the template for. Once selected, select a template that you wish to modify and make a copy. Once you make a copy, select the copied version and start making changes. Since you are making a copy, you are able to revert back changes if there are any mistakes done during the edits.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						100%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

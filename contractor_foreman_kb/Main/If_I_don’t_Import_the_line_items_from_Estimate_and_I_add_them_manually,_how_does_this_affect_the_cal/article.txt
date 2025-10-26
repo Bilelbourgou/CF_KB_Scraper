@@ -1,0 +1,93 @@
+Title: If I don’t Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/if-i-dont-import-the-line-items-from-estimate-and-i-add-them-manually-how-does-this-affect-the-calculations-in-the-financial-tab-of-the-project/
+Module: Main
+================================================================================
+
+If I don’t Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+< All Topics
+Main Schedule of Values If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+If I don’t Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+< All Topics
+Main Schedule of Values If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+If I don’t Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+< All Topics
+Main Schedule of Values If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+If I don’t Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+If I don’t Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+Main Schedule of Values If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+Main Schedule of Values If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+Schedule of Values
+
+Schedule of Values
+
+Schedule of Values
+
+If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+If I don't Import the line items from Estimate and I add them manually, how does this affect the calculations in the Financial tab of the Project?
+
+Adding items manually to the Schedule of Values (SOV) will not affect the Financials of the Project negatively in any way. One important note you must remember though is that the Schedule of Values amount and Estimate amount must match exactly or this could throw your financial numbers off.
+
+Adding items manually to the Schedule of Values (SOV) will not affect the Financials of the Project negatively in any way. One important note you must remember though is that the Schedule of Values amount and Estimate amount must match exactly or this could throw your financial numbers off.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

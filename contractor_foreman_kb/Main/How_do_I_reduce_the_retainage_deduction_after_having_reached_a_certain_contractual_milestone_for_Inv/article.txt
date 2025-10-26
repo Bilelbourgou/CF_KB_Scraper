@@ -1,0 +1,104 @@
+Title: How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-reduce-the-retainage-deduction-after-having-reached-a-certain-contractual-milestone-for-invoicing/
+Module: Main
+================================================================================
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+< All Topics
+Main Invoicing How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+< All Topics
+Main Invoicing How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+< All Topics
+Main Invoicing How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+Main Invoicing How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+Main Invoicing How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+How do I reduce the retainage deduction after having reached a certain contractual milestone for Invoicing?
+
+In Contractor Foreman, you can easily manage retainage deductions as your project progresses and hits key milestones.
+
+From the Main Menu, go to the Projects module and select the project for which you want to set or adjust the retainage rate. Once I nside the project, click on the Details tab from the left panel. There you will find a section called Additional Details. If the section is collapsed, click on View All in the top right of that section to expand it.
+
+In this expanded section, you’ll find an option to set up or modify the retainage rate for your invoices. Input the desired retainage percentage that will be withheld on future invoices.
+
+If you’ve reached a contractual milestone and need to reduce the retainage rate, simply modify the rate in the Additional Details section by following the same steps outlined above.
+
+The updated retainage rate will only apply to future invoices. The retainage already withheld for previous invoices will remain unchanged.
+
+In Contractor Foreman, you can easily manage retainage deductions as your project progresses and hits key milestones.
+
+From the Main Menu, go to the Projects module and select the project for which you want to set or adjust the retainage rate. Once I nside the project, click on the Details tab from the left panel. There you will find a section called Additional Details. If the section is collapsed, click on View All in the top right of that section to expand it.
+
+In this expanded section, you’ll find an option to set up or modify the retainage rate for your invoices. Input the desired retainage percentage that will be withheld on future invoices.
+
+If you’ve reached a contractual milestone and need to reduce the retainage rate, simply modify the rate in the Additional Details section by following the same steps outlined above.
+
+The updated retainage rate will only apply to future invoices. The retainage already withheld for previous invoices will remain unchanged.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.4 out of 5 stars
+			6 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						17%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						17%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,319 @@
+Title: How do I edit Templates for Invoices? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-edit-templates-for-invoices/?seq_no=2
+Module: Main
+================================================================================
+
+How do I edit Templates for Invoices?
+< All Topics
+Main Invoicing How do I edit Templates for Invoices?
+
+How do I edit Templates for Invoices?
+< All Topics
+Main Invoicing How do I edit Templates for Invoices?
+
+How do I edit Templates for Invoices?
+< All Topics
+Main Invoicing How do I edit Templates for Invoices?
+
+How do I edit Templates for Invoices?
+
+How do I edit Templates for Invoices?
+
+Main Invoicing How do I edit Templates for Invoices?
+
+Main Invoicing How do I edit Templates for Invoices?
+
+How do I edit Templates for Invoices?
+
+How do I edit Templates for Invoices?
+
+How do I edit Templates for Invoices?
+
+How to Edit Invoice Templates and Consolidate Change Orders on Invoices
+Purpose
+
+To learn how to edit Invoice Templates and display a single line item per Change Order instead of showing all itemized Change Order details on invoices.
+
+Editing Invoice Templates
+
+Go to the Main Menu and select Settings.
+
+Scroll down to the Templates section.
+
+In the top-right corner, use the dropdown menu to select the Invoices module.
+
+Choose the template you want to edit.
+
+Recommendation: It is best to clone an existing template before making changes. This allows you to preserve the original default templates.
+
+To clone a template, click on the Clone icon and rename the new copy.
+
+You can:
+
+Choose which information to display in your invoices.
+
+Reorder fields.
+
+Add custom text.
+
+Adjust the layout to match your company’s preferences.
+
+Once finished:
+
+Update the template name.
+
+(Optional) Set it as your default template.
+
+Showing a Single Line Item per Change Order in Invoices
+
+By default, when adding Change Orders to an invoice, Contractor Foreman includes every line item from the Change Order.
+However, some users prefer to display one single summarized line for each Change Order instead.
+
+To consolidate Change Orders into one line per CO:
+
+Go to Settings → Change Orders.
+
+
+
+
+Under General Settings, click Edit (top-right corner).
+
+Locate and turn on the “Consolidate on Invoice” option.
+
+Once enabled, all future invoices will display a single line item per Change Order instead of showing all itemized entries.
+
+Creating an Invoice for Change Orders Using a Custom Template
+
+Navigate to the Invoices module.
+
+Click Add New Invoice.
+
+To include Change Orders:
+
+Use the Import from Schedule of Values option.
+
+Select the specific Change Order items you wish to bill for.
+
+After selecting, click Submit to Client.
+
+In the pop-up window, select your custom template (created in the first part of this article).
+
+Since “Consolidate on Invoice” is enabled, your invoice will now show one summarized line per Change Order instead of all individual items.
+
+Summary
+
+ 
+
+Use Settings → Templates to edit or clone Invoice Templates.
+
+Turn on “Consolidate on Invoice” in Change Order Settings to group Change Orders into one line per invoice.
+
+Always Save your changes and select your preferred custom template when submitting invoices to clients.
+
+How to Edit Invoice Templates and Consolidate Change Orders on Invoices
+
+To learn how to edit Invoice Templates and display a single line item per Change Order instead of showing all itemized Change Order details on invoices.
+
+Editing Invoice Templates
+
+Go to the Main Menu and select Settings.
+
+Go to the Main Menu and select Settings.
+
+Scroll down to the Templates section.
+
+Scroll down to the Templates section.
+
+In the top-right corner, use the dropdown menu to select the Invoices module.
+
+In the top-right corner, use the dropdown menu to select the Invoices module.
+
+Choose the template you want to edit.
+
+Recommendation: It is best to clone an existing template before making changes. This allows you to preserve the original default templates.
+
+To clone a template, click on the Clone icon and rename the new copy.
+
+Choose the template you want to edit.
+
+Recommendation: It is best to clone an existing template before making changes. This allows you to preserve the original default templates.
+
+To clone a template, click on the Clone icon and rename the new copy.
+
+You can:
+
+Choose which information to display in your invoices.
+
+Reorder fields.
+
+Add custom text.
+
+Adjust the layout to match your company’s preferences.
+
+Choose which information to display in your invoices.
+
+Choose which information to display in your invoices.
+
+Add custom text.
+
+Add custom text.
+
+Adjust the layout to match your company’s preferences.
+
+Adjust the layout to match your company’s preferences.
+
+Once finished:
+
+Update the template name.
+
+(Optional) Set it as your default template.
+
+Update the template name.
+
+Update the template name.
+
+(Optional) Set it as your default template.
+
+(Optional) Set it as your default template.
+
+Showing a Single Line Item per Change Order in Invoices
+
+By default, when adding Change Orders to an invoice, Contractor Foreman includes every line item from the Change Order.
+However, some users prefer to display one single summarized line for each Change Order instead.
+
+To consolidate Change Orders into one line per CO:
+
+Go to Settings → Change Orders.
+
+Go to Settings → Change Orders.
+
+Under General Settings, click Edit (top-right corner).
+
+Under General Settings, click Edit (top-right corner).
+
+Locate and turn on the “Consolidate on Invoice” option.
+
+Locate and turn on the “Consolidate on Invoice” option.
+
+Once enabled, all future invoices will display a single line item per Change Order instead of showing all itemized entries.
+
+Creating an Invoice for Change Orders Using a Custom Template
+
+Navigate to the Invoices module.
+
+Navigate to the Invoices module.
+
+Click Add New Invoice.
+
+Click Add New Invoice.
+
+To include Change Orders:
+
+Use the Import from Schedule of Values option.
+
+Select the specific Change Order items you wish to bill for.
+
+To include Change Orders:
+
+Use the Import from Schedule of Values option.
+
+Use the Import from Schedule of Values option.
+
+Select the specific Change Order items you wish to bill for.
+
+Select the specific Change Order items you wish to bill for.
+
+After selecting, click Submit to Client.
+
+After selecting, click Submit to Client.
+
+In the pop-up window, select your custom template (created in the first part of this article).
+
+In the pop-up window, select your custom template (created in the first part of this article).
+
+Since “Consolidate on Invoice” is enabled, your invoice will now show one summarized line per Change Order instead of all individual items.
+
+Since “Consolidate on Invoice” is enabled, your invoice will now show one summarized line per Change Order instead of all individual items.
+
+Use Settings → Templates to edit or clone Invoice Templates.
+
+Use Settings → Templates to edit or clone Invoice Templates.
+
+Turn on “Consolidate on Invoice” in Change Order Settings to group Change Orders into one line per invoice.
+
+Turn on “Consolidate on Invoice” in Change Order Settings to group Change Orders into one line per invoice.
+
+Always Save your changes and select your preferred custom template when submitting invoices to clients.
+
+Always Save your changes and select your preferred custom template when submitting invoices to clients.
+
+Was this article helpful?
+    
+Tags:
+1 line item CO
+Change Orders
+COs
+Invoices
+one line item change order
+Templates
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+1 line item CO
+Change Orders
+COs
+Invoices
+one line item change order
+Templates
+
+one line item change order
+

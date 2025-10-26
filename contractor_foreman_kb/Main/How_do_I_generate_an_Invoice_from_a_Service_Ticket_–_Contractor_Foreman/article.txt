@@ -1,0 +1,100 @@
+Title: How do I generate an Invoice from a Service Ticket? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-an-invoice-from-a-service-ticket/
+Module: Main
+================================================================================
+
+How do I generate an Invoice from a Service Ticket?
+< All Topics
+Main Invoicing How do I generate an Invoice from a Service Ticket?
+
+How do I generate an Invoice from a Service Ticket?
+< All Topics
+Main Invoicing How do I generate an Invoice from a Service Ticket?
+
+How do I generate an Invoice from a Service Ticket?
+< All Topics
+Main Invoicing How do I generate an Invoice from a Service Ticket?
+
+How do I generate an Invoice from a Service Ticket?
+
+How do I generate an Invoice from a Service Ticket?
+
+Main Invoicing How do I generate an Invoice from a Service Ticket?
+
+Main Invoicing How do I generate an Invoice from a Service Ticket?
+
+How do I generate an Invoice from a Service Ticket?
+
+How do I generate an Invoice from a Service Ticket?
+
+How do I generate an Invoice from a Service Ticket?
+
+To generate an invoice from a Service Ticket in Contractor Foreman, go to the Main Menu and select Service Tickets from the modules. Find and open the Service Ticket for which you want to create an invoice.
+
+In the open Service Ticket, click on the three dots in the top right corner. From the dropdown, select Create/Modify Invoice.
+
+This will generate an invoice, automatically importing the items listed in the Service Tab of the Service Ticket into the invoice. You can further modify the invoice by adding, editing, or removing items as needed.
+
+Once the invoice is finalized, you can send it to the client for payment. After the client has received the invoice, you can post payments when they are made to track the progress of the payment.
+
+To generate an invoice from a Service Ticket in Contractor Foreman, go to the Main Menu and select Service Tickets from the modules. Find and open the Service Ticket for which you want to create an invoice.
+
+In the open Service Ticket, click on the three dots in the top right corner. From the dropdown, select Create/Modify Invoice.
+
+This will generate an invoice, automatically importing the items listed in the Service Tab of the Service Ticket into the invoice. You can further modify the invoice by adding, editing, or removing items as needed.
+
+Once the invoice is finalized, you can send it to the client for payment. After the client has received the invoice, you can post payments when they are made to track the progress of the payment.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

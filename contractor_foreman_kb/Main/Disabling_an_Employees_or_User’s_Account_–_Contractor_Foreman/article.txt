@@ -1,0 +1,116 @@
+Title: Disabling an Employees or User’s Account – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/disabling-a-employees-or-users-account/?seq_no=2
+Module: Main
+================================================================================
+
+Disabling an Employees or User’s Account
+< All Topics
+Main Getting Started Disabling an Employees or User's Account
+
+Disabling an Employees or User’s Account
+< All Topics
+Main Getting Started Disabling an Employees or User's Account
+
+Disabling an Employees or User’s Account
+< All Topics
+Main Getting Started Disabling an Employees or User's Account
+
+Disabling an Employees or User’s Account
+
+Disabling an Employees or User’s Account
+
+Main Getting Started Disabling an Employees or User's Account
+
+Main Getting Started Disabling an Employees or User's Account
+
+Disabling an Employees or User's Account
+
+Disabling an Employees or User's Account
+
+Disabling an Employees or User's Account
+
+To disable a user’s account in Contractor Foreman, follow these steps to ensure the user no longer has login access while maintaining the integrity of any documents they created or modified.
+
+Start by navigating to the Main Menu and selecting the Directory. This section contains all user profiles, including employees and subcontractors, in your system. Once in the Directory, filter the list to find the user you wish to disable by using the drop-down filter located to the right above the contacts list. Set the filter to show only Users. This will refine the list and display only users with login access to the system.
+
+After filtering, locate and click on the name of the user you wish to disable. This will open the profile for that specific user.
+
+Even though the user’s account will be disabled, any documents the user created or modified—such as estimates, invoices, or reports—will still remain within the system. This ensures continuity and preserves the project history. The user’s account is simply locked from future login access.
+
+To disable a user’s account in Contractor Foreman, follow these steps to ensure the user no longer has login access while maintaining the integrity of any documents they created or modified.
+
+To disable a user’s account in Contractor Foreman, follow these steps to ensure the user no longer has login access while maintaining the integrity of any documents they created or modified.
+
+Was this article helpful?
+    
+Tags:
+archive employee
+delete user account
+Delte employee
+inactivate
+turn account off
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.2 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						33%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						33%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						33%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+archive employee
+delete user account
+Delte employee
+inactivate
+turn account off
+
+archive employee
+
+delete user account
+
+turn account off
+

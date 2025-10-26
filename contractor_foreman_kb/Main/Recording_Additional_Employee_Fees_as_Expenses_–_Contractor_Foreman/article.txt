@@ -1,0 +1,284 @@
+Title: Recording Additional Employee Fees as Expenses – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/recording-additional-employee-fees-as-expenses/
+Module: Main
+================================================================================
+
+Recording Additional Employee Fees as Expenses
+< All Topics
+Main Expenses Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+< All Topics
+Main Expenses Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+< All Topics
+Main Expenses Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+
+Main Expenses Recording Additional Employee Fees as Expenses
+
+Main Expenses Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+
+Purpose:
+To explain how to record additional amounts paid to employees (e.g., travel expenses, mileage, per diem) in Contractor Foreman without creating a Change Order or affecting the contract value.
+
+Background:
+Occasionally, companies need to reimburse employees or pay additional fees for specific reasons that are not part of their regular payroll (e.g., travel, lodging, meals during a project). In Contractor Foreman, these costs can be recorded as Expenses assigned to the employee.
+This method ensures the cost appears in expense reports and job costing but does not show on the employee’s profile or alter the contract total. These expenses typically fall under Overhead & Profit (OH&P) and are not explicitly listed in the estimate unless marked as billable.
+
+Key Points to Remember:
+
+No Change Order is needed for these costs.
+Contract totals remain unchanged.
+Expenses will appear in the Expenses Report for accurate job cost tracking.
+The employee’s profile will not display the expense.
+Use the Billable toggle only if the cost will be invoiced to the client.
+Payments to employees are handled through payroll or accounts payable outside of Contractor Foreman.
+
+Steps to Add an Employee Expense:
+
+Accessing Expenses:
+Navigate to:
+Main Menu → Expenses → New Expense
+
+2.        Select + Expense
+
+Entering Expense Details:
+Select the Project
+Enter the Total amount
+Select the Vendor
+Add an Expense Name
+In Bank Account, select the Employee.
+
+Under Category/Account choose the Employee Name or add it by entering the name and pressing enter.
+
+Billable and Attachments:
+Toggle Billable on or off depending on whether the cost will be passed to the client.
+Upload receipts or proof of expense in the Attachments section.
+
+Saving the Expense:
+Click Save (or Create Expense) to finalize the entry.
+
+Additional Notes:
+
+Payments must be processed separately through payroll or accounts payable, then marked as Paid in Contractor Foreman for reconciliation.
+Refer to the knowledge base article “Managing Job Cost Reports” for information on tracking these expenses.
+Always attach receipts to maintain an accurate audit trail.
+
+Steps to Run an Expense Report by Employee:
+
+Navigate to Menu → Reports.
+
+Under Finances Reports, click View next to Expenses.
+
+In the report filters:
+Date Range – set the range you want to review.
+Toggle Show All Items on or off as needed.
+Select the Employee Name.
+(Optional) Filter by Created By, Project, Cost Codes, Status.
+Choose Group By: Project, Customer, Employee, Vendor, Cost Code, or None.
+Select output Format: PDF or Excel.
+
+Click Generate Report.
+The system will produce the report in your chosen format.
+
+–            PDF:
+
+–            Excel:
+
+Tip: Ensure you have at least one expense logged under the project and employee before running the report to see results.
+
+Additional Notes:
+
+Payments must be processed separately through payroll or accounts payable, then marked as Paid in Contractor Foreman for reconciliation.
+Refer to the knowledge base article “Managing Job Cost Reports” for information on tracking these expenses.
+Always attach receipts to maintain an accurate audit trail.
+
+Recording Additional Employee Fees as Expenses
+
+Recording Additional Employee Fees as Expenses
+
+Purpose:
+To explain how to record additional amounts paid to employees (e.g., travel expenses, mileage, per diem) in Contractor Foreman without creating a Change Order or affecting the contract value.
+
+Background:
+Occasionally, companies need to reimburse employees or pay additional fees for specific reasons that are not part of their regular payroll (e.g., travel, lodging, meals during a project). In Contractor Foreman, these costs can be recorded as Expenses assigned to the employee.
+This method ensures the cost appears in expense reports and job costing but does not show on the employee’s profile or alter the contract total. These expenses typically fall under Overhead & Profit (OH&P) and are not explicitly listed in the estimate unless marked as billable.
+
+Key Points to Remember:
+
+No Change Order is needed for these costs.
+
+Contract totals remain unchanged.
+
+Expenses will appear in the Expenses Report for accurate job cost tracking.
+
+The employee’s profile will not display the expense.
+
+Use the Billable toggle only if the cost will be invoiced to the client.
+
+Payments to employees are handled through payroll or accounts payable outside of Contractor Foreman.
+
+Steps to Add an Employee Expense:
+
+Accessing Expenses:
+Navigate to:
+Main Menu → Expenses → New Expense
+
+Navigate to:
+Main Menu → Expenses → New Expense
+
+2.        Select + Expense
+
+Entering Expense Details:
+Select the Project
+Enter the Total amount
+Select the Vendor
+Add an Expense Name
+In Bank Account, select the Employee.
+
+Select the Project
+
+Enter the Total amount
+
+Select the Vendor
+
+Add an Expense Name
+
+In Bank Account, select the Employee.
+
+Under Category/Account choose the Employee Name or add it by entering the name and pressing enter.
+
+Under Category/Account choose the Employee Name or add it by entering the name and pressing enter.
+
+Billable and Attachments:
+Toggle Billable on or off depending on whether the cost will be passed to the client.
+Upload receipts or proof of expense in the Attachments section.
+
+Toggle Billable on or off depending on whether the cost will be passed to the client.
+
+Upload receipts or proof of expense in the Attachments section.
+
+Saving the Expense:
+Click Save (or Create Expense) to finalize the entry.
+
+Click Save (or Create Expense) to finalize the entry.
+
+Additional Notes:
+
+Payments must be processed separately through payroll or accounts payable, then marked as Paid in Contractor Foreman for reconciliation.
+
+Refer to the knowledge base article “Managing Job Cost Reports” for information on tracking these expenses.
+
+Always attach receipts to maintain an accurate audit trail.
+
+Steps to Run an Expense Report by Employee:
+
+Steps to Run an Expense Report by Employee:
+
+Navigate to Menu → Reports.
+
+Under Finances Reports, click View next to Expenses.
+
+In the report filters:
+Date Range – set the range you want to review.
+Toggle Show All Items on or off as needed.
+Select the Employee Name.
+(Optional) Filter by Created By, Project, Cost Codes, Status.
+Choose Group By: Project, Customer, Employee, Vendor, Cost Code, or None.
+Select output Format: PDF or Excel.
+
+Date Range – set the range you want to review.
+
+Toggle Show All Items on or off as needed.
+
+Select the Employee Name.
+
+(Optional) Filter by Created By, Project, Cost Codes, Status.
+
+Choose Group By: Project, Customer, Employee, Vendor, Cost Code, or None.
+
+Select output Format: PDF or Excel.
+
+Click Generate Report.
+
+The system will produce the report in your chosen format.
+
+–            PDF:
+
+–            Excel:
+
+Tip: Ensure you have at least one expense logged under the project and employee before running the report to see results.
+
+Additional Notes:
+
+Payments must be processed separately through payroll or accounts payable, then marked as Paid in Contractor Foreman for reconciliation.
+
+Refer to the knowledge base article “Managing Job Cost Reports” for information on tracking these expenses.
+
+Always attach receipts to maintain an accurate audit trail.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

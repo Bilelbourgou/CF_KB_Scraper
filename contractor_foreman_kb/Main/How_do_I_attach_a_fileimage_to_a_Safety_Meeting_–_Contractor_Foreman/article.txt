@@ -1,0 +1,197 @@
+Title: How do I attach a file/image to a Safety Meeting? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-attach-a-file-image-to-a-safety-meeting/
+Module: Main
+================================================================================
+
+How do I attach a file/image to a Safety Meeting?
+< All Topics
+Main Safety Meetings How do I attach a file/image to a Safety Meeting?
+
+How do I attach a file/image to a Safety Meeting?
+< All Topics
+Main Safety Meetings How do I attach a file/image to a Safety Meeting?
+
+How do I attach a file/image to a Safety Meeting?
+< All Topics
+Main Safety Meetings How do I attach a file/image to a Safety Meeting?
+
+How do I attach a file/image to a Safety Meeting?
+
+How do I attach a file/image to a Safety Meeting?
+
+Main Safety Meetings How do I attach a file/image to a Safety Meeting?
+
+Main Safety Meetings How do I attach a file/image to a Safety Meeting?
+
+How do I attach a file/image to a Safety Meeting?
+
+How do I attach a file/image to a Safety Meeting?
+
+How do I attach a file/image to a Safety Meeting?
+
+How to Attach a File or Image to a Safety Meeting
+
+Purpose
+
+Attaching files or images to a Safety Meeting record allows you to document real-time jobsite safety, enhance accountability, and provide visual proof of compliance. Whether it’s a sign-in sheet, photos of PPE usage, or site-specific hazards—attaching files ensures your safety documentation is clear, complete, and easily accessible for audits or internal tracking.
+
+When You Might Want to Attach Files or Photos
+
+A picture of the sign-in sheet from the meeting
+A photo of all attendees gathered during the talk
+Images of the hazard or equipment being discussed
+A PDF handout used during the meeting
+Reference materials, checklists, or even site maps
+
+Attachments can help demonstrate that a meeting took place, what was discussed, and what conditions were present—all useful for OSHA audits or internal investigations.
+
+Steps to Attach a File or Image to a Safety Meeting
+
+Navigate to the Main Menu
+
+Select Safety Meetings from the list
+
+From the list view, find the meeting you want to update
+You can use the search bar or filters to quickly find it
+
+Click on the meeting title to open it
+Once inside the meeting record, click the Files button on the left side of the page
+
+Click the Add Attachment button
+
+Click on the “Add an Attachment” button
+A window will pop up allowing you to upload files or images from your device
+On a mobile device or tablet, this may also open your camera directly, so you can snap and attach live photos instantly
+
+Choose the file(s) or photo(s) you’d like to add
+Once selected, the file(s) will appear in the list under the Safety Meeting record
+Click “Submit” at the bottom to save your changes
+
+Additional Notes
+
+You can attach multiple files if needed
+Most common formats are supported (.JPG, .PNG, .PDF, .DOC, etc.)
+Attached files stay stored with the meeting record and are visible to anyone with access to the meeting
+If you need to remove or replace an attachment, just use the trash/delete icon next to it before submitting your updates
+
+Why It Matters
+
+Keeping proper documentation isn’t just about checking boxes—it protects your company, improves jobsite communication, and reinforces a culture of safety. Adding images or documents makes your records stronger and more defensible if compliance questions ever arise.
+
+How to Attach a File or Image to a Safety Meeting
+
+How to Attach a File or Image to a Safety Meeting
+
+Attaching files or images to a Safety Meeting record allows you to document real-time jobsite safety, enhance accountability, and provide visual proof of compliance. Whether it’s a sign-in sheet, photos of PPE usage, or site-specific hazards—attaching files ensures your safety documentation is clear, complete, and easily accessible for audits or internal tracking.
+
+When You Might Want to Attach Files or Photos
+
+A picture of the sign-in sheet from the meeting
+
+A photo of all attendees gathered during the talk
+
+Images of the hazard or equipment being discussed
+
+A PDF handout used during the meeting
+
+Reference materials, checklists, or even site maps
+
+Attachments can help demonstrate that a meeting took place, what was discussed, and what conditions were present—all useful for OSHA audits or internal investigations.
+
+Steps to Attach a File or Image to a Safety Meeting
+
+Navigate to the Main Menu
+
+Select Safety Meetings from the list
+
+From the list view, find the meeting you want to update
+You can use the search bar or filters to quickly find it
+
+You can use the search bar or filters to quickly find it
+
+Click on the meeting title to open it
+
+Click on the meeting title to open it
+
+Once inside the meeting record, click the Files button on the left side of the page
+
+Click the Add Attachment button
+
+Click on the “Add an Attachment” button
+A window will pop up allowing you to upload files or images from your device
+On a mobile device or tablet, this may also open your camera directly, so you can snap and attach live photos instantly
+
+A window will pop up allowing you to upload files or images from your device
+
+On a mobile device or tablet, this may also open your camera directly, so you can snap and attach live photos instantly
+
+Choose the file(s) or photo(s) you’d like to add
+
+Once selected, the file(s) will appear in the list under the Safety Meeting record
+
+Click “Submit” at the bottom to save your changes
+
+Additional Notes
+
+You can attach multiple files if needed
+
+Most common formats are supported (.JPG, .PNG, .PDF, .DOC, etc.)
+
+Attached files stay stored with the meeting record and are visible to anyone with access to the meeting
+
+If you need to remove or replace an attachment, just use the trash/delete icon next to it before submitting your updates
+
+Keeping proper documentation isn’t just about checking boxes—it protects your company, improves jobsite communication, and reinforces a culture of safety. Adding images or documents makes your records stronger and more defensible if compliance questions ever arise.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

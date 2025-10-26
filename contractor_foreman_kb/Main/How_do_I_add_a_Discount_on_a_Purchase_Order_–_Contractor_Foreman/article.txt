@@ -1,0 +1,99 @@
+Title: How do I add a Discount on a Purchase Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-a-discount-on-a-purchase-order/
+Module: Main
+================================================================================
+
+How do I add a Discount on a Purchase Order?
+< All Topics
+Main Purchase Orders How do I add a Discount on a Purchase Order?
+
+How do I add a Discount on a Purchase Order?
+< All Topics
+Main Purchase Orders How do I add a Discount on a Purchase Order?
+
+How do I add a Discount on a Purchase Order?
+< All Topics
+Main Purchase Orders How do I add a Discount on a Purchase Order?
+
+How do I add a Discount on a Purchase Order?
+
+How do I add a Discount on a Purchase Order?
+
+Main Purchase Orders How do I add a Discount on a Purchase Order?
+
+Main Purchase Orders How do I add a Discount on a Purchase Order?
+
+How do I add a Discount on a Purchase Order?
+
+How do I add a Discount on a Purchase Order?
+
+How do I add a Discount on a Purchase Order?
+
+To add a Discount on a Purchase Order, go to the Menu and then select Purchase Orders.
+
+Then, select the PO you would like to edit to make the change.
+
+On the left side of the screen, select the Items tab.
+
+Choose the Add Item to Purchase Order drop down and then select Add Discount to add a discount.
+
+To add a Discount on a Purchase Order, go to the Menu and then select Purchase Orders.
+
+Then, select the PO you would like to edit to make the change.
+
+On the left side of the screen, select the Items tab.
+
+Choose the Add Item to Purchase Order drop down and then select Add Discount to add a discount.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,99 @@
+Title: What is the benefit of cross referencing incident / accident logs to Daily Logs? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-benefit-of-cross-referencing-incident-accident-logs-to-daily-logs/
+Module: Main
+================================================================================
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+< All Topics
+Main Daily Logs What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+< All Topics
+Main Daily Logs What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+< All Topics
+Main Daily Logs What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+Main Daily Logs What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+Main Daily Logs What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+What is the benefit of cross referencing incident / accident logs to Daily Logs?
+
+Cross-referencing incident or accident logs with daily logs provides a comprehensive view of site conditions and activities surrounding the event. This correlation helps identify contributing factors, such as weather, personnel on-site, or equipment used, allowing for more accurate root cause analysis. It also strengthens documentation for liability, insurance claims, and future preventive measures, enhancing safety protocols and accountability on the jobsite.
+
+When you create an incident in the Incidents Module, this incident or accident is visible in the details section of the Daily Log.
+
+See below, the incident #106 was created for our Construction Project. The moment we save it, it will now be part of the Daily log because it matches the project and date. Even the picture attached now will be shown in our daily log.  
+
+The Daily log contains and shows all the information related to our jobsite and it is the reason our daily log communicates with other field tools.
+
+Cross-referencing incident or accident logs with daily logs provides a comprehensive view of site conditions and activities surrounding the event. This correlation helps identify contributing factors, such as weather, personnel on-site, or equipment used, allowing for more accurate root cause analysis. It also strengthens documentation for liability, insurance claims, and future preventive measures, enhancing safety protocols and accountability on the jobsite.
+
+When you create an incident in the Incidents Module, this incident or accident is visible in the details section of the Daily Log.
+
+See below, the incident #106 was created for our Construction Project. The moment we save it, it will now be part of the Daily log because it matches the project and date. Even the picture attached now will be shown in our daily log.
+
+The Daily log contains and shows all the information related to our jobsite and it is the reason our daily log communicates with other field tools.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

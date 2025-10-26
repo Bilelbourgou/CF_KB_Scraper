@@ -1,0 +1,122 @@
+Title: Modifying / Editing and Saving Records – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/modifying-editing-and-saving-records/
+Module: Main
+================================================================================
+
+Modifying / Editing and Saving Records
+< All Topics
+Main Getting Started Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+< All Topics
+Main Getting Started Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+< All Topics
+Main Getting Started Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+
+Main Getting Started Modifying / Editing and Saving Records
+
+Main Getting Started Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+
+Modifying / Editing and Saving Records
+
+In Contractor Foreman, there are typically two ways to save a record.
+
+Click the Submit button at bottom of Screen
+Click the Blue Check Box (or Save button) in Upper right.
+
+To Edit a Record, click the Green Pencil icon in the upper right hand corner of screens.
+
+To edit a line item record in a screen such as Invoice or Estimates, first click the Green Pencil Icon in upper right hand corner of the screen. Then go to the line item that needs to be edited and click the Green Pencil Icon for that line items. Make your changes and click confirm at bottom of screen.
+
+As with any software be sure to save early and save often!
+
+Modifying / Editing and Saving Records
+
+In Contractor Foreman, there are typically two ways to save a record.
+
+Click the Submit button at bottom of Screen
+
+Click the Blue Check Box (or Save button) in Upper right.
+
+To Edit a Record, click the Green Pencil icon in the upper right hand corner of screens.
+
+To edit a line item record in a screen such as Invoice or Estimates, first click the Green Pencil Icon in upper right hand corner of the screen. Then go to the line item that needs to be edited and click the Green Pencil Icon for that line items. Make your changes and click confirm at bottom of screen.
+
+As with any software be sure to save early and save often!
+
+Was this article helpful?
+    
+Tags:
+Edit
+Edit Record
+Modify
+Save
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Edit
+Edit Record
+Modify
+Save
+

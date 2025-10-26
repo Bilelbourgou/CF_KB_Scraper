@@ -1,0 +1,196 @@
+Title: How do I create the default folders for a specific Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-create-the-default-folders-for-a-specific-project/
+Module: Main
+================================================================================
+
+How do I create the default folders for a specific Project?
+< All Topics
+Main Files and Photos How do I create the default folders for a specific Project?
+
+How do I create the default folders for a specific Project?
+< All Topics
+Main Files and Photos How do I create the default folders for a specific Project?
+
+How do I create the default folders for a specific Project?
+< All Topics
+Main Files and Photos How do I create the default folders for a specific Project?
+
+How do I create the default folders for a specific Project?
+
+How do I create the default folders for a specific Project?
+
+Main Files and Photos How do I create the default folders for a specific Project?
+
+Main Files and Photos How do I create the default folders for a specific Project?
+
+Files and Photos
+
+Files and Photos
+
+Files and Photos
+
+How do I create the default folders for a specific Project?
+
+How do I create the default folders for a specific Project?
+
+How do I create the default folders for a specific Project?
+
+How do I create and manage default folders for a specific Project?
+
+Default Folder Creation
+
+Default folders are automatically created for the project when files are added in their respective modules. These folders help organize documents, drawings, and photos without requiring manual setup.
+
+Adding a New Folder in Project Module
+
+If you need to create your own folder, go to:
+Main Menu → Files and Photos
+
+Click Add New Folder in the top-right corner.
+
+Enter the folder name.
+
+
+
+
+
+Save to add it under your project’s folder list.
+
+Uploading Photos into a Folder
+
+To upload files or photos into a folder:
+
+Go to Main Menu → Files and Photos.
+
+Select the folder where you want to add photos.
+
+Click on the cloud upload icon.
+
+Choose the files/photos and upload them.
+
+How do I set up Vehicles and assign them to Employees?
+
+Adding a Vehicle Log
+
+From the dashboard, click Main Menu → Vehicle Logs.
+
+Click + Vehicle Logs to create a new log.
+
+Fill out the required fields:
+Project – select the related project.
+Log Date – choose the date of the vehicle entry.
+Employee – assign the vehicle to an employee.
+Vehicle – select or enter the vehicle details.
+
+Click Save to add the vehicle log.
+
+With this setup, you can both organize documents and photos under Files and Photos, and also track vehicles and assignments under Vehicle Logs.
+
+How do I create and manage default folders for a specific Project?
+
+Default Folder Creation
+
+Default folders are automatically created for the project when files are added in their respective modules. These folders help organize documents, drawings, and photos without requiring manual setup.
+
+Adding a New Folder in Project Module
+
+If you need to create your own folder, go to:
+Main Menu → Files and Photos
+
+Click Add New Folder in the top-right corner.
+
+Enter the folder name.
+
+Save to add it under your project’s folder list.
+
+Uploading Photos into a Folder
+
+To upload files or photos into a folder:
+
+Go to Main Menu → Files and Photos.
+
+Select the folder where you want to add photos.
+
+Click on the cloud upload icon.
+
+Choose the files/photos and upload them.
+
+How do I set up Vehicles and assign them to Employees?
+
+Adding a Vehicle Log
+
+From the dashboard, click Main Menu → Vehicle Logs.
+
+Click + Vehicle Logs to create a new log.
+
+Fill out the required fields:
+Project – select the related project.
+Log Date – choose the date of the vehicle entry.
+Employee – assign the vehicle to an employee.
+Vehicle – select or enter the vehicle details.
+
+Project – select the related project.
+
+Log Date – choose the date of the vehicle entry.
+
+Employee – assign the vehicle to an employee.
+
+Vehicle – select or enter the vehicle details.
+
+Click Save to add the vehicle log.
+
+With this setup, you can both organize documents and photos under Files and Photos, and also track vehicles and assignments under Vehicle Logs.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			6 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

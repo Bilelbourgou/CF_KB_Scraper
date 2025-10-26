@@ -1,0 +1,96 @@
+Title: How do I enable a Project to accept Time Cards? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-enable-a-project-to-accept-time-cards/
+Module: Main
+================================================================================
+
+How do I enable a Project to accept Time Cards?
+< All Topics
+Main Projects How do I enable a Project to accept Time Cards?
+
+How do I enable a Project to accept Time Cards?
+< All Topics
+Main Projects How do I enable a Project to accept Time Cards?
+
+How do I enable a Project to accept Time Cards?
+< All Topics
+Main Projects How do I enable a Project to accept Time Cards?
+
+How do I enable a Project to accept Time Cards?
+
+How do I enable a Project to accept Time Cards?
+
+Main Projects How do I enable a Project to accept Time Cards?
+
+Main Projects How do I enable a Project to accept Time Cards?
+
+How do I enable a Project to accept Time Cards?
+
+How do I enable a Project to accept Time Cards?
+
+How do I enable a Project to accept Time Cards?
+
+In Contractor Foreman, all projects are set to accept and track time through Time Cards by default. This means that as soon as a project is created, users can start logging time for workers, tasks, or activities related to that project. However, you may prefer to prevent completed projects from appearing in the Time Cards module. This is particularly useful when managing multiple projects and ensuring only relevant, active projects are listed for time tracking.
+
+If you do need to, begin by navigating to the Projects Module from the main menu. Once inside the Projects Module, you will find a Settings icon in the top right of the screen to open project settings. In the Settings area, locate the field labeled Project Selection Options. This setting controls which projects appear in various modules after the Project has been marked as Completed, including Time Cards.
+
+Under the Project Selection Options, you will find a checkbox for time cards which ensure that completed projects do not appear when selecting a project for time cards. After making these adjustments, be sure to save the settings. From this point forward, only active projects will appear in the Time Cards module, while completed projects will remain hidden from the drop-down options.
+
+In Contractor Foreman, all projects are set to accept and track time through Time Cards by default. This means that as soon as a project is created, users can start logging time for workers, tasks, or activities related to that project. However, you may prefer to prevent completed projects from appearing in the Time Cards module. This is particularly useful when managing multiple projects and ensuring only relevant, active projects are listed for time tracking.
+
+If you do need to, begin by navigating to the Projects Module from the main menu. Once inside the Projects Module, you will find a Settings icon in the top right of the screen to open project settings. In the Settings area, locate the field labeled Project Selection Options. This setting controls which projects appear in various modules after the Project has been marked as Completed, including Time Cards.
+
+Under the Project Selection Options, you will find a checkbox for time cards which ensure that completed projects do not appear when selecting a project for time cards. After making these adjustments, be sure to save the settings. From this point forward, only active projects will appear in the Time Cards module, while completed projects will remain hidden from the drop-down options.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

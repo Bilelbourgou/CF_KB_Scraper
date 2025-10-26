@@ -1,0 +1,199 @@
+Title: Using Safety Topics and Safety Meetings in Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/using-safety-topics-and-safety-meetings-in-contractor-foreman/
+Module: Main
+================================================================================
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+< All Topics
+Main Safety Meetings Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+< All Topics
+Main Safety Meetings Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+< All Topics
+Main Safety Meetings Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Main Safety Meetings Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Main Safety Meetings Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Purpose
+
+Safety Topics help ensure your company stays compliant with OSHA and other regional safety standards. Contractor Foreman makes it easy to access and use safety content tailored to your trade, project type, or location.
+
+Safety Topics are primarily used within the Safety Meetings section of the platform. These meetings are essential for reinforcing proper jobsite practices and documenting compliance.
+
+Navigation Overview
+
+Go to Main Menu
+
+Click Safety Meetings
+
+Choose View Safety Topics
+
+Safety Topic Settings
+
+1. Language Selection
+
+You can view Safety Topics in either English or Spanish. Use the “Safety Topic Message” language toggle to select your preferred language.
+
+2. Filtering Safety Topics Slider
+
+Safety Topics can be filtered using the Search option or selecting an option between Active, Archive, and All.
+
+Active = Only see Active safety topics
+Archived = Only see archived safety topics
+All = See all safety topics
+
+Points to Remember
+
+Required fields are marked with an asterisk (*)
+Use the gear icon to add for module settings
+Only Admins or authorized users can delete meetings or topics
+To delete a record, click the Actions button at the bottom-right of the record view
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Using Safety Topics and Safety Meetings in Contractor Foreman
+
+Safety Topics help ensure your company stays compliant with OSHA and other regional safety standards. Contractor Foreman makes it easy to access and use safety content tailored to your trade, project type, or location.
+
+Safety Topics help ensure your company stays compliant with OSHA and other regional safety standards. Contractor Foreman makes it easy to access and use safety content tailored to your trade, project type, or location.
+
+Safety Topics are primarily used within the Safety Meetings section of the platform. These meetings are essential for reinforcing proper jobsite practices and documenting compliance.
+
+Safety Topics are primarily used within the Safety Meetings section of the platform. These meetings are essential for reinforcing proper jobsite practices and documenting compliance.
+
+Navigation Overview
+
+Navigation Overview
+
+Click Safety Meetings
+
+Click Safety Meetings
+
+Choose View Safety Topics
+
+Choose View Safety Topics
+
+Safety Topic Settings
+
+Safety Topic Settings
+
+1. Language Selection
+
+1. Language Selection
+
+You can view Safety Topics in either English or Spanish. Use the “Safety Topic Message” language toggle to select your preferred language.
+
+You can view Safety Topics in either English or Spanish. Use the “Safety Topic Message” language toggle to select your preferred language.
+
+2. Filtering Safety Topics Slider
+
+2. Filtering Safety Topics Slider
+
+Safety Topics can be filtered using the Search option or selecting an option between Active, Archive, and All.
+
+Safety Topics can be filtered using the Search option or selecting an option between Active, Archive, and All.
+
+Active = Only see Active safety topics
+
+Active = Only see Active safety topics
+
+Archived = Only see archived safety topics
+
+Archived = Only see archived safety topics
+
+All = See all safety topics
+
+All = See all safety topics
+
+Points to Remember
+
+Points to Remember
+
+Required fields are marked with an asterisk (*)
+
+Required fields are marked with an asterisk (*)
+
+Use the gear icon to add for module settings
+
+Use the gear icon to add for module settings
+
+Only Admins or authorized users can delete meetings or topics
+
+Only Admins or authorized users can delete meetings or topics
+
+To delete a record, click the Actions button at the bottom-right of the record view
+
+To delete a record, click the Actions button at the bottom-right of the record view
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

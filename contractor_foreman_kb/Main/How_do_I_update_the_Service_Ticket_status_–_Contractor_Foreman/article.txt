@@ -1,0 +1,204 @@
+Title: How do I update the Service Ticket status? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-update-the-service-ticket-status/
+Module: Main
+================================================================================
+
+How do I update the Service Ticket status?
+< All Topics
+Main Service Tickets How do I update the Service Ticket status?
+
+How do I update the Service Ticket status?
+< All Topics
+Main Service Tickets How do I update the Service Ticket status?
+
+How do I update the Service Ticket status?
+< All Topics
+Main Service Tickets How do I update the Service Ticket status?
+
+How do I update the Service Ticket status?
+
+How do I update the Service Ticket status?
+
+Main Service Tickets How do I update the Service Ticket status?
+
+Main Service Tickets How do I update the Service Ticket status?
+
+How do I update the Service Ticket status?
+
+How do I update the Service Ticket status?
+
+How do I update the Service Ticket status?
+
+Keeping the Service Ticket status up to date is essential for clear communication between your team, dispatchers, and customers. It also ensures that automated notifications and workflows within Contractor Foreman work correctly.
+
+How to Update the Status
+Go to the Menu and select Service Tickets.
+Choose the Service Ticket you want to update.
+At the top of the screen, you’ll see the different status options:
+Unscheduled
+Scheduled
+En Route
+Checked In
+Completed
+Canceled (not listed)
+Requires Follow-Up (not listed)
+Simply click on the desired status to update it.
+
+This can be done both on the desktop and mobile app versions.
+
+Phone view
+
+Desktop view
+
+Automatic Notifications and Actions
+
+Some statuses trigger automatic actions or notifications:
+
+Scheduled → En Route
+When you switch to En Route, the system will prompt a message asking if you’d like to notify the customer that the technician is on the way.
+
+Checked In
+This status does not trigger notifications but helps track when the team has arrived onsite.
+
+Completed
+When you change the status to Completed, the system will ask if you want to notify the customer that the job is done.
+It will also ask whether a follow-up is required. If you select “Yes,” a new Service Ticket will be created automatically for that follow-up work.
+
+Requires Follow-Up
+This status itself doesn’t trigger any actions but serves as a flag for internal tracking.
+
+Why Following the Status Workflow Matters
+
+Updating statuses in the right order (Unscheduled → Scheduled → En Route → Checked In → Completed) ensures:
+
+Clear communication with customers through automated notifications.
+Better coordination between dispatchers and field technicians.
+Accurate records of service progress and timelines.
+Smooth invoicing, since completed tickets can be invoiced immediately.
+Next Step: Invoicing
+
+Once the Service Ticket has been marked as Completed, you can generate an invoice directly from the Service Ticket.
+This helps keep billing aligned with actual completed work, ensuring nothing is missed.
+
+Keeping the Service Ticket status up to date is essential for clear communication between your team, dispatchers, and customers. It also ensures that automated notifications and workflows within Contractor Foreman work correctly.
+
+How to Update the Status
+
+Go to the Menu and select Service Tickets.
+
+Choose the Service Ticket you want to update.
+
+At the top of the screen, you’ll see the different status options:
+
+Canceled (not listed)
+
+Requires Follow-Up (not listed)
+
+Simply click on the desired status to update it.
+
+This can be done both on the desktop and mobile app versions.
+
+This can be done both on the desktop and mobile app versions.
+
+This can be done both on the desktop and mobile app versions.
+
+Automatic Notifications and Actions
+
+Some statuses trigger automatic actions or notifications:
+
+Scheduled → En Route
+When you switch to En Route, the system will prompt a message asking if you’d like to notify the customer that the technician is on the way.
+
+Scheduled → En Route
+When you switch to En Route, the system will prompt a message asking if you’d like to notify the customer that the technician is on the way.
+
+Checked In
+This status does not trigger notifications but helps track when the team has arrived onsite.
+
+Checked In
+This status does not trigger notifications but helps track when the team has arrived onsite.
+
+Completed
+When you change the status to Completed, the system will ask if you want to notify the customer that the job is done.
+It will also ask whether a follow-up is required. If you select “Yes,” a new Service Ticket will be created automatically for that follow-up work.
+
+Completed
+When you change the status to Completed, the system will ask if you want to notify the customer that the job is done.
+It will also ask whether a follow-up is required. If you select “Yes,” a new Service Ticket will be created automatically for that follow-up work.
+
+Requires Follow-Up
+This status itself doesn’t trigger any actions but serves as a flag for internal tracking.
+
+Requires Follow-Up
+This status itself doesn’t trigger any actions but serves as a flag for internal tracking.
+
+Why Following the Status Workflow Matters
+
+Updating statuses in the right order (Unscheduled → Scheduled → En Route → Checked In → Completed) ensures:
+
+Clear communication with customers through automated notifications.
+
+Better coordination between dispatchers and field technicians.
+
+Accurate records of service progress and timelines.
+
+Smooth invoicing, since completed tickets can be invoiced immediately.
+
+Next Step: Invoicing
+
+Once the Service Ticket has been marked as Completed, you can generate an invoice directly from the Service Ticket.
+This helps keep billing aligned with actual completed work, ensuring nothing is missed.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

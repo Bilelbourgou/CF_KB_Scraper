@@ -1,0 +1,124 @@
+Title: Cleaning Text for Copy and Paste (Fixes Blank PDF) – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/cleaning-text-for-copy-and-paste-fixes-blank-pdf/
+Module: Main
+================================================================================
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+< All Topics
+Main Settings Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+< All Topics
+Main Settings Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+< All Topics
+Main Settings Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Main Settings Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Main Settings Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Cleaning Text for Copy and Paste (Fixes Blank PDF)
+
+Copying text from one source (such as Word) into Contractor Foreman is a huge time saver. Visually, most everything looks correct. But in the code, Word brings over a lot of nasty code that has a tendency to break things. That is true for many systems (not just Contractor Foreman). So how do you correctly bring over text from Word into Contractor Foreman without retyping it?
+
+Copy the text in Word
+Go to https://html5-editor.net/
+Paste the copied text into the right side
+Click the Clean button
+Optional: You can format the text here as desired
+Copy the HTML (left side)
+Paste it into the HTML preview in Contractor Foreman. Click the </> icon to go to HTML view (this makes the text background black instead of white)
+
+Click </> to move back to review mode
+Make necessary formatting changes
+
+Online text editors do not have the same powerful features that you find in applications like Word. Cleaning the text will increase the chance of the output looking as intended and reduce the chance of you or your client having a problem opening the document.
+
+If you need more assistance, email support@contractorforeman.com
+
+Copying text from one source (such as Word) into Contractor Foreman is a huge time saver. Visually, most everything looks correct. But in the code, Word brings over a lot of nasty code that has a tendency to break things. That is true for many systems (not just Contractor Foreman). So how do you correctly bring over text from Word into Contractor Foreman without retyping it?
+
+Copy the text in Word
+
+Go to https://html5-editor.net/
+
+Paste the copied text into the right side
+
+Click the Clean button
+
+Optional: You can format the text here as desired
+
+Copy the HTML (left side)
+
+Paste it into the HTML preview in Contractor Foreman. Click the </> icon to go to HTML view (this makes the text background black instead of white)
+
+Click </> to move back to review mode
+
+Make necessary formatting changes
+
+Online text editors do not have the same powerful features that you find in applications like Word. Cleaning the text will increase the chance of the output looking as intended and reduce the chance of you or your client having a problem opening the document.
+
+If you need more assistance, email support@contractorforeman.com
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

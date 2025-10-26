@@ -1,0 +1,91 @@
+Title: How do I sync my personal Calendar with Contractor Foreman? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-sync-my-personal-calendar-with-contractor-foreman/
+Module: Main
+================================================================================
+
+How do I sync my personal Calendar with Contractor Foreman?
+< All Topics
+Main Settings How do I sync my personal Calendar with Contractor Foreman?
+
+How do I sync my personal Calendar with Contractor Foreman?
+< All Topics
+Main Settings How do I sync my personal Calendar with Contractor Foreman?
+
+How do I sync my personal Calendar with Contractor Foreman?
+< All Topics
+Main Settings How do I sync my personal Calendar with Contractor Foreman?
+
+How do I sync my personal Calendar with Contractor Foreman?
+
+How do I sync my personal Calendar with Contractor Foreman?
+
+Main Settings How do I sync my personal Calendar with Contractor Foreman?
+
+Main Settings How do I sync my personal Calendar with Contractor Foreman?
+
+How do I sync my personal Calendar with Contractor Foreman?
+
+How do I sync my personal Calendar with Contractor Foreman?
+
+How do I sync my personal Calendar with Contractor Foreman?
+
+To sync the person Calendar with Contractor Foreman, go to the Menu and choose Settings. From here, choose Integrations.
+
+Once here, under Calendar Settings, there is Calendar Integration from which you can choose to connect either your Google Calendar, Outlook or Outlook 365. Choose the option and simply go through the setup process.
+
+To sync the person Calendar with Contractor Foreman, go to the Menu and choose Settings. From here, choose Integrations.
+
+Once here, under Calendar Settings, there is Calendar Integration from which you can choose to connect either your Google Calendar, Outlook or Outlook 365. Choose the option and simply go through the setup process.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

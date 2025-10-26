@@ -1,0 +1,112 @@
+Title: How do I set up automatic breaks to be applied in time cards? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-set-up-automatic-breaks-to-be-applied-in-time-cards/
+Module: Main
+================================================================================
+
+How do I set up automatic breaks to be applied in time cards?
+< All Topics
+Main Time Cards How do I set up automatic breaks to be applied in time cards?
+
+How do I set up automatic breaks to be applied in time cards?
+< All Topics
+Main Time Cards How do I set up automatic breaks to be applied in time cards?
+
+How do I set up automatic breaks to be applied in time cards?
+< All Topics
+Main Time Cards How do I set up automatic breaks to be applied in time cards?
+
+How do I set up automatic breaks to be applied in time cards?
+
+How do I set up automatic breaks to be applied in time cards?
+
+Main Time Cards How do I set up automatic breaks to be applied in time cards?
+
+Main Time Cards How do I set up automatic breaks to be applied in time cards?
+
+How do I set up automatic breaks to be applied in time cards?
+
+How do I set up automatic breaks to be applied in time cards?
+
+How do I set up automatic breaks to be applied in time cards?
+
+To set up automatic breaks, go to the Main Menu, under the Settings and Support section select Settings. In Settings, scroll down to the Module Settings and choose Time Cards (you can also click here).
+
+Scroll down to the section “Automatic Breaks”, then go into edit mode by clicking the pencil icon on the top right and define the break duration after you enable them. Make sure you enter a Break Name, Break Duration, Cost Code and that you set the rule. On the screenshot below, we can see that the rule is, after an employee has been clocked in consecutively (without a break) for 4 hours, then send them to a break.
+
+To set up automatic breaks, go to the Main Menu, under the Settings and Support section select Settings. In Settings, scroll down to the Module Settings and choose Time Cards (you can also click here).
+
+Scroll down to the section “Automatic Breaks”, then go into edit mode by clicking the pencil icon on the top right and define the break duration after you enable them. Make sure you enter a Break Name, Break Duration, Cost Code and that you set the rule. On the screenshot below, we can see that the rule is, after an employee has been clocked in consecutively (without a break) for 4 hours, then send them to a break.
+
+Was this article helpful?
+    
+Tags:
+Automatic Breaks
+Breaks
+Time
+Time Cards
+Time Entry
+timecards
+Track Time
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Automatic Breaks
+Breaks
+Time
+Time Cards
+Time Entry
+timecards
+Track Time
+
+Automatic Breaks
+

@@ -1,0 +1,96 @@
+Title: ACH payments submitted through WePay are not processing – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/ach-payments-submitted-through-wepay-are-not-processing/?seq_no=2
+Module: Main
+================================================================================
+
+ACH payments submitted through WePay are not processing
+< All Topics
+Main Payments ACH payments submitted through WePay are not processing
+
+ACH payments submitted through WePay are not processing
+< All Topics
+Main Payments ACH payments submitted through WePay are not processing
+
+ACH payments submitted through WePay are not processing
+< All Topics
+Main Payments ACH payments submitted through WePay are not processing
+
+ACH payments submitted through WePay are not processing
+
+ACH payments submitted through WePay are not processing
+
+Main Payments ACH payments submitted through WePay are not processing
+
+Main Payments ACH payments submitted through WePay are not processing
+
+ACH payments submitted through WePay are not processing
+
+ACH payments submitted through WePay are not processing
+
+ACH payments submitted through WePay are not processing
+
+There may be instances where your customer tries to pay an invoice but the process is getting hung-up when authenticating with the clients bank.  Instances like this are rare and are mostly limited to ACH payment attempts.
+
+During the process of paying an invoice with ACH, your clients bank will require additional on-screen authentication.  Depending on the banks security system, the process may not fully complete if your client is using a phone.  Instead, ask them to use a computer to complete the process.  Contractor Foreman is not involved in this part of the process as the popups being served are provided by the clients bank and the ACH payment processor.
+
+If the suggestion above does not help, get as many details as possible (including screenshots of errors) and send those to us via email to support@contractorforeman.com so that we can help determine what is happening.
+
+There may be instances where your customer tries to pay an invoice but the process is getting hung-up when authenticating with the clients bank.  Instances like this are rare and are mostly limited to ACH payment attempts.
+
+During the process of paying an invoice with ACH, your clients bank will require additional on-screen authentication.  Depending on the banks security system, the process may not fully complete if your client is using a phone.  Instead, ask them to use a computer to complete the process.  Contractor Foreman is not involved in this part of the process as the popups being served are provided by the clients bank and the ACH payment processor.
+
+If the suggestion above does not help, get as many details as possible (including screenshots of errors) and send those to us via email to support@contractorforeman.com so that we can help determine what is happening.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

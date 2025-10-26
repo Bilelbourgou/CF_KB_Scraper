@@ -1,0 +1,104 @@
+Title: Import Cost Codes – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/import-cost-codes/
+Module: Main
+================================================================================
+
+Import Cost Codes
+< All Topics
+Main Cost Codes Import Cost Codes
+
+Import Cost Codes
+< All Topics
+Main Cost Codes Import Cost Codes
+
+Import Cost Codes
+< All Topics
+Main Cost Codes Import Cost Codes
+
+Import Cost Codes
+
+Import Cost Codes
+
+Main Cost Codes Import Cost Codes
+
+Main Cost Codes Import Cost Codes
+
+Import Cost Codes
+
+Import Cost Codes
+
+Import Cost Codes
+
+If you already have a predefined list of cost codes, you can easily import them into Contractor Foreman. However, you will have to import them into the Contractor Foreman Cost Code Import Template.
+
+To begin, go to the Main Menu and navigate to the Settings. There, under System Settings, go to Cost Codes. Once there, go to the Action dropdown menu and select “View Import Template”. This will download a CSV template that you can fill out using Excel or any CSV-compatible application. Add your cost codes to the template, making sure to follow the format provided.
+
+To import from the CSV file, go to the Action dropdown menu and select “Import Cost Codes (From File)”.
+
+Choose the CSV file you have filled out and upload it.
+
+This method is ideal if you already have a cost code system in place and want to migrate it to Contractor Foreman.
+
+If you already have a predefined list of cost codes, you can easily import them into Contractor Foreman. However, you will have to import them into the Contractor Foreman Cost Code Import Template.
+
+To begin, go to the Main Menu and navigate to the Settings. There, under System Settings, go to Cost Codes. Once there, go to the Action dropdown menu and select “View Import Template”. This will download a CSV template that you can fill out using Excel or any CSV-compatible application. Add your cost codes to the template, making sure to follow the format provided.
+
+To import from the CSV file, go to the Action dropdown menu and select “Import Cost Codes (From File)”.
+
+Choose the CSV file you have filled out and upload it.
+
+This method is ideal if you already have a cost code system in place and want to migrate it to Contractor Foreman.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

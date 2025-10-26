@@ -1,0 +1,305 @@
+Title: Which items can appear on the calendar? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-shows-on-the-calendar/
+Module: Main
+================================================================================
+
+Which items can appear on the calendar?
+< All Topics
+Main Calendar Which items can appear on the calendar?
+
+Which items can appear on the calendar?
+< All Topics
+Main Calendar Which items can appear on the calendar?
+
+Which items can appear on the calendar?
+< All Topics
+Main Calendar Which items can appear on the calendar?
+
+Which items can appear on the calendar?
+
+Which items can appear on the calendar?
+
+Main Calendar Which items can appear on the calendar?
+
+Main Calendar Which items can appear on the calendar?
+
+Which items can appear on the calendar?
+
+Which items can appear on the calendar?
+
+Which items can appear on the calendar?
+
+Understanding Calendar Entries in Contractor Foreman
+
+The Calendar in Contractor Foreman displays records from multiple modules, helping you visualize important dates and upcoming activities across your company.
+Each module appears on the calendar only when a date is entered in its corresponding record.
+
+Below is a breakdown of what each option in the calendar filter represents:
+
+Select All
+
+Enables all available record types to display on the calendar. This is the quickest way to view every module that includes a date—such as projects, inspections, or invoices—without selecting each individually.
+
+Unassigned Events
+
+Displays calendar entries that have not been assigned to any user or team member. These are manually created Calendar Entries and do not come from modules such as Bills, Estimates, or Invoices.
+
+Weekends
+
+Toggles the visibility of events scheduled on Saturdays and Sundays. When enabled, weekend activities will be displayed alongside weekday events.
+
+All Sales Tasks
+
+Shows all tasks that have been labeled as Sales Tasks. These can be created and assigned within the Leads or Opportunities records.
+
+Bills
+
+Displays the due dates for all bills entered into the system. This helps ensure your accounts payable team stays on top of upcoming payments.
+
+Compliance Notice
+
+Shows the deadline date defined under the Resolution field. This helps ensure that compliance-related corrective actions are completed before their due date.
+
+Crew Schedule
+
+Displays the initials of employees assigned to jobs or tasks on the Crew Schedule. The visibility of employees depends on the selections you make in the Calendar filter.
+
+Employee Time Off
+
+Shows only approved time-off requests that have the option “Show in Calendar” checked. If a request is not approved or that checkbox is not selected, it will not appear on the calendar.
+
+Estimates
+
+Displays two types of dates:
+
+The Estimate Deadline (from the Estimate record)
+The Bidding Deadline (from the Bid Manager or Bid Package)
+
+Both are useful for tracking estimate progress and submission timelines.
+
+Inspections
+
+Displays inspection dates for:
+
+Inspections with an assigned person and a date
+Inspection tasks that include both an assigned person and a due date
+
+This helps teams stay coordinated with inspection schedules.
+
+Invoices
+
+Shows the invoice due dates, helping track upcoming payments or expected collections.
+
+My Sales Tasks
+
+Similar to All Sales Tasks, but filters only those assigned to you personally within the Leads or Opportunities modules.
+
+My Work Schedule
+
+Displays only the jobs assigned specifically to you from the Crew Schedule.
+This provides a personal view of your current assignments and daily workload.
+
+Permits
+
+Displays up to four different dates from each permit record:
+
+Pulled Date
+Approved Date
+Expiration Date
+Must Be Pulled By Date
+
+These help ensure permit timelines are clearly tracked and managed.
+
+Projects
+
+Shows the project start and end dates as a continuous bar, giving you a clear visual timeline for each active project.
+
+Punch Lists
+
+Displays the dates of punch list items, allowing teams to quickly identify when corrections or inspections need to occur.
+
+Purchase Orders
+
+Shows the delivery dates entered in the Purchase Order details, helping track expected material arrivals.
+
+Renewals
+
+Displays expiration dates for:
+
+Employee or subcontractor certifications and trainings
+Equipment certifications listed in the Cost Item Database
+
+This ensures you stay compliant and up to date on renewals.
+
+Request for Information (RFI)
+
+Shows the “Response Needed By” date from the RFI record, helping project managers stay aware of pending responses.
+
+Safety Meetings
+
+Displays the scheduled date of each Safety Meeting record, ensuring compliance and team coordination.
+
+Schedule
+
+Displays all activities listed in the Schedule module.
+Only active or enabled schedules will appear on the calendar.
+
+Service Tickets
+
+Displays all Service Tickets that include a Service Date, allowing dispatchers and field teams to track upcoming appointments or repairs.
+
+Submittals
+
+Displays all submittals that have a due date, ensuring project documentation is submitted on time.
+
+To-Do’s
+
+Displays all To-Do Lists that include a due date, helping keep track of smaller tasks and reminders.
+
+Work Orders
+
+Shows the start and end dates of Work Orders as a continuous line on the calendar, giving visibility into the time frame for each order.
+
+Understanding Calendar Entries in Contractor Foreman
+
+The Calendar in Contractor Foreman displays records from multiple modules, helping you visualize important dates and upcoming activities across your company.
+Each module appears on the calendar only when a date is entered in its corresponding record.
+
+Below is a breakdown of what each option in the calendar filter represents:
+
+Enables all available record types to display on the calendar. This is the quickest way to view every module that includes a date—such as projects, inspections, or invoices—without selecting each individually.
+
+Unassigned Events
+
+Displays calendar entries that have not been assigned to any user or team member. These are manually created Calendar Entries and do not come from modules such as Bills, Estimates, or Invoices.
+
+Toggles the visibility of events scheduled on Saturdays and Sundays. When enabled, weekend activities will be displayed alongside weekday events.
+
+Shows all tasks that have been labeled as Sales Tasks. These can be created and assigned within the Leads or Opportunities records.
+
+Displays the due dates for all bills entered into the system. This helps ensure your accounts payable team stays on top of upcoming payments.
+
+Compliance Notice
+
+Shows the deadline date defined under the Resolution field. This helps ensure that compliance-related corrective actions are completed before their due date.
+
+Displays the initials of employees assigned to jobs or tasks on the Crew Schedule. The visibility of employees depends on the selections you make in the Calendar filter.
+
+Employee Time Off
+
+Shows only approved time-off requests that have the option “Show in Calendar” checked. If a request is not approved or that checkbox is not selected, it will not appear on the calendar.
+
+Displays two types of dates:
+
+The Estimate Deadline (from the Estimate record)
+
+The Bidding Deadline (from the Bid Manager or Bid Package)
+
+Both are useful for tracking estimate progress and submission timelines.
+
+Displays inspection dates for:
+
+Inspections with an assigned person and a date
+
+Inspection tasks that include both an assigned person and a due date
+
+This helps teams stay coordinated with inspection schedules.
+
+Shows the invoice due dates, helping track upcoming payments or expected collections.
+
+Similar to All Sales Tasks, but filters only those assigned to you personally within the Leads or Opportunities modules.
+
+My Work Schedule
+
+Displays only the jobs assigned specifically to you from the Crew Schedule.
+This provides a personal view of your current assignments and daily workload.
+
+Displays up to four different dates from each permit record:
+
+Must Be Pulled By Date
+
+These help ensure permit timelines are clearly tracked and managed.
+
+Shows the project start and end dates as a continuous bar, giving you a clear visual timeline for each active project.
+
+Displays the dates of punch list items, allowing teams to quickly identify when corrections or inspections need to occur.
+
+Shows the delivery dates entered in the Purchase Order details, helping track expected material arrivals.
+
+Displays expiration dates for:
+
+Employee or subcontractor certifications and trainings
+
+Equipment certifications listed in the Cost Item Database
+
+This ensures you stay compliant and up to date on renewals.
+
+Request for Information (RFI)
+
+Shows the “Response Needed By” date from the RFI record, helping project managers stay aware of pending responses.
+
+Displays the scheduled date of each Safety Meeting record, ensuring compliance and team coordination.
+
+Displays all activities listed in the Schedule module.
+Only active or enabled schedules will appear on the calendar.
+
+Displays all Service Tickets that include a Service Date, allowing dispatchers and field teams to track upcoming appointments or repairs.
+
+Displays all submittals that have a due date, ensuring project documentation is submitted on time.
+
+Displays all To-Do Lists that include a due date, helping keep track of smaller tasks and reminders.
+
+Shows the start and end dates of Work Orders as a continuous line on the calendar, giving visibility into the time frame for each order.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

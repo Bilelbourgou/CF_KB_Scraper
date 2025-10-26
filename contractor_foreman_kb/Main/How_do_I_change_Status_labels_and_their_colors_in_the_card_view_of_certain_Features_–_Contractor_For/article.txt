@@ -1,0 +1,91 @@
+Title: How do I change Status labels and their colors in the card view of certain Features? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-change-status-labels-and-their-colors-in-the-card-view-of-certain-features/
+Module: Main
+================================================================================
+
+How do I change Status labels and their colors in the card view of certain Features?
+< All Topics
+Main Settings How do I change Status labels and their colors in the card view of certain Features?
+
+How do I change Status labels and their colors in the card view of certain Features?
+< All Topics
+Main Settings How do I change Status labels and their colors in the card view of certain Features?
+
+How do I change Status labels and their colors in the card view of certain Features?
+< All Topics
+Main Settings How do I change Status labels and their colors in the card view of certain Features?
+
+How do I change Status labels and their colors in the card view of certain Features?
+
+How do I change Status labels and their colors in the card view of certain Features?
+
+Main Settings How do I change Status labels and their colors in the card view of certain Features?
+
+Main Settings How do I change Status labels and their colors in the card view of certain Features?
+
+How do I change Status labels and their colors in the card view of certain Features?
+
+How do I change Status labels and their colors in the card view of certain Features?
+
+How do I change Status labels and their colors in the card view of certain Features?
+
+To change Status Labels and their colors in the card view of modules, go to the respective module, and for this illustration, choose Estimates from the Menu.
+
+Once here, on the top right, click the gear icon to enter the Settings page of Estimates. Scroll down to Custom Status Labels and choose color for each status as desired.
+
+To change Status Labels and their colors in the card view of modules, go to the respective module, and for this illustration, choose Estimates from the Menu.
+
+Once here, on the top right, click the gear icon to enter the Settings page of Estimates. Scroll down to Custom Status Labels and choose color for each status as desired.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

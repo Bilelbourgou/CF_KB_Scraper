@@ -1,0 +1,92 @@
+Title: Can Client Access be enabled from directory rather than project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-client-access-be-enabled-from-directory-rather-than-project/
+Module: Main
+================================================================================
+
+Can Client Access be enabled from directory rather than project?
+< All Topics
+Main Projects Can Client Access be enabled from directory rather than project?
+
+Can Client Access be enabled from directory rather than project?
+< All Topics
+Main Projects Can Client Access be enabled from directory rather than project?
+
+Can Client Access be enabled from directory rather than project?
+< All Topics
+Main Projects Can Client Access be enabled from directory rather than project?
+
+Can Client Access be enabled from directory rather than project?
+
+Can Client Access be enabled from directory rather than project?
+
+Main Projects Can Client Access be enabled from directory rather than project?
+
+Main Projects Can Client Access be enabled from directory rather than project?
+
+Can Client Access be enabled from directory rather than project?
+
+Can Client Access be enabled from directory rather than project?
+
+Can Client Access be enabled from directory rather than project?
+
+No, Client Access can only be enabled from within a specific project. In Contractor Foreman, this is done by navigating to the Project > Client Access tab, where you can set preferences for what you want to share with the client. This ensures that client access is tailored to the specific project and its needs, allowing for control over the visibility of project details, documents, schedules, and more.
+
+However, while enabling Client Access must be done within a project, there are some actions you can take from the Client Access tab within the customer’s profile in the Directory. From this tab, you can manage existing client access by disabling it if needed. Additionally, if you want to modify or enable access for a specific project associated with that customer, you can directly open the project from the customer’s profile in the Directory.
+
+No, Client Access can only be enabled from within a specific project. In Contractor Foreman, this is done by navigating to the Project > Client Access tab, where you can set preferences for what you want to share with the client. This ensures that client access is tailored to the specific project and its needs, allowing for control over the visibility of project details, documents, schedules, and more.
+
+However, while enabling Client Access must be done within a project, there are some actions you can take from the Client Access tab within the customer’s profile in the Directory. From this tab, you can manage existing client access by disabling it if needed. Additionally, if you want to modify or enable access for a specific project associated with that customer, you can directly open the project from the customer’s profile in the Directory.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.3 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						33%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						33%
+					 					
+						1 Stars
+						 							
+						
+						33%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

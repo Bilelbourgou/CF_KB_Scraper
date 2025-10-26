@@ -1,0 +1,254 @@
+Title: How do I add company Vehicles to the system? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-company-vehicles-to-the-system/
+Module: Main
+================================================================================
+
+How do I add company Vehicles to the system?
+< All Topics
+Main Equipment Logs How do I add company Vehicles to the system?
+
+How do I add company Vehicles to the system?
+< All Topics
+Main Equipment Logs How do I add company Vehicles to the system?
+
+How do I add company Vehicles to the system?
+< All Topics
+Main Equipment Logs How do I add company Vehicles to the system?
+
+How do I add company Vehicles to the system?
+
+How do I add company Vehicles to the system?
+
+Main Equipment Logs How do I add company Vehicles to the system?
+
+Main Equipment Logs How do I add company Vehicles to the system?
+
+How do I add company Vehicles to the system?
+
+How do I add company Vehicles to the system?
+
+How do I add company Vehicles to the system?
+
+How to Add Company Vehicles to the System
+
+Purpose
+
+To track usage, assignments, and maintenance of company-owned vehicles within Contractor Foreman using the Vehicle Logs module.
+
+Overview
+
+Adding company vehicles into the system allows your team to:
+
+Track mileage and driver activity
+Record inspections and maintenance
+Monitor fuel costs and assignments
+Improve accountability and utilization
+
+Vehicles must be set up first in the system before they can appear in logs or be assigned.
+
+Steps to Add a Vehicle
+
+Go to the Main Menu
+From the left-side navigation or dashboard.
+Select “Vehicle Logs”
+This will open the Vehicle Logs module where usage entries are recorded.
+Open the Module Settings
+Look at the top right corner of the screen.
+Click the gear icon to open the module’s settings.
+Access the Vehicle List
+After “General Settings,” scroll or click to find the Vehicles section.
+You’ll see a list of all currently registered vehicles in your account.
+Add a New Vehicle
+Just below the vehicle list, click “Add Vehicle.”
+A form will open where you can enter all necessary details for the vehicle.
+
+Vehicle Information to Enter
+
+Common fields when adding a vehicle may include:
+
+Vehicle Name/ID (e.g., Truck 12, Van A1)
+Make/Model
+Year
+VIN (Vehicle Identification Number)
+License Plate Number
+Odometer Reading
+Assigned To (Driver or department)
+Fuel Type
+Service Intervals
+Insurance or Registration Expiration Dates
+Notes or internal reference
+
+Note: Custom fields may be available depending on your account settings.
+
+After Adding the Vehicle
+
+The vehicle will now be selectable in the Vehicle Logs module.
+It can be:
+Assigned to drivers
+Logged for daily usage or inspections
+Monitored for service and maintenance history
+Reported on in dashboards
+
+Tip
+
+Use the Vehicle Log entries regularly to:
+
+Track mileage
+Flag service needs
+Monitor usage trends
+Upload inspections or photos of issues
+
+All activity is recorded in that vehicle’s profile and can be exported or reported on.
+
+How to Add Company Vehicles to the System
+
+How to Add Company Vehicles to the System
+
+To track usage, assignments, and maintenance of company-owned vehicles within Contractor Foreman using the Vehicle Logs module.
+
+Adding company vehicles into the system allows your team to:
+
+Track mileage and driver activity
+
+Record inspections and maintenance
+
+Monitor fuel costs and assignments
+
+Improve accountability and utilization
+
+Vehicles must be set up first in the system before they can appear in logs or be assigned.
+
+Steps to Add a Vehicle
+
+Go to the Main Menu
+From the left-side navigation or dashboard.
+
+Select “Vehicle Logs”
+This will open the Vehicle Logs module where usage entries are recorded.
+
+Open the Module Settings
+Look at the top right corner of the screen.
+Click the gear icon to open the module’s settings.
+
+Look at the top right corner of the screen.
+
+Click the gear icon to open the module’s settings.
+
+Access the Vehicle List
+After “General Settings,” scroll or click to find the Vehicles section.
+You’ll see a list of all currently registered vehicles in your account.
+
+After “General Settings,” scroll or click to find the Vehicles section.
+
+You’ll see a list of all currently registered vehicles in your account.
+
+Add a New Vehicle
+Just below the vehicle list, click “Add Vehicle.”
+A form will open where you can enter all necessary details for the vehicle.
+
+Just below the vehicle list, click “Add Vehicle.”
+
+A form will open where you can enter all necessary details for the vehicle.
+
+Vehicle Information to Enter
+
+Common fields when adding a vehicle may include:
+
+Vehicle Name/ID (e.g., Truck 12, Van A1)
+
+VIN (Vehicle Identification Number)
+
+License Plate Number
+
+Odometer Reading
+
+Assigned To (Driver or department)
+
+Service Intervals
+
+Insurance or Registration Expiration Dates
+
+Notes or internal reference
+
+Note: Custom fields may be available depending on your account settings.
+
+After Adding the Vehicle
+
+The vehicle will now be selectable in the Vehicle Logs module.
+
+It can be:
+Assigned to drivers
+Logged for daily usage or inspections
+Monitored for service and maintenance history
+Reported on in dashboards
+
+Assigned to drivers
+
+Logged for daily usage or inspections
+
+Monitored for service and maintenance history
+
+Reported on in dashboards
+
+Use the Vehicle Log entries regularly to:
+
+Flag service needs
+
+Monitor usage trends
+
+Upload inspections or photos of issues
+
+All activity is recorded in that vehicle’s profile and can be exported or reported on.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

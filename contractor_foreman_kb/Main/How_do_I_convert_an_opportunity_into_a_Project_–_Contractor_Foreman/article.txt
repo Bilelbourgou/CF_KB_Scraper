@@ -1,0 +1,99 @@
+Title: How do I convert an opportunity into a Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-convert-an-opportunity-into-a-project/
+Module: Main
+================================================================================
+
+How do I convert an opportunity into a Project?
+< All Topics
+Main Opportunities How do I convert an opportunity into a Project?
+
+How do I convert an opportunity into a Project?
+< All Topics
+Main Opportunities How do I convert an opportunity into a Project?
+
+How do I convert an opportunity into a Project?
+< All Topics
+Main Opportunities How do I convert an opportunity into a Project?
+
+How do I convert an opportunity into a Project?
+
+How do I convert an opportunity into a Project?
+
+Main Opportunities How do I convert an opportunity into a Project?
+
+Main Opportunities How do I convert an opportunity into a Project?
+
+How do I convert an opportunity into a Project?
+
+How do I convert an opportunity into a Project?
+
+How do I convert an opportunity into a Project?
+
+To convert an Opportunity into a Project, open the Opportunity record and click on the three-dot (⋮) icon located at the top right corner of the screen. From the dropdown menu, select “Create Project.”
+
+Once you do this, the Opportunity will automatically be converted into a Project and will no longer appear under the Opportunities module, since it is now an active Project.
+
+If the Opportunity was originally linked to a Lead, that Lead will also be converted into a Customer and will now appear in the Directory under Customers, instead of under the Leads tab.
+
+Everything associated with the Opportunity—such as estimates, files, and notes—will be transferred to the new Project, ensuring that no information is lost in the conversion process.
+
+To convert an Opportunity into a Project, open the Opportunity record and click on the three-dot (⋮) icon located at the top right corner of the screen. From the dropdown menu, select “Create Project.”
+
+Once you do this, the Opportunity will automatically be converted into a Project and will no longer appear under the Opportunities module, since it is now an active Project.
+
+If the Opportunity was originally linked to a Lead, that Lead will also be converted into a Customer and will now appear in the Directory under Customers, instead of under the Leads tab.
+
+Everything associated with the Opportunity—such as estimates, files, and notes—will be transferred to the new Project, ensuring that no information is lost in the conversion process.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

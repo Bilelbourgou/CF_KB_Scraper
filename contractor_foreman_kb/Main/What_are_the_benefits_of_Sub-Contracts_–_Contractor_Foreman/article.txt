@@ -1,0 +1,194 @@
+Title: What are the benefits of Sub-Contracts? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-are-the-benefits-of-sub-contracts/
+Module: Main
+================================================================================
+
+What are the benefits of Sub-Contracts?
+< All Topics
+Main Sub-Contracts What are the benefits of Sub-Contracts?
+
+What are the benefits of Sub-Contracts?
+< All Topics
+Main Sub-Contracts What are the benefits of Sub-Contracts?
+
+What are the benefits of Sub-Contracts?
+< All Topics
+Main Sub-Contracts What are the benefits of Sub-Contracts?
+
+What are the benefits of Sub-Contracts?
+
+What are the benefits of Sub-Contracts?
+
+Main Sub-Contracts What are the benefits of Sub-Contracts?
+
+Main Sub-Contracts What are the benefits of Sub-Contracts?
+
+What are the benefits of Sub-Contracts?
+
+What are the benefits of Sub-Contracts?
+
+What are the benefits of Sub-Contracts?
+
+In Contractor Foreman, the Sub-Contracts module helps manage sub-contract agreements efficiently, allowing users to monitor financial commitments, streamline billing processes, and maintain proper documentation.
+
+This article explores the key benefits of using sub-contracts in Contractor Foreman and how they contribute to better project management.
+
+1. Tracking Committed Costs
+
+One of the primary benefits of using sub-contracts is the ability to track committed costs in a project. When you enter into an agreement with a subcontractor for a specific work package, such as electrical installation or plumbing, the total value of that agreement becomes part of the project’s committed costs.
+
+For example, if you sign a subcontract worth $20,000 for plumbing work, this amount will be reflected as a committed cost in the project financials. This helps ensure that project budgets remain accurate and that all expected expenses are properly accounted for.
+
+2. Streamlining the Billing Process
+
+Contractor Foreman allows users to generate bills directly from sub-contracts, ensuring a seamless billing process. Instead of manually tracking subcontractor invoices, you can simply:
+
+Open the Sub-Contracts module
+Select the relevant sub-contract
+Click 3 dots to the top right corner and click Generate Bill
+Select the work items completed and the percentage of completion
+Generate the bill and post payments
+For instance, if a subcontractor has completed 20% of the plumbing work and submits an invoice for $4,000.00, you can generate a bill within the system and track it against the committed cost. This ensures that actual expenses are aligned with project progress.
+
+ 
+
+3. Improved Cash Flow and Budget Control
+
+By managing sub-contracts within Contractor Foreman, project managers gain better visibility into project expenses. Since sub-contracts act as a financial commitment, tracking actual costs against these commitments allows for proactive cash flow management.
+
+If a project has multiple sub-contracts, managers can easily see:
+
+How much has been committed
+How much has been billed so far
+The remaining balance for each subcontractor
+
+This level of financial oversight helps prevent overspending and ensures that payments are made only for completed work.
+
+4. Ensuring Accountability and Compliance
+
+Sub-contracts serve as agreements that outline the scope of work, terms, retention percentages, and other essential conditions. This helps protect both the contractor and the subcontractor by clearly defining:
+
+Work expectations
+Deadlines
+Payment schedules
+Retention requirements
+
+Additionally, the Documents tab within the Sub-Contracts module allows users to track compliance-related items such as subcontractor insurance certificates. If a subcontractor’s insurance has expired or is missing, it will be highlighted in the system, helping to prevent liability issues.
+
+5. Centralized Document Management
+
+Keeping track of sub-contract-related documents can be challenging, especially in larger projects. The Files tab allows users to upload and store documents, ensuring that all necessary paperwork is available when needed. This reduces the risk of misplaced documents and improves overall project organization.
+
+Sub-contracts are an essential tool for managing financial commitments, streamlining billing, and ensuring compliance in construction projects. By using the Sub-Contracts module in Contractor Foreman, users can improve cost tracking, enhance cash flow management, and maintain better control over project budgets.
+
+In Contractor Foreman, the Sub-Contracts module helps manage sub-contract agreements efficiently, allowing users to monitor financial commitments, streamline billing processes, and maintain proper documentation.
+
+This article explores the key benefits of using sub-contracts in Contractor Foreman and how they contribute to better project management.
+
+1. Tracking Committed Costs
+
+One of the primary benefits of using sub-contracts is the ability to track committed costs in a project. When you enter into an agreement with a subcontractor for a specific work package, such as electrical installation or plumbing, the total value of that agreement becomes part of the project’s committed costs.
+
+For example, if you sign a subcontract worth $20,000 for plumbing work, this amount will be reflected as a committed cost in the project financials. This helps ensure that project budgets remain accurate and that all expected expenses are properly accounted for.
+
+2. Streamlining the Billing Process
+
+Contractor Foreman allows users to generate bills directly from sub-contracts, ensuring a seamless billing process. Instead of manually tracking subcontractor invoices, you can simply:
+
+Open the Sub-Contracts module
+
+Select the relevant sub-contract
+
+Click 3 dots to the top right corner and click Generate Bill
+
+Select the work items completed and the percentage of completion
+
+Generate the bill and post payments
+
+For instance, if a subcontractor has completed 20% of the plumbing work and submits an invoice for $4,000.00, you can generate a bill within the system and track it against the committed cost. This ensures that actual expenses are aligned with project progress.
+
+3. Improved Cash Flow and Budget Control
+
+By managing sub-contracts within Contractor Foreman, project managers gain better visibility into project expenses. Since sub-contracts act as a financial commitment, tracking actual costs against these commitments allows for proactive cash flow management.
+
+If a project has multiple sub-contracts, managers can easily see:
+
+How much has been committed
+
+How much has been billed so far
+
+The remaining balance for each subcontractor
+
+This level of financial oversight helps prevent overspending and ensures that payments are made only for completed work.
+
+4. Ensuring Accountability and Compliance
+
+Sub-contracts serve as agreements that outline the scope of work, terms, retention percentages, and other essential conditions. This helps protect both the contractor and the subcontractor by clearly defining:
+
+Work expectations
+
+Payment schedules
+
+Retention requirements
+
+Additionally, the Documents tab within the Sub-Contracts module allows users to track compliance-related items such as subcontractor insurance certificates. If a subcontractor’s insurance has expired or is missing, it will be highlighted in the system, helping to prevent liability issues.
+
+5. Centralized Document Management
+
+Keeping track of sub-contract-related documents can be challenging, especially in larger projects. The Files tab allows users to upload and store documents, ensuring that all necessary paperwork is available when needed. This reduces the risk of misplaced documents and improves overall project organization.
+
+Sub-contracts are an essential tool for managing financial commitments, streamlining billing, and ensuring compliance in construction projects. By using the Sub-Contracts module in Contractor Foreman, users can improve cost tracking, enhance cash flow management, and maintain better control over project budgets.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

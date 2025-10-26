@@ -1,0 +1,95 @@
+Title: How do I see Time Card hours in the Daily Log? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-see-time-card-hours-in-the-daily-log/
+Module: Main
+================================================================================
+
+How do I see Time Card hours in the Daily Log?
+< All Topics
+Main Daily Logs How do I see Time Card hours in the Daily Log?
+
+How do I see Time Card hours in the Daily Log?
+< All Topics
+Main Daily Logs How do I see Time Card hours in the Daily Log?
+
+How do I see Time Card hours in the Daily Log?
+< All Topics
+Main Daily Logs How do I see Time Card hours in the Daily Log?
+
+How do I see Time Card hours in the Daily Log?
+
+How do I see Time Card hours in the Daily Log?
+
+Main Daily Logs How do I see Time Card hours in the Daily Log?
+
+Main Daily Logs How do I see Time Card hours in the Daily Log?
+
+How do I see Time Card hours in the Daily Log?
+
+How do I see Time Card hours in the Daily Log?
+
+How do I see Time Card hours in the Daily Log?
+
+The Time Cards are directly associated with the Daily Logs and in order for us to see them there,  we must make sure that the Time Cards are entered to the same project on the same date.
+
+For example, look at the screenshot below, there are records entered. No Employee Time Cards and No Contractor Time Cards.
+
+After we had our Subcontractor to clock in and out, and had our employee to do the same thing, now we can see those time cards there. It is important to remember that only the user of the Contractor Foreman can use the features of our platform, such as the Time Cards.
+
+The Time Cards are directly associated with the Daily Logs and in order for us to see them there,  we must make sure that the Time Cards are entered to the same project on the same date.
+
+For example, look at the screenshot below, there are records entered. No Employee Time Cards and No Contractor Time Cards.
+
+After we had our Subcontractor to clock in and out, and had our employee to do the same thing, now we can see those time cards there. It is important to remember that only the user of the Contractor Foreman can use the features of our platform, such as the Time Cards.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,140 @@
+Title: How can I add a Marketing activity to my Calendar? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-add-a-marketing-activity-to-my-calendar/
+Module: Main
+================================================================================
+
+How can I add a Marketing activity to my Calendar?
+< All Topics
+Main Calendar How can I add a Marketing activity to my Calendar?
+
+How can I add a Marketing activity to my Calendar?
+< All Topics
+Main Calendar How can I add a Marketing activity to my Calendar?
+
+How can I add a Marketing activity to my Calendar?
+< All Topics
+Main Calendar How can I add a Marketing activity to my Calendar?
+
+How can I add a Marketing activity to my Calendar?
+
+How can I add a Marketing activity to my Calendar?
+
+Main Calendar How can I add a Marketing activity to my Calendar?
+
+Main Calendar How can I add a Marketing activity to my Calendar?
+
+How can I add a Marketing activity to my Calendar?
+
+How can I add a Marketing activity to my Calendar?
+
+How can I add a Marketing activity to my Calendar?
+
+Why Is This Important?
+
+Adding marketing activities to your calendar helps you track leads, follow-ups, and client interactions in one centralized place. Since you can create these tasks from almost any module, you can capture opportunities instantly — without switching screens. This improves team coordination, time management, and accountability, ensuring that no opportunity is ever missed.
+
+Option 1
+
+You can add a Marketing Activity (or any sales-related task) from almost anywhere within Contractor Foreman. This flexibility allows you to stay productive and organized no matter where you are in the platform.
+
+Here’s how to do it:
+
+Click the “+ Task” button located at the bottom right corner of the screen (as shown in the screenshot below).
+A pop-up window will appear on the right side of the screen.
+In the Task Type field, select Sales Task.
+Fill in all the required details — such as title, due date, description, and assigned employee.
+Once complete, click Save.
+
+That’s it! The task will now appear in the Calendar of the person it was assigned to.
+
+ Alternative Option
+
+You can also add a marketing activity directly from within a Lead or Opportunity.
+To do this, open the Lead or Opportunity record and add a Task related to it. When you create the task this way, it will automatically be added as a Sales Activity linked to that specific Lead or Opportunity.
+
+To learn more about this process, please refer to the articles:
+
+Leads Module
+Opportunities Module
+
+Why Is This Important?
+
+Adding marketing activities to your calendar helps you track leads, follow-ups, and client interactions in one centralized place. Since you can create these tasks from almost any module, you can capture opportunities instantly — without switching screens. This improves team coordination, time management, and accountability, ensuring that no opportunity is ever missed.
+
+You can add a Marketing Activity (or any sales-related task) from almost anywhere within Contractor Foreman. This flexibility allows you to stay productive and organized no matter where you are in the platform.
+
+Here’s how to do it:
+
+Click the “+ Task” button located at the bottom right corner of the screen (as shown in the screenshot below).
+
+A pop-up window will appear on the right side of the screen.
+
+In the Task Type field, select Sales Task.
+
+Fill in all the required details — such as title, due date, description, and assigned employee.
+
+Once complete, click Save.
+
+That’s it! The task will now appear in the Calendar of the person it was assigned to.
+
+Alternative Option
+
+You can also add a marketing activity directly from within a Lead or Opportunity.
+To do this, open the Lead or Opportunity record and add a Task related to it. When you create the task this way, it will automatically be added as a Sales Activity linked to that specific Lead or Opportunity.
+
+To learn more about this process, please refer to the articles:
+
+Opportunities Module
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

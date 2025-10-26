@@ -1,0 +1,127 @@
+Title: How do I make a copy of all the Incidents and Employee Write-ups for my HR files? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-make-a-copy-of-all-the-incidents-and-employee-write-ups-for-my-hr-files/
+Module: Main
+================================================================================
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+< All Topics
+Main Incidents How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+< All Topics
+Main Incidents How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+< All Topics
+Main Incidents How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+Main Incidents How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+Main Incidents How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+How do I make a copy of all the Incidents and Employee Write-ups for my HR files?
+
+Keeping a complete copy of all Incidents and Employee Write-Ups is essential for documentation, compliance, and transparency. These records provide proof that your company is addressing safety concerns, managing employee performance fairly, and following proper corrective procedures. They also serve as valuable evidence in case of insurance claims, audits, or legal reviews, and help your HR department track patterns or recurring issues to improve safety and accountability across all projects.
+
+How to Make a Copy of All Incidents and Employee Write-Ups
+Go to the Reports module in Contractor Foreman.
+On the left-hand side, scroll down to the section labeled Incident & Employee Write-Ups and expand it.
+You’ll find three key reports available for download:
+Employee Write-Ups by Employee
+Incidents by Date
+OSHA 300 Log by Date
+Click on any of these report options to view and export the data.
+Once generated and downloaded, you can print, or email the reports for your Human Resources department or management team.
+
+Why This Is Useful
+
+This is the easiest way to export all safety and disciplinary information stored in Contractor Foreman. It allows HR or management to review trends, verify compliance, and maintain accurate records of everything happening on-site — all directly from the system. Keeping these files organized ensures your company remains proactive, compliant, and well-documented in every aspect of safety and personnel management.Keeping a complete copy of all Incidents and Employee Write-Ups is essential for documentation, compliance, and transparency. These records provide proof that your company is addressing safety concerns, managing employee performance fairly, and following proper corrective procedures. They also serve as valuable evidence in case of insurance claims, audits, or legal reviews, and help your HR department track patterns or recurring issues to improve safety and accountability across all projects.
+
+Keeping a complete copy of all Incidents and Employee Write-Ups is essential for documentation, compliance, and transparency. These records provide proof that your company is addressing safety concerns, managing employee performance fairly, and following proper corrective procedures. They also serve as valuable evidence in case of insurance claims, audits, or legal reviews, and help your HR department track patterns or recurring issues to improve safety and accountability across all projects.
+
+How to Make a Copy of All Incidents and Employee Write-Ups
+
+Go to the Reports module in Contractor Foreman.
+
+On the left-hand side, scroll down to the section labeled Incident & Employee Write-Ups and expand it.
+
+You’ll find three key reports available for download:
+Employee Write-Ups by Employee
+Incidents by Date
+OSHA 300 Log by Date
+
+Employee Write-Ups by Employee
+
+Incidents by Date
+
+OSHA 300 Log by Date
+
+Click on any of these report options to view and export the data.
+
+Once generated and downloaded, you can print, or email the reports for your Human Resources department or management team.
+
+Why This Is Useful
+
+This is the easiest way to export all safety and disciplinary information stored in Contractor Foreman. It allows HR or management to review trends, verify compliance, and maintain accurate records of everything happening on-site — all directly from the system. Keeping these files organized ensures your company remains proactive, compliant, and well-documented in every aspect of safety and personnel management.Keeping a complete copy of all Incidents and Employee Write-Ups is essential for documentation, compliance, and transparency. These records provide proof that your company is addressing safety concerns, managing employee performance fairly, and following proper corrective procedures. They also serve as valuable evidence in case of insurance claims, audits, or legal reviews, and help your HR department track patterns or recurring issues to improve safety and accountability across all projects.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

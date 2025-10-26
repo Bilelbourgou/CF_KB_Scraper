@@ -1,0 +1,113 @@
+Title: How do I know what files I have shared with my client? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-know-what-files-i-have-shared-with-my-client/
+Module: Main
+================================================================================
+
+How do I know what files I have shared with my client?
+< All Topics
+Main Projects How do I know what files I have shared with my client?
+
+How do I know what files I have shared with my client?
+< All Topics
+Main Projects How do I know what files I have shared with my client?
+
+How do I know what files I have shared with my client?
+< All Topics
+Main Projects How do I know what files I have shared with my client?
+
+How do I know what files I have shared with my client?
+
+How do I know what files I have shared with my client?
+
+Main Projects How do I know what files I have shared with my client?
+
+Main Projects How do I know what files I have shared with my client?
+
+How do I know what files I have shared with my client?
+
+How do I know what files I have shared with my client?
+
+How do I know what files I have shared with my client?
+
+Contractor Foreman makes it easy to track which files are shared with your client and provides tools to control access to those files.
+Navigate to the project for which you want to check shared files.
+
+Once inside the project, click on the Client Access tab. Scroll down to the section “Shared Files & Photos”. Here, you’ll see a grid view of the files shared with the client.
+
+Notably, files shared with clients can also be attached to submissions through other modules. For instance, if you submit an estimate or invoice that includes attached files, those files may still be visible to the client in the submitted estimate PDF file), you just need to keep in mind the following:
+
+For each file listed, Contractor Foreman provides a simple visual indicator to show whether the file has been shared with the client. In the top right corner of each file’s thumbnail, you’ll see a person-shaped icon. This icon becomes visible when you hover your mouse over a file.
+
+If the person icon is highlighted, the file has been shared with your client.
+If the person icon is not highlighted, the file is hidden from the client.
+If the person icon is highlighted and you want to stop sharing the file, click on the icon. This will hide the file from the client portal moving forward. If the person icon is not highlighted and you want to share the file with your client, click on the icon to toggle sharing on.
+
+Also, the toggle button in the Files & Photos tab also controls visibility in the Client Portal.
+
+Contractor Foreman makes it easy to track which files are shared with your client and provides tools to control access to those files.
+Navigate to the project for which you want to check shared files.
+
+Once inside the project, click on the Client Access tab. Scroll down to the section “Shared Files & Photos”. Here, you’ll see a grid view of the files shared with the client.
+
+Notably, files shared with clients can also be attached to submissions through other modules. For instance, if you submit an estimate or invoice that includes attached files, those files may still be visible to the client in the submitted estimate PDF file), you just need to keep in mind the following:
+
+For each file listed, Contractor Foreman provides a simple visual indicator to show whether the file has been shared with the client. In the top right corner of each file’s thumbnail, you’ll see a person-shaped icon. This icon becomes visible when you hover your mouse over a file.
+
+If the person icon is highlighted, the file has been shared with your client.
+If the person icon is not highlighted, the file is hidden from the client.
+If the person icon is highlighted and you want to stop sharing the file, click on the icon. This will hide the file from the client portal moving forward. If the person icon is not highlighted and you want to share the file with your client, click on the icon to toggle sharing on.
+
+Also, the toggle button in the Files & Photos tab also controls visibility in the Client Portal.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,140 @@
+Title: Why can I not show all open service tickets on one screen? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/why-can-i-not-show-all-open-service-tickets-on-one-screen/
+Module: Main
+================================================================================
+
+Why can I not show all open service tickets on one screen?
+< All Topics
+Main Service Tickets Why can I not show all open service tickets on one screen?
+
+Why can I not show all open service tickets on one screen?
+< All Topics
+Main Service Tickets Why can I not show all open service tickets on one screen?
+
+Why can I not show all open service tickets on one screen?
+< All Topics
+Main Service Tickets Why can I not show all open service tickets on one screen?
+
+Why can I not show all open service tickets on one screen?
+
+Why can I not show all open service tickets on one screen?
+
+Main Service Tickets Why can I not show all open service tickets on one screen?
+
+Main Service Tickets Why can I not show all open service tickets on one screen?
+
+Why can I not show all open service tickets on one screen?
+
+Why can I not show all open service tickets on one screen?
+
+Why can I not show all open service tickets on one screen?
+
+You actually can! Contractor Foreman allows you to manage and view Service Tickets directly from the Service Ticket Dashboard.
+
+On the right side of the dashboard, you’ll see options to filter by:
+
+Open → Displays only Service Tickets that are currently active (scheduled, in progress, or awaiting follow-up).
+
+Completed → Shows tickets that have already been finished. These do not need to mix with the open ones, but you can always go back and review them.
+
+All → Displays every Service Ticket in the system, both open and completed.
+
+Why is this important?
+
+Keeping Service Tickets organized by status helps you:
+
+Focus only on what is pending or scheduled.
+
+Avoid clutter from tickets that are already completed.
+
+Quickly find past records when needed for reference.
+
+In short, the filters make it easier to separate what needs attention now from what has already been taken care of, while still keeping all records safely stored in your system.
+
+You actually can! Contractor Foreman allows you to manage and view Service Tickets directly from the Service Ticket Dashboard.
+
+On the right side of the dashboard, you’ll see options to filter by:
+
+Open → Displays only Service Tickets that are currently active (scheduled, in progress, or awaiting follow-up).
+
+Open → Displays only Service Tickets that are currently active (scheduled, in progress, or awaiting follow-up).
+
+Completed → Shows tickets that have already been finished. These do not need to mix with the open ones, but you can always go back and review them.
+
+Completed → Shows tickets that have already been finished. These do not need to mix with the open ones, but you can always go back and review them.
+
+All → Displays every Service Ticket in the system, both open and completed.
+
+All → Displays every Service Ticket in the system, both open and completed.
+
+Why is this important?
+
+Keeping Service Tickets organized by status helps you:
+
+Focus only on what is pending or scheduled.
+
+Focus only on what is pending or scheduled.
+
+Avoid clutter from tickets that are already completed.
+
+Avoid clutter from tickets that are already completed.
+
+Quickly find past records when needed for reference.
+
+Quickly find past records when needed for reference.
+
+In short, the filters make it easier to separate what needs attention now from what has already been taken care of, while still keeping all records safely stored in your system.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

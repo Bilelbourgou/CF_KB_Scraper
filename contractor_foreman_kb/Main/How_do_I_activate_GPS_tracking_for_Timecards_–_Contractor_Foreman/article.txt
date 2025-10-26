@@ -1,0 +1,99 @@
+Title: How do I activate GPS tracking for Timecards? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-activate-gps-tracking-for-timecards/
+Module: Main
+================================================================================
+
+How do I activate GPS tracking for Timecards?
+< All Topics
+Main Time Cards How do I activate GPS tracking for Timecards?
+
+How do I activate GPS tracking for Timecards?
+< All Topics
+Main Time Cards How do I activate GPS tracking for Timecards?
+
+How do I activate GPS tracking for Timecards?
+< All Topics
+Main Time Cards How do I activate GPS tracking for Timecards?
+
+How do I activate GPS tracking for Timecards?
+
+How do I activate GPS tracking for Timecards?
+
+Main Time Cards How do I activate GPS tracking for Timecards?
+
+Main Time Cards How do I activate GPS tracking for Timecards?
+
+How do I activate GPS tracking for Timecards?
+
+How do I activate GPS tracking for Timecards?
+
+How do I activate GPS tracking for Timecards?
+
+To activate GPS tracking for Time Cards, go to Main Menu > Settings and Support > Settings > Module Settings > Time Cards.
+
+Once here, scroll down to the section “GPS Tracking” and click on the green pencil to go into the Edit mode.
+
+Once you have clicked on the green pencil, you will see the options below. Just make sure that the option “Track GPS for Time Cards” is “ON” as shown below. Notice that there is a drop down menu that says “Do not track Users of these Roles”, this function prevents keeping track the GPS for the selected roles.
+
+If you want to know how to “Enable Geofencing for Time Cards”, read this article: How do I activate the geofence fence area for the Project? Is there a recommended radius for the GEO fence feature?
+
+To activate GPS tracking for Time Cards, go to Main Menu > Settings and Support > Settings > Module Settings > Time Cards.
+
+Once here, scroll down to the section “GPS Tracking” and click on the green pencil to go into the Edit mode.
+
+Once you have clicked on the green pencil, you will see the options below. Just make sure that the option “Track GPS for Time Cards” is “ON” as shown below. Notice that there is a drop down menu that says “Do not track Users of these Roles”, this function prevents keeping track the GPS for the selected roles.
+
+If you want to know how to “Enable Geofencing for Time Cards”, read this article: How do I activate the geofence fence area for the Project? Is there a recommended radius for the GEO fence feature?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,141 @@
+Title: What is the purpose of Duration field in the Service Ticket? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-purpose-of-duration-field-in-the-service-ticket/
+Module: Main
+================================================================================
+
+What is the purpose of Duration field in the Service Ticket?
+< All Topics
+Main Service Tickets What is the purpose of Duration field in the Service Ticket?
+
+What is the purpose of Duration field in the Service Ticket?
+< All Topics
+Main Service Tickets What is the purpose of Duration field in the Service Ticket?
+
+What is the purpose of Duration field in the Service Ticket?
+< All Topics
+Main Service Tickets What is the purpose of Duration field in the Service Ticket?
+
+What is the purpose of Duration field in the Service Ticket?
+
+What is the purpose of Duration field in the Service Ticket?
+
+Main Service Tickets What is the purpose of Duration field in the Service Ticket?
+
+Main Service Tickets What is the purpose of Duration field in the Service Ticket?
+
+What is the purpose of Duration field in the Service Ticket?
+
+What is the purpose of Duration field in the Service Ticket?
+
+What is the purpose of Duration field in the Service Ticket?
+
+The Duration field in a Service Ticket is the dispatcher’s best estimate of how long it will take the technician or crew to complete the job. This could be one hour, four hours, or however long you expect the work to take.
+
+When entered, the Duration serves two main purposes:
+
+Gives technicians an idea of the time expected on-site
+– Helps them plan their day and understand how long they should dedicate to that service call.
+
+Blocks out time in the Crew Schedule
+– Contractor Foreman uses this field to show the technician as “unavailable” for the set duration. This keeps your scheduling accurate and helps avoid double-booking.
+
+Why is this important?
+
+Keeps scheduling realistic and balanced.
+
+Helps dispatchers and managers see availability at a glance.
+
+Allows quick reassignment if a ticket runs longer than expected or needs to be shifted.
+
+Improves communication so both office staff and technicians know what to expect.
+
+In short, the Duration field is not just a guess, it’s a planning tool that keeps the jobsite, office, and schedule aligned.
+
+The Duration field in a Service Ticket is the dispatcher’s best estimate of how long it will take the technician or crew to complete the job. This could be one hour, four hours, or however long you expect the work to take.
+
+When entered, the Duration serves two main purposes:
+
+Gives technicians an idea of the time expected on-site
+– Helps them plan their day and understand how long they should dedicate to that service call.
+
+Gives technicians an idea of the time expected on-site
+– Helps them plan their day and understand how long they should dedicate to that service call.
+
+Blocks out time in the Crew Schedule
+– Contractor Foreman uses this field to show the technician as “unavailable” for the set duration. This keeps your scheduling accurate and helps avoid double-booking.
+
+Blocks out time in the Crew Schedule
+– Contractor Foreman uses this field to show the technician as “unavailable” for the set duration. This keeps your scheduling accurate and helps avoid double-booking.
+
+Why is this important?
+
+Keeps scheduling realistic and balanced.
+
+Keeps scheduling realistic and balanced.
+
+Helps dispatchers and managers see availability at a glance.
+
+Helps dispatchers and managers see availability at a glance.
+
+Allows quick reassignment if a ticket runs longer than expected or needs to be shifted.
+
+Allows quick reassignment if a ticket runs longer than expected or needs to be shifted.
+
+Improves communication so both office staff and technicians know what to expect.
+
+Improves communication so both office staff and technicians know what to expect.
+
+In short, the Duration field is not just a guess, it’s a planning tool that keeps the jobsite, office, and schedule aligned.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

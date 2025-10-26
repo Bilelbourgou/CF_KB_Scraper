@@ -1,0 +1,91 @@
+Title: How do I see an employee’s total hours and activity for a specific project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-see-an-employees-total-hours-and-activity-for-a-specific-project/
+Module: Main
+================================================================================
+
+How do I see an employee’s total hours and activity for a specific project?
+< All Topics
+Main Reports How do I see an employee's total hours and activity for a specific project?
+
+How do I see an employee’s total hours and activity for a specific project?
+< All Topics
+Main Reports How do I see an employee's total hours and activity for a specific project?
+
+How do I see an employee’s total hours and activity for a specific project?
+< All Topics
+Main Reports How do I see an employee's total hours and activity for a specific project?
+
+How do I see an employee’s total hours and activity for a specific project?
+
+How do I see an employee’s total hours and activity for a specific project?
+
+Main Reports How do I see an employee's total hours and activity for a specific project?
+
+Main Reports How do I see an employee's total hours and activity for a specific project?
+
+How do I see an employee's total hours and activity for a specific project?
+
+How do I see an employee's total hours and activity for a specific project?
+
+How do I see an employee's total hours and activity for a specific project?
+
+To see Employee’s total hours, go to Reports and select Time Card. From here, choose Time Card by activity.
+
+Once here, choose the employee and the project you wish to generate a report for and then generate the report and it should show the total hours for that employee for that project.
+
+To see Employee’s total hours, go to Reports and select Time Card. From here, choose Time Card by activity.
+
+Once here, choose the employee and the project you wish to generate a report for and then generate the report and it should show the total hours for that employee for that project.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

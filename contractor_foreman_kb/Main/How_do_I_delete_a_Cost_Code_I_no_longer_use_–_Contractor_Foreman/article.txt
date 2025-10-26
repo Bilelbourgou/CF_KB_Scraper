@@ -1,0 +1,112 @@
+Title: How do I delete a Cost Code I no longer use? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-delete-a-cost-code-i-no-longer-use/
+Module: Main
+================================================================================
+
+How do I delete a Cost Code I no longer use?
+< All Topics
+Main Cost Codes How do I delete a Cost Code I no longer use?
+
+How do I delete a Cost Code I no longer use?
+< All Topics
+Main Cost Codes How do I delete a Cost Code I no longer use?
+
+How do I delete a Cost Code I no longer use?
+< All Topics
+Main Cost Codes How do I delete a Cost Code I no longer use?
+
+How do I delete a Cost Code I no longer use?
+
+How do I delete a Cost Code I no longer use?
+
+Main Cost Codes How do I delete a Cost Code I no longer use?
+
+Main Cost Codes How do I delete a Cost Code I no longer use?
+
+How do I delete a Cost Code I no longer use?
+
+How do I delete a Cost Code I no longer use?
+
+How do I delete a Cost Code I no longer use?
+
+In Contractor Foreman, it is not possible to permanently delete a cost code. However, you can archive any cost code that is no longer in use. Archiving a cost code removes it from active use but keeps it in the system for future reference, which is useful for tracking past projects or historical data.
+
+To Archive a Cost Code, go to Settings from the Main Menu and select Cost Codes. Browse through your list of cost codes to find the one you wish to archive. Click the Archive icon (next to the green pencil edit icon) for the specific cost code you want to archive.
+
+A confirmation prompt will appear. Confirm that you want to archive the cost code.
+
+Once archived, the cost code will no longer appear in the active list when creating new estimates or entering financial data. You can view archived cost codes by filtering for them in the Cost Codes section if needed.
+
+Archiving is an effective way to manage unused cost codes without losing historical data.
+
+Cost codes cannot be deleted directly in Contractor Foreman. However, if you need to remove existing cost codes, you can request assistance via Live Chat support or by emailing Support@contractorforeman.com
+
+We recommend this if your account is new or if you need to integrate with QuickBooks. If you have multiple projects with cost codes, deleting them is not advisable.
+
+In Contractor Foreman, it is not possible to permanently delete a cost code. However, you can archive any cost code that is no longer in use. Archiving a cost code removes it from active use but keeps it in the system for future reference, which is useful for tracking past projects or historical data.
+
+To Archive a Cost Code, go to Settings from the Main Menu and select Cost Codes. Browse through your list of cost codes to find the one you wish to archive. Click the Archive icon (next to the green pencil edit icon) for the specific cost code you want to archive.
+
+A confirmation prompt will appear. Confirm that you want to archive the cost code.
+
+Once archived, the cost code will no longer appear in the active list when creating new estimates or entering financial data. You can view archived cost codes by filtering for them in the Cost Codes section if needed.
+
+Archiving is an effective way to manage unused cost codes without losing historical data.
+
+Cost codes cannot be deleted directly in Contractor Foreman. However, if you need to remove existing cost codes, you can request assistance via Live Chat support or by emailing Support@contractorforeman.com
+
+We recommend this if your account is new or if you need to integrate with QuickBooks. If you have multiple projects with cost codes, deleting them is not advisable.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

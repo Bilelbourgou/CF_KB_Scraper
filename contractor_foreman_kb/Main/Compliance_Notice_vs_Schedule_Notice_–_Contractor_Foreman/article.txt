@@ -1,0 +1,223 @@
+Title: Compliance Notice vs Schedule Notice – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/compliance-notice-vs-schedule-notice-2/
+Module: Main
+================================================================================
+
+Compliance Notice vs Schedule Notice
+< All Topics
+Main RFI & Notices Compliance Notice vs Schedule Notice
+
+Compliance Notice vs Schedule Notice
+< All Topics
+Main RFI & Notices Compliance Notice vs Schedule Notice
+
+Compliance Notice vs Schedule Notice
+< All Topics
+Main RFI & Notices Compliance Notice vs Schedule Notice
+
+Compliance Notice vs Schedule Notice
+
+Compliance Notice vs Schedule Notice
+
+Main RFI & Notices Compliance Notice vs Schedule Notice
+
+Main RFI & Notices Compliance Notice vs Schedule Notice
+
+Compliance Notice vs Schedule Notice
+
+Compliance Notice vs Schedule Notice
+
+Compliance Notice vs Schedule Notice
+
+Compliance Notice vs. Schedule Notice
+
+Contractor Foreman includes two types of prebuilt notice forms designed specifically for formal construction project correspondence: Compliance Notices and Schedule Notices. While both are used to document issues and communicate expectations with subcontractors or vendors, they serve different purposes.
+
+Compliance Notice
+
+Purpose:
+A Compliance Notice is used to formally notify a subcontractor or vendor that their work is either not meeting contractual standards or is outside the agreed scope. It’s an essential tool for documenting performance issues, holding parties accountable, and giving them a chance to correct the problem before more serious steps, like back charges or change orders, are taken.
+
+When to Use:
+Use a Compliance Notice when work being performed is:
+
+Out of Scope
+Out of Compliance with specifications
+Done with Poor Workmanship
+Not Meeting Contract Requirements
+Or when another issue arises (labeled as “Other”)
+
+Example Scenario:
+Let’s say a subcontractor installs interior trim and stain, but the stain comes out blotchy and inconsistent. You notify them verbally, but they refuse to fix it. You can then send a Compliance Notice marked as “Poor Workmanship”, formally requesting that the issue be corrected by a specific deadline. If the subcontractor still refuses, this notice serves as documentation to support a back charge or a negative Change Order.
+
+Why It’s Important:
+This form ensures that your concerns are communicated clearly and professionally. It also establishes a documented paper trail in case the issue escalates, protecting your company from financial or legal disputes.
+
+Schedule Notice
+
+Purpose:
+A Schedule Notice is used to communicate scheduling-related changes or problems that may affect project timelines. Whether it’s an unexpected delay or a proactive update, this notice ensures that all parties are aware of and can respond appropriately to shifting timelines.
+
+Types of Schedule Notices:
+
+Schedule Update – Used when a new schedule or adjustment needs to be shared immediately.
+Schedule Delay by Subcontractor – Sent when a subcontractor’s actions (or inaction) are causing delays.
+Schedule Delay by Weather – Used to formally document project delays due to weather events.
+
+Example Scenario:
+You notice that the framing subcontractor is consistently two days behind schedule, which is starting to delay follow-up trades like plumbing and electrical. You send a Schedule Delay by Subcontractor notice along with a screenshot or export of the affected section of the schedule. This formally communicates the problem and serves as proof in case further action is needed.
+
+Why It’s Important:
+Project schedules are tightly coordinated. Delays by even one trade can have a domino effect. A Schedule Notice helps ensure clear communication, encourages accountability, and provides documentation for claims or schedule adjustments later on.
+
+In Summary:
+
+ 
+
+Notice Type
+
+	
+
+Purpose
+
+	
+
+Common Use Case
+
+
+
+
+Compliance Notice
+
+	
+
+To address work that is deficient, out of scope, or non-compliant
+
+	
+
+Poor workmanship, missing contract requirements
+
+
+
+
+Schedule Notice
+
+	
+
+To document and communicate changes or delays in the project timeline
+
+	
+
+Delays due to subcontractor or weather, updates needed
+
+Using these Notices consistently helps maintain professional communication, reduce misunderstandings, and build a solid project record that supports both accountability and documentation.
+
+Compliance Notice vs. Schedule Notice
+
+Compliance Notice vs. Schedule Notice
+
+Contractor Foreman includes two types of prebuilt notice forms designed specifically for formal construction project correspondence: Compliance Notices and Schedule Notices. While both are used to document issues and communicate expectations with subcontractors or vendors, they serve different purposes.
+
+Compliance Notice
+
+Purpose:
+A Compliance Notice is used to formally notify a subcontractor or vendor that their work is either not meeting contractual standards or is outside the agreed scope. It’s an essential tool for documenting performance issues, holding parties accountable, and giving them a chance to correct the problem before more serious steps, like back charges or change orders, are taken.
+
+When to Use:
+Use a Compliance Notice when work being performed is:
+
+Out of Compliance with specifications
+
+Done with Poor Workmanship
+
+Not Meeting Contract Requirements
+
+Or when another issue arises (labeled as “Other”)
+
+Example Scenario:
+Let’s say a subcontractor installs interior trim and stain, but the stain comes out blotchy and inconsistent. You notify them verbally, but they refuse to fix it. You can then send a Compliance Notice marked as “Poor Workmanship”, formally requesting that the issue be corrected by a specific deadline. If the subcontractor still refuses, this notice serves as documentation to support a back charge or a negative Change Order.
+
+Why It’s Important:
+This form ensures that your concerns are communicated clearly and professionally. It also establishes a documented paper trail in case the issue escalates, protecting your company from financial or legal disputes.
+
+Purpose:
+A Schedule Notice is used to communicate scheduling-related changes or problems that may affect project timelines. Whether it’s an unexpected delay or a proactive update, this notice ensures that all parties are aware of and can respond appropriately to shifting timelines.
+
+Types of Schedule Notices:
+
+Schedule Update – Used when a new schedule or adjustment needs to be shared immediately.
+
+Schedule Delay by Subcontractor – Sent when a subcontractor’s actions (or inaction) are causing delays.
+
+Schedule Delay by Weather – Used to formally document project delays due to weather events.
+
+Example Scenario:
+You notice that the framing subcontractor is consistently two days behind schedule, which is starting to delay follow-up trades like plumbing and electrical. You send a Schedule Delay by Subcontractor notice along with a screenshot or export of the affected section of the schedule. This formally communicates the problem and serves as proof in case further action is needed.
+
+Why It’s Important:
+Project schedules are tightly coordinated. Delays by even one trade can have a domino effect. A Schedule Notice helps ensure clear communication, encourages accountability, and provides documentation for claims or schedule adjustments later on.
+
+Compliance Notice
+
+To address work that is deficient, out of scope, or non-compliant
+
+Poor workmanship, missing contract requirements
+
+To document and communicate changes or delays in the project timeline
+
+Delays due to subcontractor or weather, updates needed
+
+Using these Notices consistently helps maintain professional communication, reduce misunderstandings, and build a solid project record that supports both accountability and documentation.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

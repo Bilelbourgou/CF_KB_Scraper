@@ -1,0 +1,92 @@
+Title: How do I add or modify the Project Type on the details page of the Estimate? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-or-modify-the-project-type-on-the-details-page-of-the-estimate/
+Module: Main
+================================================================================
+
+How do I add or modify the Project Type on the details page of the Estimate?
+< All Topics
+Main Estimates How do I add or modify the Project Type on the details page of the Estimate?
+
+How do I add or modify the Project Type on the details page of the Estimate?
+< All Topics
+Main Estimates How do I add or modify the Project Type on the details page of the Estimate?
+
+How do I add or modify the Project Type on the details page of the Estimate?
+< All Topics
+Main Estimates How do I add or modify the Project Type on the details page of the Estimate?
+
+How do I add or modify the Project Type on the details page of the Estimate?
+
+How do I add or modify the Project Type on the details page of the Estimate?
+
+Main Estimates How do I add or modify the Project Type on the details page of the Estimate?
+
+Main Estimates How do I add or modify the Project Type on the details page of the Estimate?
+
+How do I add or modify the Project Type on the details page of the Estimate?
+
+How do I add or modify the Project Type on the details page of the Estimate?
+
+How do I add or modify the Project Type on the details page of the Estimate?
+
+To edit or select the project type in the Estimate, you need to open the Estimate record. Please note that this is only recommended before the Estimate is approved. If the Estimate has already been approved, make the change directly in the Project itself.
+
+Go to the Estimate record in the Estimates module, open it, and click on the Details tab. Once there, click on the Project Type field to expand the dropdown menu and select whether it is a Residential, Commercial, or Civil Works project.
+
+To edit or select the project type in the Estimate, you need to open the Estimate record. Please note that this is only recommended before the Estimate is approved. If the Estimate has already been approved, make the change directly in the Project itself.
+
+Go to the Estimate record in the Estimates module, open it, and click on the Details tab. Once there, click on the Project Type field to expand the dropdown menu and select whether it is a Residential, Commercial, or Civil Works project.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.3 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						75%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						25%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

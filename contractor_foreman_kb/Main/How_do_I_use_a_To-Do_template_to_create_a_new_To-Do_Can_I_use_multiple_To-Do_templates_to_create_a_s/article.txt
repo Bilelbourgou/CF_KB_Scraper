@@ -1,0 +1,95 @@
+Title: How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-use-a-to-do-template-to-create-a-new-to-do-can-i-use-multiple-to-do-templates-to-create-a-single-to-do/
+Module: Main
+================================================================================
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+< All Topics
+Main To-Do's How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+< All Topics
+Main To-Do's How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+< All Topics
+Main To-Do's How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+Main To-Do's How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+Main To-Do's How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+How do I use a To-Do template to create a new To-Do? Can I use multiple To-Do templates to create a single To-Do?
+
+First of all, note that you can create “To-Do’s Templates”. In order to do it, go to the “To-Do’s Module” and then open any of your previously created “To-Do’s lists” and click the checkbox “Save To-Do as Template”.
+
+Then you can only import one template to the To-Do. Create a New To-Do’s list and at the bottom right hand you will see the “Use Template” button (under the details section of your To-Do’s list). Click on the “Use Template” button and select the template of your preference. This will save time creating a checklist you have previously determined as a Template.
+
+Once you have selected your Template, you will have a preview of all the tasks and sections within the checklist that you will bring to your new To-Do’s list. Select the tasks of your preference and click on the blue “Import” button to bring all the selected tasks.
+
+First of all, note that you can create “To-Do’s Templates”. In order to do it, go to the “To-Do’s Module” and then open any of your previously created “To-Do’s lists” and click the checkbox “Save To-Do as Template”.
+
+Then you can only import one template to the To-Do. Create a New To-Do’s list and at the bottom right hand you will see the “Use Template” button (under the details section of your To-Do’s list). Click on the “Use Template” button and select the template of your preference. This will save time creating a checklist you have previously determined as a Template.
+
+Once you have selected your Template, you will have a preview of all the tasks and sections within the checklist that you will bring to your new To-Do’s list. Select the tasks of your preference and click on the blue “Import” button to bring all the selected tasks.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

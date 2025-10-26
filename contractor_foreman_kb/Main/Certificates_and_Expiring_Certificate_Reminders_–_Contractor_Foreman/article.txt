@@ -1,0 +1,176 @@
+Title: Certificates & Expiring Certificate Reminders – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/expiring_reminders/
+Module: Main
+================================================================================
+
+Certificates & Expiring Certificate Reminders
+< All Topics
+Main Directory & Contacts Certificates & Expiring Certificate Reminders
+
+Certificates & Expiring Certificate Reminders
+< All Topics
+Main Directory & Contacts Certificates & Expiring Certificate Reminders
+
+Certificates & Expiring Certificate Reminders
+< All Topics
+Main Directory & Contacts Certificates & Expiring Certificate Reminders
+
+Certificates & Expiring Certificate Reminders
+
+Certificates & Expiring Certificate Reminders
+
+Main Directory & Contacts Certificates & Expiring Certificate Reminders
+
+Main Directory & Contacts Certificates & Expiring Certificate Reminders
+
+Directory & Contacts
+
+Directory & Contacts
+
+Directory & Contacts
+
+Certificates & Expiring Certificate Reminders
+
+Certificates & Expiring Certificate Reminders
+
+Certificates & Expiring Certificate Reminders
+
+Certificates & Expiring Certificate Reminders
+
+We’ve added a useful option to help manage certificates directly in Directory. This feature allows you to automatically send notifications before a certificate expires, helping your team stay compliant and avoid last-minute issues.
+
+What’s New?
+
+Expiring Certificate Reminders
+You can now set reminders for insurance and certificate expirations based on your preferred timeline. Notifications will automatically be sent to the assigned Certificate Manager and contacts.
+
+Options available:
+
+Day Of Expiration
+30 Days Prior
+60 Days Prior
+
+Why This Matters
+
+Keeping track of certificate and license expirations is critical. With automatic reminders, your team no longer needs to manually monitor dates — ensuring deadlines are met, compliance is maintained, and risks are reduced.
+
+How to Access It
+
+Go to Menu → Directory
+
+Select an item from the list
+
+Click Licenses and Certifications
+
+Select the gear/settings icon
+
+Click the pencil (edit) icon under Expiring Certificate Reminders
+
+Choose the reminder intervals you want to apply (Day Of, 30 Days Prior, 60 Days Prior)
+
+Click Save
+
+Best Practice
+Always assign a Certificate Manager to ensure responsibility is clear.
+Use multiple reminder intervals (e.g., 30 Days + Day Of) for added security.
+Review certificate data regularly to confirm all records are up to date.
+
+Certificates & Expiring Certificate Reminders
+
+We’ve added a useful option to help manage certificates directly in Directory. This feature allows you to automatically send notifications before a certificate expires, helping your team stay compliant and avoid last-minute issues.
+
+Expiring Certificate Reminders
+You can now set reminders for insurance and certificate expirations based on your preferred timeline. Notifications will automatically be sent to the assigned Certificate Manager and contacts.
+
+Options available:
+
+Day Of Expiration
+
+Why This Matters
+
+Keeping track of certificate and license expirations is critical. With automatic reminders, your team no longer needs to manually monitor dates — ensuring deadlines are met, compliance is maintained, and risks are reduced.
+
+How to Access It
+
+Go to Menu → Directory
+
+Go to Menu → Directory
+
+Select an item from the list
+
+Select an item from the list
+
+Click Licenses and Certifications
+
+Click Licenses and Certifications
+
+Select the gear/settings icon
+
+Select the gear/settings icon
+
+Click the pencil (edit) icon under Expiring Certificate Reminders
+
+Click the pencil (edit) icon under Expiring Certificate Reminders
+
+Choose the reminder intervals you want to apply (Day Of, 30 Days Prior, 60 Days Prior)
+
+Choose the reminder intervals you want to apply (Day Of, 30 Days Prior, 60 Days Prior)
+
+Always assign a Certificate Manager to ensure responsibility is clear.
+
+Use multiple reminder intervals (e.g., 30 Days + Day Of) for added security.
+
+Review certificate data regularly to confirm all records are up to date.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

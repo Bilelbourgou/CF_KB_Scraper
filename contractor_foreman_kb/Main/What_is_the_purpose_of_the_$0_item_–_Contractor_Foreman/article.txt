@@ -1,0 +1,96 @@
+Title: What is the purpose of the $0 item? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-purpose-of-the-0-item/
+Module: Main
+================================================================================
+
+What is the purpose of the $0 item?
+< All Topics
+Main Estimates What is the purpose of the $0 item?
+
+What is the purpose of the $0 item?
+< All Topics
+Main Estimates What is the purpose of the $0 item?
+
+What is the purpose of the $0 item?
+< All Topics
+Main Estimates What is the purpose of the $0 item?
+
+What is the purpose of the $0 item?
+
+What is the purpose of the $0 item?
+
+Main Estimates What is the purpose of the $0 item?
+
+Main Estimates What is the purpose of the $0 item?
+
+What is the purpose of the $0 item?
+
+What is the purpose of the $0 item?
+
+What is the purpose of the $0 item?
+
+A “$0 Item” in Contractor Foreman can be used as a placeholder for items that you don’t have a price yet.
+
+You can add a line item without adding a price to keep it as a placeholder and at a later stage, you can input the price. You can also use these items for your bid packages when you get a price from a vendor/sub-contractor, you can update the price directly from there.
+
+Within the Items tab of your estimate, you have the flexibility to show or hide $0 Items based on your preference.
+
+A “$0 Item” in Contractor Foreman can be used as a placeholder for items that you don’t have a price yet.
+
+You can add a line item without adding a price to keep it as a placeholder and at a later stage, you can input the price. You can also use these items for your bid packages when you get a price from a vendor/sub-contractor, you can update the price directly from there.
+
+Within the Items tab of your estimate, you have the flexibility to show or hide $0 Items based on your preference.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						25%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						25%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

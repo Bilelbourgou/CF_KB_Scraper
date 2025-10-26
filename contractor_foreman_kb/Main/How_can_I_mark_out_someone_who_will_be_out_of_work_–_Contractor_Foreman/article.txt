@@ -1,0 +1,138 @@
+Title: How can I mark out someone who will be out of work? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-mark-out-someone-who-will-be-out-of-work/
+Module: Main
+================================================================================
+
+How can I mark out someone who will be out of work?
+< All Topics
+Main Crew Schedule How can I mark out someone who will be out of work?
+
+How can I mark out someone who will be out of work?
+< All Topics
+Main Crew Schedule How can I mark out someone who will be out of work?
+
+How can I mark out someone who will be out of work?
+< All Topics
+Main Crew Schedule How can I mark out someone who will be out of work?
+
+How can I mark out someone who will be out of work?
+
+How can I mark out someone who will be out of work?
+
+Main Crew Schedule How can I mark out someone who will be out of work?
+
+Main Crew Schedule How can I mark out someone who will be out of work?
+
+How can I mark out someone who will be out of work?
+
+How can I mark out someone who will be out of work?
+
+How can I mark out someone who will be out of work?
+
+To mark an employee as out of work, that employee must first submit a Time Off Request.
+
+If the employee does not have access to Contractor Foreman (in other words, they are not a system user), you can create the Time Off Request on their behalf.
+
+Here’s how:
+
+Go to the Directory Module.
+Select the employee’s profile.
+On the left side of the screen, click on Time Off Requests.
+
+Click the “+ Time Off Request” button.
+
+Fill in all the required information (dates, reason, etc.).
+
+Once the request is confirmed and approved, the employee will automatically appear as out of work in the Crew Schedule.
+
+This applies to both active users and non-users (employees without system login access).
+
+Keeping track of Time Off Requests from all employees, whether they are users of the system or not—is essential for maintaining accurate schedules and records. It helps prevent assigning work to employees who are unavailable, ensuring smoother crew scheduling and better project planning. Properly recorded time off also supports accurate payroll and attendance tracking, promotes transparency between employees and management, and provides clear documentation for compliance with company policies and labor regulations. In short, managing time off requests effectively keeps projects organized, fair, and well-coordinated.
+
+To mark an employee as out of work, that employee must first submit a Time Off Request.
+
+If the employee does not have access to Contractor Foreman (in other words, they are not a system user), you can create the Time Off Request on their behalf.
+
+Go to the Directory Module.
+
+Select the employee’s profile.
+
+On the left side of the screen, click on Time Off Requests.
+
+Click the “+ Time Off Request” button.
+
+Fill in all the required information (dates, reason, etc.).
+
+Once the request is confirmed and approved, the employee will automatically appear as out of work in the Crew Schedule.
+
+This applies to both active users and non-users (employees without system login access).
+
+Keeping track of Time Off Requests from all employees, whether they are users of the system or not—is essential for maintaining accurate schedules and records. It helps prevent assigning work to employees who are unavailable, ensuring smoother crew scheduling and better project planning. Properly recorded time off also supports accurate payroll and attendance tracking, promotes transparency between employees and management, and provides clear documentation for compliance with company policies and labor regulations. In short, managing time off requests effectively keeps projects organized, fair, and well-coordinated.
+
+Was this article helpful?
+    
+Tags:
+mark out someone
+time off
+time off request
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+mark out someone
+time off
+time off request
+
+mark out someone
+
+time off request
+

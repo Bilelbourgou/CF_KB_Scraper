@@ -1,0 +1,128 @@
+Title: What is the purpose of the Type and Drawing fields in the Work Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-purpose-of-the-type-and-drawing-fields-in-the-work-order/
+Module: Main
+================================================================================
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+< All Topics
+Main Work Orders What is the purpose of the Type and Drawing fields in the Work Order?
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+< All Topics
+Main Work Orders What is the purpose of the Type and Drawing fields in the Work Order?
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+< All Topics
+Main Work Orders What is the purpose of the Type and Drawing fields in the Work Order?
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+
+Main Work Orders What is the purpose of the Type and Drawing fields in the Work Order?
+
+Main Work Orders What is the purpose of the Type and Drawing fields in the Work Order?
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+
+What is the purpose of the Type and Drawing fields in the Work Order?
+
+The Type and Drawing fields in a Work Order are designed to serve as cross-references to your construction documents. These fields let you identify each Work Order directly to a sheet number or specific section of your construction plans.
+
+Example
+
+Imagine you’re working on a residential remodel and a Work Order is created to add new electrical outlets in the kitchen. By entering the corresponding Type (Electrical) and the Drawing (Sheet E-102), anyone reviewing the Work Order can quickly see the exact location and scope on the construction documents.
+
+Why is this important?
+
+Clarity: Ensures the field crew knows exactly where the work applies.
+
+Accountability: Reduces confusion between the customer, subcontractors, and your team.
+
+Efficiency: Saves time by minimizing back-and-forth communication—everyone can look at the same plan reference.
+
+Documentation: Keeps project records organized, especially when reviewing work after completion.
+
+ 
+
+In short, the Type and Drawing fields help bridge the gap between project documentation and the tasks your team executes onsite.
+
+The Type and Drawing fields in a Work Order are designed to serve as cross-references to your construction documents. These fields let you identify each Work Order directly to a sheet number or specific section of your construction plans.
+
+Imagine you’re working on a residential remodel and a Work Order is created to add new electrical outlets in the kitchen. By entering the corresponding Type (Electrical) and the Drawing (Sheet E-102), anyone reviewing the Work Order can quickly see the exact location and scope on the construction documents.
+
+Why is this important?
+
+Clarity: Ensures the field crew knows exactly where the work applies.
+
+Clarity: Ensures the field crew knows exactly where the work applies.
+
+Accountability: Reduces confusion between the customer, subcontractors, and your team.
+
+Accountability: Reduces confusion between the customer, subcontractors, and your team.
+
+Efficiency: Saves time by minimizing back-and-forth communication—everyone can look at the same plan reference.
+
+Efficiency: Saves time by minimizing back-and-forth communication—everyone can look at the same plan reference.
+
+Documentation: Keeps project records organized, especially when reviewing work after completion.
+
+Documentation: Keeps project records organized, especially when reviewing work after completion.
+
+In short, the Type and Drawing fields help bridge the gap between project documentation and the tasks your team executes onsite.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,92 @@
+Title: Can the project status be changed automatically? (from pending to completed) – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-the-project-status-be-changed-automatically-from-pending-to-completed/
+Module: Main
+================================================================================
+
+Can the project status be changed automatically? (from pending to completed)
+< All Topics
+Main Projects Can the project status be changed automatically? (from pending to completed)
+
+Can the project status be changed automatically? (from pending to completed)
+< All Topics
+Main Projects Can the project status be changed automatically? (from pending to completed)
+
+Can the project status be changed automatically? (from pending to completed)
+< All Topics
+Main Projects Can the project status be changed automatically? (from pending to completed)
+
+Can the project status be changed automatically? (from pending to completed)
+
+Can the project status be changed automatically? (from pending to completed)
+
+Main Projects Can the project status be changed automatically? (from pending to completed)
+
+Main Projects Can the project status be changed automatically? (from pending to completed)
+
+Can the project status be changed automatically? (from pending to completed)
+
+Can the project status be changed automatically? (from pending to completed)
+
+Can the project status be changed automatically? (from pending to completed)
+
+The Project Status cannot be changed automatically and is manually changed by the user after the project is completed. Click on the Completed icon at the Progress/Status bar or simple enter a Completion Date under Additional Details of your Project Details Section as shown below.
+
+To learn more about how to change the status of your Project, please read this article: How do I change and track the Status of my Projects? Can I modify the default Project Statuses that are provided?
+
+The Project Status cannot be changed automatically and is manually changed by the user after the project is completed. Click on the Completed icon at the Progress/Status bar or simple enter a Completion Date under Additional Details of your Project Details Section as shown below.
+
+To learn more about how to change the status of your Project, please read this article: How do I change and track the Status of my Projects? Can I modify the default Project Statuses that are provided?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

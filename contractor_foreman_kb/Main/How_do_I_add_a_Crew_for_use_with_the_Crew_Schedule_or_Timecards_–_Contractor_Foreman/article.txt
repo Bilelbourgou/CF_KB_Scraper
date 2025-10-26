@@ -1,0 +1,143 @@
+Title: How do I add a Crew for use with the Crew Schedule or Timecards? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-a-crew-for-use-with-the-crew-schedule-or-timecards/?seq_no=2
+Module: Main
+================================================================================
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+< All Topics
+Main Settings How do I add a Crew for use with the Crew Schedule or Timecards?
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+< All Topics
+Main Settings How do I add a Crew for use with the Crew Schedule or Timecards?
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+< All Topics
+Main Settings How do I add a Crew for use with the Crew Schedule or Timecards?
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+
+Main Settings How do I add a Crew for use with the Crew Schedule or Timecards?
+
+Main Settings How do I add a Crew for use with the Crew Schedule or Timecards?
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+
+How do I add a Crew for use with the Crew Schedule or Timecards?
+
+Being able to clock in multiple employees with just one click makes time tracking faster, easier, and more accurate. Instead of selecting each employee one by one, you can clock in your entire crew at once, saving valuable time—especially at the start of a busy workday. It also helps ensure that no one is missed and that all hours are recorded under the correct project.
+
+To clock in multiple people using the Crew Card in the Time Cards module, follow these steps:
+
+Go to the Time Cards module.
+Click on the Crew Card option.
+
+When you see the Employees field, click on it.
+
+At the top of the pop-up window, you will see a few tabs. Click on the one labeled My Crew.
+Select your crew from the list.
+
+Once selected, all employees included in that crew will be clocked in automatically, without the need to select each one individually.
+
+ 
+
+Tip: To learn more about how to create a crew in the Crew Schedule module (so it appears in Time Cards), please refer to the article:
+How to Create a Crew in the Crew Schedule Module
+
+Being able to clock in multiple employees with just one click makes time tracking faster, easier, and more accurate. Instead of selecting each employee one by one, you can clock in your entire crew at once, saving valuable time—especially at the start of a busy workday. It also helps ensure that no one is missed and that all hours are recorded under the correct project.
+
+To clock in multiple people using the Crew Card in the Time Cards module, follow these steps:
+
+Go to the Time Cards module.
+
+Click on the Crew Card option.
+
+When you see the Employees field, click on it.
+
+At the top of the pop-up window, you will see a few tabs. Click on the one labeled My Crew.
+
+Select your crew from the list.
+
+Once selected, all employees included in that crew will be clocked in automatically, without the need to select each one individually.
+
+Tip: To learn more about how to create a crew in the Crew Schedule module (so it appears in Time Cards), please refer to the article:
+How to Create a Crew in the Crew Schedule Module
+
+Was this article helpful?
+    
+Tags:
+crew and groups
+Crew Schedule
+Dispatch
+field crew
+field force
+field team
+how to create a crew?
+working group
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+crew and groups
+Crew Schedule
+Dispatch
+field crew
+field force
+field team
+how to create a crew?
+working group
+
+how to create a crew?
+

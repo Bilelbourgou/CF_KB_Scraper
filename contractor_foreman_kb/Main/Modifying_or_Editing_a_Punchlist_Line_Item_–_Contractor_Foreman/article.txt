@@ -1,0 +1,205 @@
+Title: Modifying or Editing a Punchlist Line Item – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/modifying-or-editing-a-punchlist-line-item/
+Module: Main
+================================================================================
+
+Modifying or Editing a Punchlist Line Item
+< All Topics
+Main Punchlists Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+< All Topics
+Main Punchlists Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+< All Topics
+Main Punchlists Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+
+Main Punchlists Modifying or Editing a Punchlist Line Item
+
+Main Punchlists Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+
+Overview: Purpose and Importance of Editing Punchlist Items
+
+Editing or modifying punchlist line items is a common and necessary process during the course of a construction project. As work progresses, site conditions change, or clarifications are made, the original details of a punchlist item may need to be updated. These updates ensure:
+
+Accuracy of documentation – The punchlist reflects the current state of work.
+Clear communication – Updates reach the correct assignees.
+Traceability – Each revision is intentional and can be reviewed if needed.
+
+Contractor Foreman allows for simple and controlled modifications to individual punchlist line items directly within the Punchlist record.
+
+Step-by-Step Instructions for Editing a Punchlist Line Item
+
+Step 1: Navigate to the Punchlists Module
+
+From the Main Menu, select Punchlists.
+
+Use the filters or search bar to locate the relevant Punchlist record.
+
+Click on the Punchlist Name or title to open the record.
+
+Step 2: Enter Edit Mode for the Punchlist
+
+Once inside the Punchlist, look to the upper right-hand corner of the screen.
+Click the Green Pencil Icon to activate Edit Mode for the entire Punchlist.
+
+Definition – Edit Mode:
+Edit Mode allows authorized users to change both high-level information (project, status, etc.) and individual punchlist items.
+
+Step 3: Scroll to the List of Punchlist Items
+
+Below the general information section of the Punchlist, you will find the list of all Punchlist Line Items.
+Each item appears in its own row or block, typically including fields such as Area, Description, Completion Date, Assigned To, and Status.
+
+Step 4: Modify the Punchlist Item Fields
+
+In the pop-up window, you can make edits to any of the following fields, depending on your permissions:
+
+Area – Update the physical location or description if the item was initially misidentified or relocated.
+Completion Date – Change the deadline based on scheduling changes or resubmissions.
+Assigned To – Reassign the item to another individual or company if responsibilities have changed.
+Description – Revise the issue or task description for greater clarity, accuracy, or to reflect scope changes.
+Attachments / Photos – Add or remove images to better document current site conditions.
+
+Summary of Navigation Path
+
+Menu > Punchlists > Open Punchlist > Green Pencil (Top Right) > Green Pencil (Line Item) > Edit Fields > Confirm > Submit
+
+This process ensures that Punchlist documentation remains accurate, up-to-date, and actionable throughout the project lifecycle.
+
+Modifying or Editing a Punchlist Line Item
+
+Modifying or Editing a Punchlist Line Item
+
+Overview: Purpose and Importance of Editing Punchlist Items
+
+Editing or modifying punchlist line items is a common and necessary process during the course of a construction project. As work progresses, site conditions change, or clarifications are made, the original details of a punchlist item may need to be updated. These updates ensure:
+
+Accuracy of documentation – The punchlist reflects the current state of work.
+
+Clear communication – Updates reach the correct assignees.
+
+Traceability – Each revision is intentional and can be reviewed if needed.
+
+Contractor Foreman allows for simple and controlled modifications to individual punchlist line items directly within the Punchlist record.
+
+Step-by-Step Instructions for Editing a Punchlist Line Item
+
+Step 1: Navigate to the Punchlists Module
+
+From the Main Menu, select Punchlists.
+
+Use the filters or search bar to locate the relevant Punchlist record.
+
+Click on the Punchlist Name or title to open the record.
+
+Step 2: Enter Edit Mode for the Punchlist
+
+Once inside the Punchlist, look to the upper right-hand corner of the screen.
+
+Click the Green Pencil Icon to activate Edit Mode for the entire Punchlist.
+
+Definition – Edit Mode:
+Edit Mode allows authorized users to change both high-level information (project, status, etc.) and individual punchlist items.
+
+Step 3: Scroll to the List of Punchlist Items
+
+Below the general information section of the Punchlist, you will find the list of all Punchlist Line Items.
+
+Each item appears in its own row or block, typically including fields such as Area, Description, Completion Date, Assigned To, and Status.
+
+Step 4: Modify the Punchlist Item Fields
+
+In the pop-up window, you can make edits to any of the following fields, depending on your permissions:
+
+Area – Update the physical location or description if the item was initially misidentified or relocated.
+
+Completion Date – Change the deadline based on scheduling changes or resubmissions.
+
+Assigned To – Reassign the item to another individual or company if responsibilities have changed.
+
+Description – Revise the issue or task description for greater clarity, accuracy, or to reflect scope changes.
+
+Attachments / Photos – Add or remove images to better document current site conditions.
+
+Summary of Navigation Path
+
+Menu > Punchlists > Open Punchlist > Green Pencil (Top Right) > Green Pencil (Line Item) > Edit Fields > Confirm > Submit
+
+This process ensures that Punchlist documentation remains accurate, up-to-date, and actionable throughout the project lifecycle.
+
+Was this article helpful?
+    
+Tags:
+Detail List
+Pick up list
+Punchlist
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Detail List
+Pick up list
+Punchlist
+

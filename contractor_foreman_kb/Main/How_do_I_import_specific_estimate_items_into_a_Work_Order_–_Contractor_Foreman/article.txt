@@ -1,0 +1,139 @@
+Title: How do I import specific estimate items into a Work Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-import-specific-estimate-items-into-a-work-order/
+Module: Main
+================================================================================
+
+How do I import specific estimate items into a Work Order?
+< All Topics
+Main Work Orders How do I import specific estimate items into a Work Order?
+
+How do I import specific estimate items into a Work Order?
+< All Topics
+Main Work Orders How do I import specific estimate items into a Work Order?
+
+How do I import specific estimate items into a Work Order?
+< All Topics
+Main Work Orders How do I import specific estimate items into a Work Order?
+
+How do I import specific estimate items into a Work Order?
+
+How do I import specific estimate items into a Work Order?
+
+Main Work Orders How do I import specific estimate items into a Work Order?
+
+Main Work Orders How do I import specific estimate items into a Work Order?
+
+How do I import specific estimate items into a Work Order?
+
+How do I import specific estimate items into a Work Order?
+
+How do I import specific estimate items into a Work Order?
+
+Contractor Foreman makes it easy to save time and avoid double entry by importing items directly from an Estimate into a Work Order.
+
+Here’s how to do it:
+
+Open the Work Order you want to edit.
+
+Scroll down to the Details section.
+
+Click on Add Item to Work Order.
+
+From the drop-down menu, select Import from Estimate.
+
+A pop-up window will appear on the right side of your screen.
+
+Browse through the Estimate and pick the item(s) you want to include in this Work Order.
+
+Click Save & Close, and you’re done.
+
+ 
+
+By importing from the Estimate, you’re keeping your records consistent and eliminating the need to re-type line items. This not only saves time but also reduces errors, since everything flows from the original Estimate you already built for the project.
+
+Contractor Foreman makes it easy to save time and avoid double entry by importing items directly from an Estimate into a Work Order.
+
+Here’s how to do it:
+
+Open the Work Order you want to edit.
+
+Open the Work Order you want to edit.
+
+Scroll down to the Details section.
+
+Scroll down to the Details section.
+
+Click on Add Item to Work Order.
+
+Click on Add Item to Work Order.
+
+From the drop-down menu, select Import from Estimate.
+
+From the drop-down menu, select Import from Estimate.
+
+A pop-up window will appear on the right side of your screen.
+
+A pop-up window will appear on the right side of your screen.
+
+Browse through the Estimate and pick the item(s) you want to include in this Work Order.
+
+Browse through the Estimate and pick the item(s) you want to include in this Work Order.
+
+Click Save & Close, and you’re done.
+
+Click Save & Close, and you’re done.
+
+By importing from the Estimate, you’re keeping your records consistent and eliminating the need to re-type line items. This not only saves time but also reduces errors, since everything flows from the original Estimate you already built for the project.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

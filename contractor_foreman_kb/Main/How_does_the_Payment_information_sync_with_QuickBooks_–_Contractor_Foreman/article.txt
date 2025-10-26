@@ -1,0 +1,88 @@
+Title: How does the Payment information sync with QuickBooks? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-does-the-payment-information-sync-with-quickbooks/
+Module: Main
+================================================================================
+
+How does the Payment information sync with QuickBooks?
+< All Topics
+Main Payments How does the Payment information sync with QuickBooks?
+
+How does the Payment information sync with QuickBooks?
+< All Topics
+Main Payments How does the Payment information sync with QuickBooks?
+
+How does the Payment information sync with QuickBooks?
+< All Topics
+Main Payments How does the Payment information sync with QuickBooks?
+
+How does the Payment information sync with QuickBooks?
+
+How does the Payment information sync with QuickBooks?
+
+Main Payments How does the Payment information sync with QuickBooks?
+
+Main Payments How does the Payment information sync with QuickBooks?
+
+How does the Payment information sync with QuickBooks?
+
+How does the Payment information sync with QuickBooks?
+
+How does the Payment information sync with QuickBooks?
+
+One of the benefits of integrating with QuickBooks is to avoid double entry. When you are connected to QuickBooks and you enter a Payment into either system, the information will sync to the other system as though you had manually created it there (assuming the Invoice has been added or can by at time of payment sync). If you are using WePay to accept online payments, an entry is created in Contractor Foreman and then the entry is synced to QuickBooks.
+
+One of the benefits of integrating with QuickBooks is to avoid double entry. When you are connected to QuickBooks and you enter a Payment into either system, the information will sync to the other system as though you had manually created it there (assuming the Invoice has been added or can by at time of payment sync). If you are using WePay to accept online payments, an entry is created in Contractor Foreman and then the entry is synced to QuickBooks.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						100%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

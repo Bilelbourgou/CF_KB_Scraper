@@ -1,0 +1,99 @@
+Title: Why Do We Cross-Reference a Change Order in the RFI Record? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/why-do-we-cross-reference-a-change-order-in-the-rfi-record-2/
+Module: Main
+================================================================================
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+< All Topics
+Main RFI & Notices Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+< All Topics
+Main RFI & Notices Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+< All Topics
+Main RFI & Notices Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Main RFI & Notices Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Main RFI & Notices Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Why Do We Cross-Reference a Change Order in the RFI Record?
+
+Cross-referencing a Change Order in an RFI (Request for Information) record is an essential best practice in project management because it helps establish a clear and traceable link between questions or clarifications raised during construction and the changes that result from them.
+
+Often, an RFI highlights missing information, conflicting drawings, or unforeseen site conditions. These issues, once clarified, may require an adjustment to the project’s scope, budget, or timeline, which is handled formally through a Change Order. Conversely, a Change Order might prompt a deeper question that must be resolved via an RFI before work proceeds.
+
+By using the cross-reference field, you ensure that your documentation is thorough and connected. This provides transparency across teams, helps avoid duplicate entries or confusion, and serves as an essential reference during audits, billing cycles, or when resolving disputes. It also supports accountability by showing exactly how and why decisions were made, and who was involved in approving those changes.
+
+In short, it’s a small step that makes a big difference in keeping your documentation clean, your communication aligned, and your project running smoothly.
+
+Cross-referencing a Change Order in an RFI (Request for Information) record is an essential best practice in project management because it helps establish a clear and traceable link between questions or clarifications raised during construction and the changes that result from them.
+
+Often, an RFI highlights missing information, conflicting drawings, or unforeseen site conditions. These issues, once clarified, may require an adjustment to the project’s scope, budget, or timeline, which is handled formally through a Change Order. Conversely, a Change Order might prompt a deeper question that must be resolved via an RFI before work proceeds.
+
+By using the cross-reference field, you ensure that your documentation is thorough and connected. This provides transparency across teams, helps avoid duplicate entries or confusion, and serves as an essential reference during audits, billing cycles, or when resolving disputes. It also supports accountability by showing exactly how and why decisions were made, and who was involved in approving those changes.
+
+In short, it’s a small step that makes a big difference in keeping your documentation clean, your communication aligned, and your project running smoothly.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

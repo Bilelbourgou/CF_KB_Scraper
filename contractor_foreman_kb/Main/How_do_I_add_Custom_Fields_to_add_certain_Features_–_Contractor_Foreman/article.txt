@@ -1,0 +1,91 @@
+Title: How do I add Custom Fields to add certain Features? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-custom-fields-to-add-certain-features/
+Module: Main
+================================================================================
+
+How do I add Custom Fields to add certain Features?
+< All Topics
+Main Getting Started How do I add Custom Fields to add certain Features?
+
+How do I add Custom Fields to add certain Features?
+< All Topics
+Main Getting Started How do I add Custom Fields to add certain Features?
+
+How do I add Custom Fields to add certain Features?
+< All Topics
+Main Getting Started How do I add Custom Fields to add certain Features?
+
+How do I add Custom Fields to add certain Features?
+
+How do I add Custom Fields to add certain Features?
+
+Main Getting Started How do I add Custom Fields to add certain Features?
+
+Main Getting Started How do I add Custom Fields to add certain Features?
+
+How do I add Custom Fields to add certain Features?
+
+How do I add Custom Fields to add certain Features?
+
+How do I add Custom Fields to add certain Features?
+
+Custom Fields is a great choice to add features into different modules. To do this, go to any module that you wish to start adding Custom Fields to from the Menu. Once there, you will see a gear icon on the top right and clicking that will take you to Settings of that module.
+
+Once here, scroll down to find Custom Fields. Simply drag and drop the items you wish to be added to the Custom Fields section and start building. It is similar to a Form Builder in the Contractor Foreman app.
+
+Custom Fields is a great choice to add features into different modules. To do this, go to any module that you wish to start adding Custom Fields to from the Menu. Once there, you will see a gear icon on the top right and clicking that will take you to Settings of that module.
+
+Once here, scroll down to find Custom Fields. Simply drag and drop the items you wish to be added to the Custom Fields section and start building. It is similar to a Form Builder in the Contractor Foreman app.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,178 @@
+Title: How do I add and modify the tasks in the Schedule? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-and-modify-the-tasks-in-the-schedule/
+Module: Main
+================================================================================
+
+How do I add and modify the tasks in the Schedule?
+< All Topics
+Main Schedule How do I add and modify the tasks in the Schedule?
+
+How do I add and modify the tasks in the Schedule?
+< All Topics
+Main Schedule How do I add and modify the tasks in the Schedule?
+
+How do I add and modify the tasks in the Schedule?
+< All Topics
+Main Schedule How do I add and modify the tasks in the Schedule?
+
+How do I add and modify the tasks in the Schedule?
+
+How do I add and modify the tasks in the Schedule?
+
+Main Schedule How do I add and modify the tasks in the Schedule?
+
+Main Schedule How do I add and modify the tasks in the Schedule?
+
+How do I add and modify the tasks in the Schedule?
+
+How do I add and modify the tasks in the Schedule?
+
+How do I add and modify the tasks in the Schedule?
+
+The Schedule Module allows you to add easily and modify tasks within the Gantt chart. To add a task to the schedule, navigate to the Schedule module from the Main Menu.
+
+Select the project for which you want to add tasks.
+
+If you are viewing the selected project for the first time in the Schedule module, you will be prompted to enter a Start Date and End Date for the project.
+
+Enter the desired date range and click Save. A Gantt chart will be generated with a sample task that spans the duration you provided. This will act as a placeholder to help you get started.
+
+Once the project is selected and the Gantt chart is generated, you can begin adding tasks. Click the + button in front of the project name. This will prompt you to enter task information in a pop-up form.
+
+Video Player
+00:00
+01:01
+
+In the form, you’ll be asked to fill in the following fields:
+
+Task Name: Enter a clear and descriptive name for the task.
+
+Description: Add any details or notes about the task.
+
+Assign Contractor: Select one or more contractors to assign to the task. If the task responsible is an Employee, select them here.
+
+Assign Employees: Choose employees whom will supervise the “Assigned Contractor”
+
+Task Type: Choose whether this is a regular task or a milestone (milestones have no duration).
+
+Progress: Set the task progress percentage (0% to 100%).
+
+Color: Choose the color for the task box in the Gantt chart for easy identification.
+
+Use ‘Scheduled/Planned’ to represent the actual duration of the project—what happened in reality.
+
+Use ‘Baseline/Actual’ to refer to the original plan of action.
+
+These terms are alternated and come from a third party, making them difficult to edit or change. We are aware of the misleading labeling, which is why we are presenting this clarification to ensure you have no issues using this module.
+
+Once you’ve entered all the task details, click Save. The task will now appear in your project’s Gantt chart.
+
+To add sub-tasks under a main task, click the + button in front of the task name. Enter the sub-task details just like adding a regular task. You can continue adding multiple levels of sub-tasks to break down the work further.
+
+To modify an Existing Task, In the Gantt chart, find the task you want to modify, double-click on the task name or the task box in the Gantt chart. This will open the task form, allowing you to make modifications. Modify the task details as needed, including the name, description, assigned contractors/employees, progress, dates, and other fields.
+
+Once you’ve made the necessary updates, click Save to apply the changes to the task.
+
+Adding and modifying tasks in Contractor Foreman’s schedule module is straightforward and flexible. You can assign contractors and employees, track progress, set milestones, and update task details easily. By utilizing the Gantt chart interface, you can visually manage your project timeline, ensuring tasks are on track and adjustments are made promptly as needed.
+
+The Schedule Module allows you to add easily and modify tasks within the Gantt chart. To add a task to the schedule, navigate to the Schedule module from the Main Menu.
+
+Select the project for which you want to add tasks.
+
+If you are viewing the selected project for the first time in the Schedule module, you will be prompted to enter a Start Date and End Date for the project.
+
+Enter the desired date range and click Save. A Gantt chart will be generated with a sample task that spans the duration you provided. This will act as a placeholder to help you get started.
+
+Once the project is selected and the Gantt chart is generated, you can begin adding tasks. Click the + button in front of the project name. This will prompt you to enter task information in a pop-up form.
+
+Video Player
+00:00
+01:01
+
+Use Up/Down Arrow keys to increase or decrease volume.
+
+In the form, you’ll be asked to fill in the following fields:
+
+Task Name: Enter a clear and descriptive name for the task.
+
+Description: Add any details or notes about the task.
+
+Assign Contractor: Select one or more contractors to assign to the task. If the task responsible is an Employee, select them here.
+
+Assign Employees: Choose employees whom will supervise the “Assigned Contractor”
+
+Task Type: Choose whether this is a regular task or a milestone (milestones have no duration).
+
+Progress: Set the task progress percentage (0% to 100%).
+
+Color: Choose the color for the task box in the Gantt chart for easy identification.
+
+Use ‘Scheduled/Planned’ to represent the actual duration of the project—what happened in reality.
+
+Use ‘Baseline/Actual’ to refer to the original plan of action.
+
+These terms are alternated and come from a third party, making them difficult to edit or change. We are aware of the misleading labeling, which is why we are presenting this clarification to ensure you have no issues using this module.
+
+Once you’ve entered all the task details, click Save. The task will now appear in your project’s Gantt chart.
+
+To add sub-tasks under a main task, click the + button in front of the task name. Enter the sub-task details just like adding a regular task. You can continue adding multiple levels of sub-tasks to break down the work further.
+
+To modify an Existing Task, In the Gantt chart, find the task you want to modify, double-click on the task name or the task box in the Gantt chart. This will open the task form, allowing you to make modifications. Modify the task details as needed, including the name, description, assigned contractors/employees, progress, dates, and other fields.
+
+Once you’ve made the necessary updates, click Save to apply the changes to the task.
+
+Adding and modifying tasks in Contractor Foreman’s schedule module is straightforward and flexible. You can assign contractors and employees, track progress, set milestones, and update task details easily. By utilizing the Gantt chart interface, you can visually manage your project timeline, ensuring tasks are on track and adjustments are made promptly as needed.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.8 out of 5 stars
+			10 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						10%
+					 					
+						3 Stars
+						 							
+						
+						20%
+					 					
+						2 Stars
+						 							
+						
+						10%
+					 					
+						1 Stars
+						 							
+						
+						60%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

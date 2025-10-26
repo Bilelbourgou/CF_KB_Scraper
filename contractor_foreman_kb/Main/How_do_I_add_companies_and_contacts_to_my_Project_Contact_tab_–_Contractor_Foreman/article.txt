@@ -1,0 +1,104 @@
+Title: How do I add companies and contacts to my Project Contact tab? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-companies-and-contacts-to-my-project-contact-tab/
+Module: Main
+================================================================================
+
+How do I add companies and contacts to my Project Contact tab?
+< All Topics
+Main Projects How do I add companies and contacts to my Project Contact tab?
+
+How do I add companies and contacts to my Project Contact tab?
+< All Topics
+Main Projects How do I add companies and contacts to my Project Contact tab?
+
+How do I add companies and contacts to my Project Contact tab?
+< All Topics
+Main Projects How do I add companies and contacts to my Project Contact tab?
+
+How do I add companies and contacts to my Project Contact tab?
+
+How do I add companies and contacts to my Project Contact tab?
+
+Main Projects How do I add companies and contacts to my Project Contact tab?
+
+Main Projects How do I add companies and contacts to my Project Contact tab?
+
+How do I add companies and contacts to my Project Contact tab?
+
+How do I add companies and contacts to my Project Contact tab?
+
+How do I add companies and contacts to my Project Contact tab?
+
+The Project Contact Tab in Contractor Foreman allows you to keep track of all the essential contacts associated with a particular project. The Contacts tab within a project is divided into three categories for better organization.
+
+Customer Contacts: These are the client or customer representatives involved in the project.
+Internal Contacts: These are your team members or employees working on the project, including project managers, estimators, and other internal staff.
+External Contacts: These include subcontractors, vendors, and other third parties associated with the project.
+
+To add contacts to a project, open the Project and Go to the Contacts Tab. Click on the Add Project Contact Button (represented by a person icon with a “+” sign)which is located at the top right of the Contacts tab.
+
+A new window will appear with a list of contacts from your Directory. Once you have selected all the contacts you wish to add, click Save. These contacts will now be associated with your project.
+
+The Project Contact Tab in Contractor Foreman allows you to keep track of all the essential contacts associated with a particular project. The Contacts tab within a project is divided into three categories for better organization.
+
+Customer Contacts: These are the client or customer representatives involved in the project.
+Internal Contacts: These are your team members or employees working on the project, including project managers, estimators, and other internal staff.
+External Contacts: These include subcontractors, vendors, and other third parties associated with the project.
+
+To add contacts to a project, open the Project and Go to the Contacts Tab. Click on the Add Project Contact Button (represented by a person icon with a “+” sign)which is located at the top right of the Contacts tab.
+
+A new window will appear with a list of contacts from your Directory. Once you have selected all the contacts you wish to add, click Save. These contacts will now be associated with your project.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

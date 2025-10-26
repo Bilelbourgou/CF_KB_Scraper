@@ -1,0 +1,167 @@
+Title: How do I post a payment for any service ticket? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-post-a-payment-for-any-service-ticket/
+Module: Main
+================================================================================
+
+How do I post a payment for any service ticket?
+< All Topics
+Main Service Tickets How do I post a payment for any service ticket?
+
+How do I post a payment for any service ticket?
+< All Topics
+Main Service Tickets How do I post a payment for any service ticket?
+
+How do I post a payment for any service ticket?
+< All Topics
+Main Service Tickets How do I post a payment for any service ticket?
+
+How do I post a payment for any service ticket?
+
+How do I post a payment for any service ticket?
+
+Main Service Tickets How do I post a payment for any service ticket?
+
+Main Service Tickets How do I post a payment for any service ticket?
+
+How do I post a payment for any service ticket?
+
+How do I post a payment for any service ticket?
+
+How do I post a payment for any service ticket?
+
+It’s important to understand that payments cannot be posted directly to a Service Ticket in Contractor Foreman. This functionality is intentionally not supported to maintain proper financial tracking and ensure all revenue is tied to invoices.
+
+How to Properly Post a Payment for a Service Ticket
+
+Since direct payments to Service Tickets are not possible, the correct workflow is as follows:
+
+Create an Invoice from the Service Ticket
+
+Open the Service Ticket.
+
+Use the “Create Invoice” option to generate an invoice for the services provided.
+
+Post the Payment Against the Invoice
+
+Once the customer’s payment has been received and confirmed, post it against the invoice that was generated for the Service Ticket.
+
+This ensures the payment is properly tracked in both your financial records and reporting.
+
+Why This Workflow Matters
+
+Keeps financial transactions organized and tied to invoices.
+
+Ensures accurate reporting and accounting.
+
+Creates a clear paper trail between service performed, invoice issued, and payment received.
+
+ 
+
+How to post a payment to an invoice?
+
+It’s important to understand that payments cannot be posted directly to a Service Ticket in Contractor Foreman. This functionality is intentionally not supported to maintain proper financial tracking and ensure all revenue is tied to invoices.
+
+How to Properly Post a Payment for a Service Ticket
+
+Since direct payments to Service Tickets are not possible, the correct workflow is as follows:
+
+Create an Invoice from the Service Ticket
+
+Open the Service Ticket.
+
+Use the “Create Invoice” option to generate an invoice for the services provided.
+
+Create an Invoice from the Service Ticket
+
+Open the Service Ticket.
+
+Open the Service Ticket.
+
+Use the “Create Invoice” option to generate an invoice for the services provided.
+
+Use the “Create Invoice” option to generate an invoice for the services provided.
+
+Post the Payment Against the Invoice
+
+Once the customer’s payment has been received and confirmed, post it against the invoice that was generated for the Service Ticket.
+
+This ensures the payment is properly tracked in both your financial records and reporting.
+
+Post the Payment Against the Invoice
+
+Once the customer’s payment has been received and confirmed, post it against the invoice that was generated for the Service Ticket.
+
+Once the customer’s payment has been received and confirmed, post it against the invoice that was generated for the Service Ticket.
+
+This ensures the payment is properly tracked in both your financial records and reporting.
+
+This ensures the payment is properly tracked in both your financial records and reporting.
+
+Why This Workflow Matters
+
+Keeps financial transactions organized and tied to invoices.
+
+Keeps financial transactions organized and tied to invoices.
+
+Ensures accurate reporting and accounting.
+
+Ensures accurate reporting and accounting.
+
+Creates a clear paper trail between service performed, invoice issued, and payment received.
+
+Creates a clear paper trail between service performed, invoice issued, and payment received.
+
+How to post a payment to an invoice?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

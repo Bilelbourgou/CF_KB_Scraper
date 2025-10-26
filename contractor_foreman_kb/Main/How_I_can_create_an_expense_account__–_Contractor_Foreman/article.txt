@@ -1,0 +1,88 @@
+Title: How I can create an expense account ? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-i-can-create-an-expense-account/
+Module: Main
+================================================================================
+
+How I can create an expense account ?
+< All Topics
+Main Expenses How I can create an expense account ?
+
+How I can create an expense account ?
+< All Topics
+Main Expenses How I can create an expense account ?
+
+How I can create an expense account ?
+< All Topics
+Main Expenses How I can create an expense account ?
+
+How I can create an expense account ?
+
+How I can create an expense account ?
+
+Main Expenses How I can create an expense account ?
+
+Main Expenses How I can create an expense account ?
+
+How I can create an expense account ?
+
+How I can create an expense account ?
+
+How I can create an expense account ?
+
+Creating an Expense account, also referred to as an Expense Category, varies depending if you are integrated with an accounting system such as QuickBooks or not. If you are integrated with an accounting system, the Expense account must be created within the accounting system. Although Contractor Foreman is able to show the list of Expense accounts that exist within your accounting system, we do not allow the account to be created within our system to help ensure that there are no conflicts when the changes sync.
+
+Creating an Expense account, also referred to as an Expense Category, varies depending if you are integrated with an accounting system such as QuickBooks or not. If you are integrated with an accounting system, the Expense account must be created within the accounting system. Although Contractor Foreman is able to show the list of Expense accounts that exist within your accounting system, we do not allow the account to be created within our system to help ensure that there are no conflicts when the changes sync.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

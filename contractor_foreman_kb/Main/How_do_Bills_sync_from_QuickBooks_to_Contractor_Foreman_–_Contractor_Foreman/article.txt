@@ -1,0 +1,272 @@
+Title: How do Bills sync from QuickBooks to Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-bills-sync-from-quickbooks-to-contractor-foreman/
+Module: Main
+================================================================================
+
+How do Bills sync from QuickBooks to Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How do Bills sync from QuickBooks to Contractor Foreman
+
+How do Bills sync from QuickBooks to Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How do Bills sync from QuickBooks to Contractor Foreman
+
+How do Bills sync from QuickBooks to Contractor Foreman
+< All Topics
+Main Contractor Foreman & QuickBooks How do Bills sync from QuickBooks to Contractor Foreman
+
+How do Bills sync from QuickBooks to Contractor Foreman
+
+How do Bills sync from QuickBooks to Contractor Foreman
+
+Main Contractor Foreman & QuickBooks How do Bills sync from QuickBooks to Contractor Foreman
+
+Main Contractor Foreman & QuickBooks How do Bills sync from QuickBooks to Contractor Foreman
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+How do Bills sync from QuickBooks to Contractor Foreman
+
+How do Bills sync from QuickBooks to Contractor Foreman
+
+How do Bills sync from QuickBooks to Contractor Foreman
+
+How Bills Transfer from QuickBooks to Contractor Foreman
+
+The integration between QuickBooks and Contractor Foreman allows for a two-way synchronization of bills, ensuring that your financial data remains aligned across both platforms. While many users are familiar with bills flowing from Contractor Foreman to QuickBooks, it’s equally important to understand how bills created in QuickBooks are transferred into Contractor Foreman—and how to do it properly.
+
+Critical Requirements for Proper Synchronization and Job Costing in Contractor Foreman
+
+There is a critical caveat: for the bill to be fully usable within Contractor Foreman—especially for job costing purposes—it must be entered into QuickBooks in a very specific way.
+
+When a bill is created in QuickBooks, the following general details are synchronized and appear correctly in Contractor Foreman:
+
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+Terms
+Bill Date
+Due Date
+Bill Number
+
+These details ensure that the basic structure of the bill is captured accurately across both platforms.
+
+The Two Ways to Enter Line Items in QuickBooks
+
+Once the general details are entered, QuickBooks presents two options for inputting the bill’s line items:
+
+Category Details
+Item Details
+1. Category Details – Not Recommended
+
+The Category Details section is the default and most commonly used method, especially by accountants. In this section, you select a general expense account (category) for each line item.
+
+While bills entered using Category Details will still sync into Contractor Foreman, some information will be missing in Contractor Foreman:
+
+Item type always will be “Other”
+There is no unit cost and there is no QTY, by default QTY is 1 and Unit Cost is the total amount
+No units in QuickBooks, means no units in Contractor Foreman.
+No cost code.
+
+With that in mind, there is a major issue:
+
+No Cost Codes will transfer, and the bill will be locked in Contractor Foreman, meaning you won’t be able to edit or assign cost codes manually afterward.
+
+This severely limits the ability to perform proper job costing and project financial tracking within Contractor Foreman.
+
+2. Item Details – Recommended for Proper Sync and Job Costing
+
+The second method is using the Item Details section. This is the preferred and recommended way to enter bills if you plan to integrate with Contractor Foreman.
+
+Why?
+
+In this section, instead of selecting categories, you select from your list of Products and Services in QuickBooks.
+These Products/Services are mapped to your Parent and Child Codes in Contractor Foreman.
+When entered this way, each line item carries over with the correct quantity, rate, total, and most importantly, the Cost Code.
+
+This structure allows Contractor Foreman to read and assign the data properly, giving you full access to itemized costs within the platform and enabling detailed job costing.
+
+What Transfers from QuickBooks
+
+By Category detail:
+
+The Basic Information:
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+Terms
+Bill Date
+Due Date
+Bill Number
+Item Name
+Total
+Description
+Attachments
+
+By Item detail:
+
+The Basic Information:
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+Terms
+Bill Date
+Due Date
+Bill Number
+What Does Not Transfer
+Item Name
+QTY
+Unit Cost
+Total
+Cost Code
+Description
+Attachments
+What does not transfer?
+
+By Category detail:
+
+Item Type
+QTY
+Unit Cost
+Unit
+Cost Code
+
+By Item detail:
+
+Item Type
+Unit
+Conclusion
+
+While syncing bills from QuickBooks to Contractor Foreman is possible, it requires discipline and consistency in how data is entered in QuickBooks. Failing to follow the proper structure will result in bills that are incomplete for project management purposes in Contractor Foreman. To maintain clean job costing and detailed project tracking, always use the Item Details section in QuickBooks and ensure that your products/services are properly mapped to Contractor Foreman cost codes.
+
+How Bills Transfer from QuickBooks to Contractor Foreman
+
+The integration between QuickBooks and Contractor Foreman allows for a two-way synchronization of bills, ensuring that your financial data remains aligned across both platforms. While many users are familiar with bills flowing from Contractor Foreman to QuickBooks, it’s equally important to understand how bills created in QuickBooks are transferred into Contractor Foreman—and how to do it properly.
+
+Critical Requirements for Proper Synchronization and Job Costing in Contractor Foreman
+
+There is a critical caveat: for the bill to be fully usable within Contractor Foreman—especially for job costing purposes—it must be entered into QuickBooks in a very specific way.
+
+When a bill is created in QuickBooks, the following general details are synchronized and appear correctly in Contractor Foreman:
+
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+
+These details ensure that the basic structure of the bill is captured accurately across both platforms.
+
+The Two Ways to Enter Line Items in QuickBooks
+
+Once the general details are entered, QuickBooks presents two options for inputting the bill’s line items:
+
+Category Details
+
+1. Category Details – Not Recommended
+
+The Category Details section is the default and most commonly used method, especially by accountants. In this section, you select a general expense account (category) for each line item.
+
+While bills entered using Category Details will still sync into Contractor Foreman, some information will be missing in Contractor Foreman:
+
+Item type always will be “Other”
+
+There is no unit cost and there is no QTY, by default QTY is 1 and Unit Cost is the total amount
+
+No units in QuickBooks, means no units in Contractor Foreman.
+
+With that in mind, there is a major issue:
+
+No Cost Codes will transfer, and the bill will be locked in Contractor Foreman, meaning you won’t be able to edit or assign cost codes manually afterward.
+
+This severely limits the ability to perform proper job costing and project financial tracking within Contractor Foreman.
+
+2. Item Details – Recommended for Proper Sync and Job Costing
+
+The second method is using the Item Details section. This is the preferred and recommended way to enter bills if you plan to integrate with Contractor Foreman.
+
+In this section, instead of selecting categories, you select from your list of Products and Services in QuickBooks.
+
+These Products/Services are mapped to your Parent and Child Codes in Contractor Foreman.
+
+When entered this way, each line item carries over with the correct quantity, rate, total, and most importantly, the Cost Code.
+
+This structure allows Contractor Foreman to read and assign the data properly, giving you full access to itemized costs within the platform and enabling detailed job costing.
+
+What Transfers from QuickBooks
+
+By Category detail:
+
+The Basic Information:
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+Terms
+Bill Date
+Due Date
+Bill Number
+
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+
+The Basic Information:
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+Terms
+Bill Date
+Due Date
+Bill Number
+What Does Not Transfer
+
+Supplier (interpreted as Vendor or Subcontractor in Contractor Foreman)
+
+What Does Not Transfer
+
+What does not transfer?
+
+By Category detail:
+
+While syncing bills from QuickBooks to Contractor Foreman is possible, it requires discipline and consistency in how data is entered in QuickBooks. Failing to follow the proper structure will result in bills that are incomplete for project management purposes in Contractor Foreman. To maintain clean job costing and detailed project tracking, always use the Item Details section in QuickBooks and ensure that your products/services are properly mapped to Contractor Foreman cost codes.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

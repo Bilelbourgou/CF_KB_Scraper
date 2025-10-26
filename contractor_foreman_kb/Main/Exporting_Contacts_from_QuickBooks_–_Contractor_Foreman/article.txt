@@ -1,0 +1,116 @@
+Title: Exporting Contacts from QuickBooks – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/exporting-contacts-from-quickbooks/?seq_no=2
+Module: Main
+================================================================================
+
+Exporting Contacts from QuickBooks
+< All Topics
+Main Getting Started Exporting Contacts from QuickBooks
+
+Exporting Contacts from QuickBooks
+< All Topics
+Main Getting Started Exporting Contacts from QuickBooks
+
+Exporting Contacts from QuickBooks
+< All Topics
+Main Getting Started Exporting Contacts from QuickBooks
+
+Exporting Contacts from QuickBooks
+
+Exporting Contacts from QuickBooks
+
+Main Getting Started Exporting Contacts from QuickBooks
+
+Main Getting Started Exporting Contacts from QuickBooks
+
+Exporting Contacts from QuickBooks
+
+Exporting Contacts from QuickBooks
+
+Exporting Contacts from QuickBooks
+
+Contacts are automatically imported during the integration process between Contractor Foreman and QuickBooks Online.
+
+However, if you do not plan to integrate both platforms and still want to bring your contacts from QuickBooks Online into Contractor Foreman, follow these steps:
+
+Export your contacts from QuickBooks Online to an Excel file.
+Download the Contractor Foreman Import Template from the directory (as shown in the screenshot below, and per contact type).
+
+Copy and paste the contact information from your QuickBooks Excel file into the Contractor Foreman import template.
+Import the CSV file into Contractor Foreman following the instructions in this article:  How to import contacts to Contractor Foreman
+
+Tip:
+For detailed instructions on how to export your contacts to Excel in QuickBooks Online, please refer to the article linked below.
+
+QuickBooks, how to export Contacts?
+
+Contacts are automatically imported during the integration process between Contractor Foreman and QuickBooks Online.
+
+However, if you do not plan to integrate both platforms and still want to bring your contacts from QuickBooks Online into Contractor Foreman, follow these steps:
+
+Export your contacts from QuickBooks Online to an Excel file.
+
+Download the Contractor Foreman Import Template from the directory (as shown in the screenshot below, and per contact type).
+
+Copy and paste the contact information from your QuickBooks Excel file into the Contractor Foreman import template.
+
+Import the CSV file into Contractor Foreman following the instructions in this article:  How to import contacts to Contractor Foreman
+
+Tip:
+For detailed instructions on how to export your contacts to Excel in QuickBooks Online, please refer to the article linked below.
+
+QuickBooks, how to export Contacts?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.6 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						25%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						75%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

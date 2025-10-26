@@ -1,0 +1,516 @@
+Title: Submittal Approvals in Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/submittal-approvals-in-contractor-foreman/
+Module: Main
+================================================================================
+
+Submittal Approvals in Contractor Foreman
+< All Topics
+Main Submittals Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+< All Topics
+Main Submittals Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+< All Topics
+Main Submittals Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+Main Submittals Submittal Approvals in Contractor Foreman
+
+Main Submittals Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+The approval process is a critical part of submittal management, ensuring that all documents are thoroughly reviewed before materials or systems are purchased, installed, or constructed. Contractor Foreman uses a two-step approval process, internal and external. to promote quality control and align internal project teams with third-party stakeholders like architects, engineers, or consultants.
+
+Following this structured workflow helps avoid costly errors, ensures compliance with project requirements, and keeps all parties accountable throughout the lifecycle of each submittal.
+
+Open the Submittals Section
+
+Start by navigating to the Submittals module where you can access and manage your existing records.
+
+●       From the Main Menu, go to:
+Menu > Submittals
+
+This opens your list of all project submittals, showing current statuses, titles, and due dates.
+
+Locate and Open the Submittal You Want to Send
+
+From the Submittals list:
+
+●       Scroll or search for the specific submittal you wish to email.
+
+
+
+●       Click directly on the submittal title to open its full detailed view.
+
+Internal Approval
+
+Before any submittal is sent out to external stakeholders, it should pass through an internal review phase. This internal approval acts as a quality assurance checkpoint, allowing project managers or other designated reviewers to verify completeness and accuracy.
+
+How to Send for Internal Approval:
+
+●       Inside the Submittal view, click “Send to Internal Approver.”
+
+
+
+●       This action triggers an email notification to the assigned internal reviewer.
+
+ What Happens Next:
+
+●       The internal approver receives the notification and opens the submittal via a secure link or by logging into Contractor Foreman.
+
+
+●       They carefully review:
+
+
+○       All submittal item fields (product names, item numbers, descriptions)
+
+
+○       Attached files and supporting documents
+
+
+○       Any notes or project references
+
+Internal Approver Options:
+
+●       Approve the submittal internally, signaling it’s ready to move forward.
+
+
+●       Request revisions, if any information is incomplete, unclear, or inaccurate.
+
+
+External Approval
+
+Once the internal approval is completed, the submittal is ready to be sent to external stakeholders, such as architects, engineers, consultants, or owner representatives, for final approval.
+
+How to Submit Externally:
+
+●       From the same submittal screen, click the three-dot menu (also called the “Actions” menu).
+
+
+●       Select “Submit for Online Approval.”
+
+This launches the external review process. The designated external reviewers will receive an email invitation to review the submittal through their dedicated approval portal.
+
+What the External Reviewer Can Do:
+
+●       Review all included items and documentation
+
+
+●       Approve the submittal without changes
+
+
+●       OR reject the submittal, often including comments or required revisions
+
+Handling a Rejected Submittal
+
+If an external reviewer rejects a submittal, it’s important to preserve the integrity of the original record and follow a defined revision path.
+
+Important: Do NOT modify the original submittal. Doing so erases historical context and can lead to confusion or compliance issues.
+
+Instead, follow this process:
+Create a Copy of the rejected submittal:
+
+
+○       Use the “Copy” option from the submittals list or Actions menu.
+
+
+Rename the Copy clearly to reflect its revision status:
+
+
+○       Example: “Submittal A – Rev 1” or “Submittal 103 – Revised per Architect Comments”
+
+
+
+
+●       Make Necessary Revisions:
+
+
+○       Update item descriptions, spec sections, or any requested fields
+
+
+○       Attach missing or corrected documents
+
+
+●       Repeat the Approval Process:
+
+
+○       First, send for Internal Approval to verify the revision
+
+
+○       Then submit the revised copy for External Approval
+
+
+
+Tracking Rejected Submittals
+
+Contractor Foreman includes a “Requiring Attention” section within the Submittals module. This area is designed to help project teams keep an eye on any submittals or submittal items that were rejected or marked for revision.
+
+●       Rejected items will be flagged and categorized, so you can quickly locate them.
+
+
+
+●       Regularly reviewing this section helps ensure no item falls through the cracks.
+
+Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+Submittal Approvals in Contractor Foreman
+
+The approval process is a critical part of submittal management, ensuring that all documents are thoroughly reviewed before materials or systems are purchased, installed, or constructed. Contractor Foreman uses a two-step approval process, internal and external. to promote quality control and align internal project teams with third-party stakeholders like architects, engineers, or consultants.
+
+The approval process is a critical part of submittal management, ensuring that all documents are thoroughly reviewed before materials or systems are purchased, installed, or constructed. Contractor Foreman uses a two-step approval process, internal and external. to promote quality control and align internal project teams with third-party stakeholders like architects, engineers, or consultants.
+
+Following this structured workflow helps avoid costly errors, ensures compliance with project requirements, and keeps all parties accountable throughout the lifecycle of each submittal.
+
+Following this structured workflow helps avoid costly errors, ensures compliance with project requirements, and keeps all parties accountable throughout the lifecycle of each submittal.
+
+Open the Submittals Section
+
+Open the Submittals Section
+
+Start by navigating to the Submittals module where you can access and manage your existing records.
+
+Start by navigating to the Submittals module where you can access and manage your existing records.
+
+●       From the Main Menu, go to:
+Menu > Submittals
+
+●       From the Main Menu, go to:
+Menu > Submittals
+
+From the Main Menu, go to:
+Menu > Submittals
+
+This opens your list of all project submittals, showing current statuses, titles, and due dates.
+
+This opens your list of all project submittals, showing current statuses, titles, and due dates.
+
+Locate and Open the Submittal You Want to Send
+
+Locate and Open the Submittal You Want to Send
+
+From the Submittals list:
+
+From the Submittals list:
+
+●       Scroll or search for the specific submittal you wish to email.
+
+●       Scroll or search for the specific submittal you wish to email.
+
+Scroll or search for the specific submittal you wish to email.
+
+●       Click directly on the submittal title to open its full detailed view.
+
+●       Click directly on the submittal title to open its full detailed view.
+
+Click directly on the submittal title to open its full detailed view.
+
+Internal Approval
+
+Internal Approval
+
+Before any submittal is sent out to external stakeholders, it should pass through an internal review phase. This internal approval acts as a quality assurance checkpoint, allowing project managers or other designated reviewers to verify completeness and accuracy.
+
+Before any submittal is sent out to external stakeholders, it should pass through an internal review phase. This internal approval acts as a quality assurance checkpoint, allowing project managers or other designated reviewers to verify completeness and accuracy.
+
+How to Send for Internal Approval:
+
+How to Send for Internal Approval:
+
+How to Send for Internal Approval:
+
+●       Inside the Submittal view, click “Send to Internal Approver.”
+
+●       Inside the Submittal view, click “Send to Internal Approver.”
+
+Inside the Submittal view, click “Send to Internal Approver.”
+
+●       This action triggers an email notification to the assigned internal reviewer.
+
+●       This action triggers an email notification to the assigned internal reviewer.
+
+This action triggers an email notification to the assigned internal reviewer.
+
+What Happens Next:
+
+What Happens Next:
+
+What Happens Next:
+
+●       The internal approver receives the notification and opens the submittal via a secure link or by logging into Contractor Foreman.
+
+●       The internal approver receives the notification and opens the submittal via a secure link or by logging into Contractor Foreman.
+
+The internal approver receives the notification and opens the submittal via a secure link or by logging into Contractor Foreman.
+
+●       They carefully review:
+
+●       They carefully review:
+
+They carefully review:
+
+○       All submittal item fields (product names, item numbers, descriptions)
+
+○       All submittal item fields (product names, item numbers, descriptions)
+
+All submittal item fields (product names, item numbers, descriptions)
+
+○       Attached files and supporting documents
+
+○       Attached files and supporting documents
+
+Attached files and supporting documents
+
+○       Any notes or project references
+
+○       Any notes or project references
+
+Any notes or project references
+
+Internal Approver Options:
+
+Internal Approver Options:
+
+Internal Approver Options:
+
+●       Approve the submittal internally, signaling it’s ready to move forward.
+
+●       Approve the submittal internally, signaling it’s ready to move forward.
+
+Approve the submittal internally
+
+, signaling it’s ready to move forward.
+
+●       Request revisions, if any information is incomplete, unclear, or inaccurate.
+
+●       Request revisions, if any information is incomplete, unclear, or inaccurate.
+
+Request revisions
+
+, if any information is incomplete, unclear, or inaccurate.
+
+External Approval
+
+External Approval
+
+External Approval
+
+Once the internal approval is completed, the submittal is ready to be sent to external stakeholders, such as architects, engineers, consultants, or owner representatives, for final approval.
+
+Once the internal approval is completed, the submittal is ready to be sent to external stakeholders, such as architects, engineers, consultants, or owner representatives, for final approval.
+
+How to Submit Externally:
+
+How to Submit Externally:
+
+How to Submit Externally:
+
+●       From the same submittal screen, click the three-dot menu (also called the “Actions” menu).
+
+●       From the same submittal screen, click the three-dot menu (also called the “Actions” menu).
+
+From the same submittal screen, click the three-dot menu (also called the “Actions” menu).
+
+●       Select “Submit for Online Approval.”
+
+●       Select “Submit for Online Approval.”
+
+Select “Submit for Online Approval.”
+
+This launches the external review process. The designated external reviewers will receive an email invitation to review the submittal through their dedicated approval portal.
+
+This launches the external review process. The designated external reviewers will receive an email invitation to review the submittal through their dedicated approval portal.
+
+What the External Reviewer Can Do:
+
+What the External Reviewer Can Do:
+
+What the External Reviewer Can Do:
+
+●       Review all included items and documentation
+
+●       Review all included items and documentation
+
+Review all included items and documentation
+
+●       Approve the submittal without changes
+
+●       Approve the submittal without changes
+
+Approve the submittal without changes
+
+●       OR reject the submittal, often including comments or required revisions
+
+●       OR reject the submittal, often including comments or required revisions
+
+reject the submittal, often including comments or required revisions
+
+Handling a Rejected Submittal
+
+Handling a Rejected Submittal
+
+Handling a Rejected Submittal
+
+If an external reviewer rejects a submittal, it’s important to preserve the integrity of the original record and follow a defined revision path.
+
+If an external reviewer rejects a submittal, it’s important to preserve the integrity of the original record and follow a defined revision path.
+
+Important: Do NOT modify the original submittal. Doing so erases historical context and can lead to confusion or compliance issues.
+
+Important: Do NOT modify the original submittal. Doing so erases historical context and can lead to confusion or compliance issues.
+
+Do NOT modify the original submittal. Doing so erases historical context and can lead to confusion or compliance issues.
+
+Instead, follow this process:
+
+Instead, follow this process:
+
+Instead, follow this process:
+
+Create a Copy of the rejected submittal:
+
+Create a Copy of the rejected submittal:
+
+of the rejected submittal:
+
+○       Use the “Copy” option from the submittals list or Actions menu.
+
+○       Use the “Copy” option from the submittals list or Actions menu.
+
+Use the “Copy” option from the submittals list or Actions menu.
+
+Rename the Copy clearly to reflect its revision status:
+
+Rename the Copy clearly to reflect its revision status:
+
+clearly to reflect its revision status:
+
+○       Example: “Submittal A – Rev 1” or “Submittal 103 – Revised per Architect Comments”
+
+○       Example: “Submittal A – Rev 1” or “Submittal 103 – Revised per Architect Comments”
+
+Example: “Submittal A – Rev 1” or “Submittal 103 – Revised per Architect Comments”
+
+●       Make Necessary Revisions:
+
+●       Make Necessary Revisions:
+
+Make Necessary Revisions
+
+○       Update item descriptions, spec sections, or any requested fields
+
+○       Update item descriptions, spec sections, or any requested fields
+
+Update item descriptions, spec sections, or any requested fields
+
+○       Attach missing or corrected documents
+
+○       Attach missing or corrected documents
+
+Attach missing or corrected documents
+
+●       Repeat the Approval Process:
+
+●       Repeat the Approval Process:
+
+Repeat the Approval Process
+
+○       First, send for Internal Approval to verify the revision
+
+○       First, send for Internal Approval to verify the revision
+
+First, send for Internal Approval to verify the revision
+
+○       Then submit the revised copy for External Approval
+
+○       Then submit the revised copy for External Approval
+
+Then submit the revised copy for External Approval
+
+Tracking Rejected Submittals
+
+Tracking Rejected Submittals
+
+Tracking Rejected Submittals
+
+Contractor Foreman includes a “Requiring Attention” section within the Submittals module. This area is designed to help project teams keep an eye on any submittals or submittal items that were rejected or marked for revision.
+
+Contractor Foreman includes a “Requiring Attention” section within the Submittals module. This area is designed to help project teams keep an eye on any submittals or submittal items that were rejected or marked for revision.
+
+●       Rejected items will be flagged and categorized, so you can quickly locate them.
+
+●       Rejected items will be flagged and categorized, so you can quickly locate them.
+
+Rejected items will be flagged and categorized, so you can quickly locate them.
+
+●       Regularly reviewing this section helps ensure no item falls through the cracks.
+
+●       Regularly reviewing this section helps ensure no item falls through the cracks.
+
+Regularly reviewing this section helps ensure no item falls through the cracks.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

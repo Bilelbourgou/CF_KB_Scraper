@@ -1,0 +1,192 @@
+Title: How to sync the Contractor Foreman Calendar with Outlook or Google? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-sync-cf-calendar-with-outlook-or-google/
+Module: Main
+================================================================================
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+< All Topics
+Main Calendar How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+< All Topics
+Main Calendar How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+< All Topics
+Main Calendar How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+Main Calendar How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+Main Calendar How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+How to sync the Contractor Foreman Calendar with Outlook or Google?
+
+The Calendar in Contractor Foreman is a powerful tool designed to help you keep track of important activities and deadlines across multiple modules — all in one place.
+
+You can view items such as:
+
+To-Do’s
+Projects
+Service Tickets
+Punch Lists
+Inspections
+Safety Meetings
+Sales Activities
+Work Orders & Renewals
+How to View Calendar Items
+
+To display these records on your Contractor Foreman Calendar:
+
+Go to Menu → Calendar.
+On the top left corner, open the dropdown menu.
+Select the items or modules you wish to view on the calendar.
+
+This allows you to focus only on the activities that matter most to you at any given time.
+
+Syncing with Google or Outlook Calendars
+
+For even better organization, you can sync your Contractor Foreman calendar with Google or Outlook.
+To do so:
+
+Navigate to Main Menu → Settings & Support → Settings → System Settings → Integrations.
+Under Calendar Settings, choose your preferred integration:
+Gmail
+Outlook.com
+Outlook 365
+
+Once connected, your calendars will stay in sync automatically.
+
+What Information Syncs
+
+It’s important to understand what data gets shared between calendars:
+
+Events created in Contractor Foreman (under Calendar Entries) will sync to your Google or Outlook calendar.
+Meetings created in Outlook or Gmail will sync back into Contractor Foreman.
+Deadlines for To-Do lists, Estimates, or other modules will not sync — only Calendar Entries (Events) are included in the integration.
+
+Tip:
+
+Keep your calendar updated with real events to ensure your entire team stays coordinated, whether they’re using Contractor Foreman, Google Calendar, or Outlook.
+
+The Calendar in Contractor Foreman is a powerful tool designed to help you keep track of important activities and deadlines across multiple modules — all in one place.
+
+You can view items such as:
+
+Sales Activities
+
+Work Orders & Renewals
+
+How to View Calendar Items
+
+To display these records on your Contractor Foreman Calendar:
+
+Go to Menu → Calendar.
+
+On the top left corner, open the dropdown menu.
+
+Select the items or modules you wish to view on the calendar.
+
+This allows you to focus only on the activities that matter most to you at any given time.
+
+Syncing with Google or Outlook Calendars
+
+For even better organization, you can sync your Contractor Foreman calendar with Google or Outlook.
+To do so:
+
+Navigate to Main Menu → Settings & Support → Settings → System Settings → Integrations.
+
+Under Calendar Settings, choose your preferred integration:
+
+Gmail
+Outlook.com
+Outlook 365
+
+Once connected, your calendars will stay in sync automatically.
+
+What Information Syncs
+
+It’s important to understand what data gets shared between calendars:
+
+Events created in Contractor Foreman (under Calendar Entries) will sync to your Google or Outlook calendar.
+
+Meetings created in Outlook or Gmail will sync back into Contractor Foreman.
+
+Deadlines for To-Do lists, Estimates, or other modules will not sync — only Calendar Entries (Events) are included in the integration.
+
+Keep your calendar updated with real events to ensure your entire team stays coordinated, whether they’re using Contractor Foreman, Google Calendar, or Outlook.
+
+Was this article helpful?
+    
+Tags:
+email integration
+Gmail
+Outlook
+Outlook 365
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.3 out of 5 stars
+			10 ratings		 					
+						5 Stars
+						 							
+						
+						20%
+					 					
+						4 Stars
+						 							
+						
+						10%
+					 					
+						3 Stars
+						 							
+						
+						10%
+					 					
+						2 Stars
+						 							
+						
+						10%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+email integration
+Gmail
+Outlook
+Outlook 365
+
+email integration
+

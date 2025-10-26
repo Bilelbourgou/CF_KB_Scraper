@@ -1,0 +1,167 @@
+Title: How do I enter Terms & Conditions for a Work Order and why is this beneficial? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-enter-terms-conditions-for-a-work-order-and-why-is-this-beneficial/
+Module: Main
+================================================================================
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+< All Topics
+Main Work Orders How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+< All Topics
+Main Work Orders How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+< All Topics
+Main Work Orders How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+Main Work Orders How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+Main Work Orders How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+How do I enter Terms & Conditions for a Work Order and why is this beneficial?
+
+Adding Terms & Conditions to your Work Orders is more than just a formality, it’s a way to set clear expectations, protect your company legally, and ensure all parties involved are aligned. By specifying payment terms, warranty details, inclusions, and exclusions, you reduce the chances of disputes and build trust with your clients.
+
+Why are Terms & Conditions important?
+
+Clarity: Everyone involved understands the scope, responsibilities, and limitations.
+
+Protection: Provides a legal safeguard in case of disagreements.
+
+Consistency: Ensures that every Work Order follows the same professional standard.
+
+Professionalism: Shows clients that your company has a structured and reliable process.
+
+How to enter Terms & Conditions
+
+Open the Work Order.
+
+On the left-hand panel, click on the Terms section.
+
+Enter your project-specific Terms & Conditions directly into the provided field.
+
+Setting Default Terms & Conditions
+
+If your company uses the same Terms & Conditions across all Work Orders, you can save time by setting them as defaults:
+
+Click on the gear icon at the top-right corner of the screen (below the user’s name).
+
+Navigate to Work Order Settings.
+
+Enter your standard Terms & Conditions so they automatically populate in every new Work Order.
+
+This flexibility allows you to either customize terms per project or maintain consistent terms company-wide, depending on your needs.
+
+Adding Terms & Conditions to your Work Orders is more than just a formality, it’s a way to set clear expectations, protect your company legally, and ensure all parties involved are aligned. By specifying payment terms, warranty details, inclusions, and exclusions, you reduce the chances of disputes and build trust with your clients.
+
+Why are Terms & Conditions important?
+
+Clarity: Everyone involved understands the scope, responsibilities, and limitations.
+
+Clarity: Everyone involved understands the scope, responsibilities, and limitations.
+
+Protection: Provides a legal safeguard in case of disagreements.
+
+Protection: Provides a legal safeguard in case of disagreements.
+
+Consistency: Ensures that every Work Order follows the same professional standard.
+
+Consistency: Ensures that every Work Order follows the same professional standard.
+
+Professionalism: Shows clients that your company has a structured and reliable process.
+
+Professionalism: Shows clients that your company has a structured and reliable process.
+
+How to enter Terms & Conditions
+
+Open the Work Order.
+
+Open the Work Order.
+
+On the left-hand panel, click on the Terms section.
+
+On the left-hand panel, click on the Terms section.
+
+Enter your project-specific Terms & Conditions directly into the provided field.
+
+Enter your project-specific Terms & Conditions directly into the provided field.
+
+Setting Default Terms & Conditions
+
+If your company uses the same Terms & Conditions across all Work Orders, you can save time by setting them as defaults:
+
+Click on the gear icon at the top-right corner of the screen (below the user’s name).
+
+Click on the gear icon at the top-right corner of the screen (below the user’s name).
+
+Navigate to Work Order Settings.
+
+Navigate to Work Order Settings.
+
+Enter your standard Terms & Conditions so they automatically populate in every new Work Order.
+
+Enter your standard Terms & Conditions so they automatically populate in every new Work Order.
+
+This flexibility allows you to either customize terms per project or maintain consistent terms company-wide, depending on your needs.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

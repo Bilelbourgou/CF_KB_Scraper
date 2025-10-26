@@ -1,0 +1,193 @@
+Title: Do I create Bills in Contractor Foreman or QuickBooks? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/do-i-create-bills-in-contractor-foreman-or-quickbooks/
+Module: Main
+================================================================================
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+< All Topics
+Main Contractor Foreman & QuickBooks Do I create Bills in Contractor Foreman or QuickBooks?
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+< All Topics
+Main Contractor Foreman & QuickBooks Do I create Bills in Contractor Foreman or QuickBooks?
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+< All Topics
+Main Contractor Foreman & QuickBooks Do I create Bills in Contractor Foreman or QuickBooks?
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+
+Main Contractor Foreman & QuickBooks Do I create Bills in Contractor Foreman or QuickBooks?
+
+Main Contractor Foreman & QuickBooks Do I create Bills in Contractor Foreman or QuickBooks?
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Contractor Foreman & QuickBooks
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+
+Do I create Bills in Contractor Foreman or QuickBooks?
+
+Why Entering Bills in Contractor Foreman Is the Recommended Workflow
+
+When managing construction projects, having a clear and traceable financial trail is crucial—not just for accounting purposes, but for accurate tracking of work progress, vendor commitments, and remaining budgets. That’s why entering bills directly into Contractor Foreman is the recommended workflow, even if you’re using QuickBooks for accounting.
+
+Let’s explore why this approach is more effective and what is lost when bills are only created in QuickBooks.
+
+Contractor Foreman Enables Smart Workflows
+
+Contractor Foreman isn’t just a place to record costs, it offers powerful workflow, based tools that go far beyond simple data entry. Two of the most valuable workflows include:
+
+Subcontracts
+Purchase Orders (POs)
+Subcontracts Workflow
+
+When a bill is created in Contractor Foreman and tied to a Subcontract, the system tracks how much a subcontractor has invoiced to date and how much remains in the contract.
+
+This gives your team a clear, real-time view of subcontractor performance, billing status, and any potential overbilling.
+
+Purchase Orders Workflow
+
+Similarly, when you generate a Bill from a Purchase Order, the platform tracks how much of the order has been billed, received, or is still pending.
+
+This is especially useful for monitoring materials delivered on-site and making sure you don’t overpay for items not yet received.
+
+Both workflows make project financial management easier, more accurate, and more accountable.
+
+What Happens When Bills Are Entered Only in QuickBooks
+
+While it’s possible to create bills in QuickBooks and sync them into Contractor Foreman, doing so bypasses the subcontract and PO workflows.
+
+As a result:
+
+No link is created between the bill and the related subcontract.
+No connection is made between the bill and the purchase order it’s supposed to pay against.
+
+This disconnect means that:
+
+Subcontracts lose their value as a tracking tool.
+Purchase Orders cannot be properly reconciled.
+
+Effectively, these critical project management tools become obsolete if bills are entered solely in QuickBooks.
+
+Conclusion
+
+To get the most value out of both platforms:
+
+Create and manage your bills in Contractor Foreman.
+Let Contractor Foreman sync those bills over to QuickBooks for accounting purposes.
+Use Subcontracts and POs as tracking tools—not just documentation.
+
+By following this process, you ensure complete traceability, better cost control, and a much more powerful integration between your field operations and financial systems.
+
+Why Entering Bills in Contractor Foreman Is the Recommended Workflow
+
+When managing construction projects, having a clear and traceable financial trail is crucial—not just for accounting purposes, but for accurate tracking of work progress, vendor commitments, and remaining budgets. That’s why entering bills directly into Contractor Foreman is the recommended workflow, even if you’re using QuickBooks for accounting.
+
+Let’s explore why this approach is more effective and what is lost when bills are only created in QuickBooks.
+
+Contractor Foreman Enables Smart Workflows
+
+Contractor Foreman isn’t just a place to record costs, it offers powerful workflow, based tools that go far beyond simple data entry. Two of the most valuable workflows include:
+
+Purchase Orders (POs)
+
+Subcontracts Workflow
+
+When a bill is created in Contractor Foreman and tied to a Subcontract, the system tracks how much a subcontractor has invoiced to date and how much remains in the contract.
+
+This gives your team a clear, real-time view of subcontractor performance, billing status, and any potential overbilling.
+
+Purchase Orders Workflow
+
+Similarly, when you generate a Bill from a Purchase Order, the platform tracks how much of the order has been billed, received, or is still pending.
+
+This is especially useful for monitoring materials delivered on-site and making sure you don’t overpay for items not yet received.
+
+Both workflows make project financial management easier, more accurate, and more accountable.
+
+What Happens When Bills Are Entered Only in QuickBooks
+
+While it’s possible to create bills in QuickBooks and sync them into Contractor Foreman, doing so bypasses the subcontract and PO workflows.
+
+No link is created between the bill and the related subcontract.
+
+No connection is made between the bill and the purchase order it’s supposed to pay against.
+
+This disconnect means that:
+
+Subcontracts lose their value as a tracking tool.
+
+Purchase Orders cannot be properly reconciled.
+
+Effectively, these critical project management tools become obsolete if bills are entered solely in QuickBooks.
+
+To get the most value out of both platforms:
+
+Create and manage your bills in Contractor Foreman.
+
+Let Contractor Foreman sync those bills over to QuickBooks for accounting purposes.
+
+Use Subcontracts and POs as tracking tools—not just documentation.
+
+By following this process, you ensure complete traceability, better cost control, and a much more powerful integration between your field operations and financial systems.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

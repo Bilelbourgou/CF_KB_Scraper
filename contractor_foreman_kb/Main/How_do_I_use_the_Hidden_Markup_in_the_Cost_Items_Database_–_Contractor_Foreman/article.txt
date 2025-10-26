@@ -1,0 +1,196 @@
+Title: How do I use the Hidden Markup in the Cost Items Database? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-use-the-hidden-markup-in-the-cost-items-database/
+Module: Main
+================================================================================
+
+How do I use the Hidden Markup in the Cost Items Database?
+< All Topics
+Main Cost Items Database How do I use the Hidden Markup in the Cost Items Database?
+
+How do I use the Hidden Markup in the Cost Items Database?
+< All Topics
+Main Cost Items Database How do I use the Hidden Markup in the Cost Items Database?
+
+How do I use the Hidden Markup in the Cost Items Database?
+< All Topics
+Main Cost Items Database How do I use the Hidden Markup in the Cost Items Database?
+
+How do I use the Hidden Markup in the Cost Items Database?
+
+How do I use the Hidden Markup in the Cost Items Database?
+
+Main Cost Items Database How do I use the Hidden Markup in the Cost Items Database?
+
+Main Cost Items Database How do I use the Hidden Markup in the Cost Items Database?
+
+Cost Items Database
+
+Cost Items Database
+
+Cost Items Database
+
+How do I use the Hidden Markup in the Cost Items Database?
+
+How do I use the Hidden Markup in the Cost Items Database?
+
+How do I use the Hidden Markup in the Cost Items Database?
+
+Using the Hidden Markup in the Cost Items Database
+
+Navigation: How to Access Hidden Markup
+
+Go to the Main Menu
+
+Click on Cost Items Database
+
+Use the search bar or filters to locate the item you want to edit
+
+Click on the item to edit its contents
+
+Purpose
+
+The Hidden Markup field allows you to include additional markup that is not visible on the estimate or invoice but still impacts the total cost. This helps you account for:
+
+Shipping and handling from warehouses
+Internal logistical expenses
+Sales negotiation leeway
+Margin control in competitive bidding
+
+Use Case Examples
+
+Scenario	Use Hidden Markup To…
+Materials stocked in your warehouse	Cover Internal shipping & storage costs
+Sales Negotiation	Set a buffer that allows discounts without cutting profits
+Freight or Delivery Markups	Pass costs internally without customer visibility
+
+How to Add Hidden Markup to an Item
+
+Open the Cost Items Database
+
+Find the item you want to edit and click on it.
+Scroll to the Hidden Markup (%) field
+
+Enter the desired percentage (e.g., 7.5%)
+Click Save to save the changes
+
+Once applied, this hidden markup will automatically be factored into the item’s price anytime it is used in:
+
+Estimates
+Invoices
+Purchase Orders
+Change Orders
+
+Note: Hidden Markup is not visible to the client on shared documents.
+
+Pro Tip
+
+Use both Visible Markup (%) and Hidden Markup (%) together to balance transparency and profit protection.
+
+Visible Markup: What your client sees
+
+Hidden Markup: What your internal margin includes
+
+Using the Hidden Markup in the Cost Items Database
+
+Using the Hidden Markup in the Cost Items Database
+
+Navigation: How to Access Hidden Markup
+
+Go to the Main Menu
+
+Click on Cost Items Database
+
+Use the search bar or filters to locate the item you want to edit
+
+Click on the item to edit its contents
+
+The Hidden Markup field allows you to include additional markup that is not visible on the estimate or invoice but still impacts the total cost. This helps you account for:
+
+Shipping and handling from warehouses
+
+Internal logistical expenses
+
+Sales negotiation leeway
+
+Margin control in competitive bidding
+
+Use Case Examples
+
+How to Add Hidden Markup to an Item
+
+Open the Cost Items Database
+
+Find the item you want to edit and click on it.
+
+Scroll to the Hidden Markup (%) field
+
+Enter the desired percentage (e.g., 7.5%)
+
+Click Save to save the changes
+
+Once applied, this hidden markup will automatically be factored into the item’s price anytime it is used in:
+
+Note: Hidden Markup is not visible to the client on shared documents.
+
+Use both Visible Markup (%) and Hidden Markup (%) together to balance transparency and profit protection.
+
+Visible Markup: What your client sees
+
+Hidden Markup: What your internal margin includes
+
+Hidden Markup: What your internal margin includes
+
+: What your internal margin includes
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

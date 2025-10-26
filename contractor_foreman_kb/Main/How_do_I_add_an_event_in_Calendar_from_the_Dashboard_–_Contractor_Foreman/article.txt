@@ -1,0 +1,121 @@
+Title: How do I add an event in Calendar from the Dashboard? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-an-event-in-calendar-from-the-dashboard/
+Module: Main
+================================================================================
+
+How do I add an event in Calendar from the Dashboard?
+< All Topics
+Main Calendar How do I add an event in Calendar from the Dashboard?
+
+How do I add an event in Calendar from the Dashboard?
+< All Topics
+Main Calendar How do I add an event in Calendar from the Dashboard?
+
+How do I add an event in Calendar from the Dashboard?
+< All Topics
+Main Calendar How do I add an event in Calendar from the Dashboard?
+
+How do I add an event in Calendar from the Dashboard?
+
+How do I add an event in Calendar from the Dashboard?
+
+Main Calendar How do I add an event in Calendar from the Dashboard?
+
+Main Calendar How do I add an event in Calendar from the Dashboard?
+
+How do I add an event in Calendar from the Dashboard?
+
+How do I add an event in Calendar from the Dashboard?
+
+How do I add an event in Calendar from the Dashboard?
+
+Why Is Adding Events Important?
+
+Adding events helps keep your team aligned and your projects running smoothly. It ensures that everyone knows what’s happening, when, and who’s responsible. Using the calendar regularly helps you prevent scheduling conflicts, improve communication, and maintain accountability across all active jobs.
+
+You can create an event from almost any module in Contractor Foreman, not just from the Dashboard.
+
+Here’s how to do it:
+
+Locate the Calendar icon — it’s usually found at the bottom right corner of the screen (as shown in the screenshot below).
+Click the Calendar icon to open the calendar view.
+Double-click on the date where you want to create a new event.
+Enter your event details and save — that’s it!
+
+It’s extremely simple and quick to use.
+
+Tip: Remember, you can access and create events not only from the Dashboard but also from almost any module in Contractor Foreman. This flexibility allows you to stay organized no matter where you’re working within the system.
+
+Why Is Adding Events Important?
+
+Adding events helps keep your team aligned and your projects running smoothly. It ensures that everyone knows what’s happening, when, and who’s responsible. Using the calendar regularly helps you prevent scheduling conflicts, improve communication, and maintain accountability across all active jobs.
+
+You can create an event from almost any module in Contractor Foreman, not just from the Dashboard.
+
+Here’s how to do it:
+
+Locate the Calendar icon — it’s usually found at the bottom right corner of the screen (as shown in the screenshot below).
+
+Click the Calendar icon to open the calendar view.
+
+Double-click on the date where you want to create a new event.
+
+Enter your event details and save — that’s it!
+
+It’s extremely simple and quick to use.
+
+Tip: Remember, you can access and create events not only from the Dashboard but also from almost any module in Contractor Foreman. This flexibility allows you to stay organized no matter where you’re working within the system.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

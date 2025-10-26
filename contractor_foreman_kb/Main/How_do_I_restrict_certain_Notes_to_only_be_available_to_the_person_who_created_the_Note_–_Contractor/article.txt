@@ -1,0 +1,88 @@
+Title: How do I restrict certain Notes to only be available to the person who created the Note? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-restrict-certain-notes-to-only-be-available-to-the-person-who-created-the-note/
+Module: Main
+================================================================================
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+< All Topics
+Main Notes How do I restrict certain Notes to only be available to the person who created the Note?
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+< All Topics
+Main Notes How do I restrict certain Notes to only be available to the person who created the Note?
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+< All Topics
+Main Notes How do I restrict certain Notes to only be available to the person who created the Note?
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+
+Main Notes How do I restrict certain Notes to only be available to the person who created the Note?
+
+Main Notes How do I restrict certain Notes to only be available to the person who created the Note?
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+
+How do I restrict certain Notes to only be available to the person who created the Note?
+
+To restrict Notes to be only available to the person who created the Note, please go to the Note in question in Edit mode and then select the checkbox that says Make Private: Visibly Only to Me and Save.
+
+To restrict Notes to be only available to the person who created the Note, please go to the Note in question in Edit mode and then select the checkbox that says Make Private: Visibly Only to Me and Save.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.2 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						33%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						67%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

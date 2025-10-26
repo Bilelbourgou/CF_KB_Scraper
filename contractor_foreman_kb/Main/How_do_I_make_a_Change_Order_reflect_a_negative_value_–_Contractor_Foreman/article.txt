@@ -1,0 +1,92 @@
+Title: How do I make a Change Order reflect a negative value? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-make-a-change-order-reflect-a-negative-value/
+Module: Main
+================================================================================
+
+How do I make a Change Order reflect a negative value?
+< All Topics
+Main Change Orders How do I make a Change Order reflect a negative value?
+
+How do I make a Change Order reflect a negative value?
+< All Topics
+Main Change Orders How do I make a Change Order reflect a negative value?
+
+How do I make a Change Order reflect a negative value?
+< All Topics
+Main Change Orders How do I make a Change Order reflect a negative value?
+
+How do I make a Change Order reflect a negative value?
+
+How do I make a Change Order reflect a negative value?
+
+Main Change Orders How do I make a Change Order reflect a negative value?
+
+Main Change Orders How do I make a Change Order reflect a negative value?
+
+How do I make a Change Order reflect a negative value?
+
+How do I make a Change Order reflect a negative value?
+
+How do I make a Change Order reflect a negative value?
+
+In Contractor Foreman, making a Change Order reflect a negative value is straightforward and can be done by adjusting the quantity of the item in question. If a reduction in costs or materials is required, simply input a negative quantity in the “QTY” field when adding or editing an item within the Change Order.
+
+For example, if an original Change Order reduced the quantity of an item by 10 units, you can enter “-10” in the QTY field. The system will automatically calculate the negative value based on the unit cost and other associated details, such as tax and markup, if applicable. This will result in a negative total for that line item, effectively reducing theoverall Change Order value.
+
+In Contractor Foreman, making a Change Order reflect a negative value is straightforward and can be done by adjusting the quantity of the item in question. If a reduction in costs or materials is required, simply input a negative quantity in the “QTY” field when adding or editing an item within the Change Order.
+
+For example, if an original Change Order reduced the quantity of an item by 10 units, you can enter “-10” in the QTY field. The system will automatically calculate the negative value based on the unit cost and other associated details, such as tax and markup, if applicable. This will result in a negative total for that line item, effectively reducing theoverall Change Order value.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

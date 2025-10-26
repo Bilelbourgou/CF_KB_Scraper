@@ -1,0 +1,116 @@
+Title: How do I change the Logo on the Client Portal? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-change-the-logo-on-the-client-portal/
+Module: Main
+================================================================================
+
+How do I change the Logo on the Client Portal?
+< All Topics
+Main Projects How do I change the Logo on the Client Portal?
+
+How do I change the Logo on the Client Portal?
+< All Topics
+Main Projects How do I change the Logo on the Client Portal?
+
+How do I change the Logo on the Client Portal?
+< All Topics
+Main Projects How do I change the Logo on the Client Portal?
+
+How do I change the Logo on the Client Portal?
+
+How do I change the Logo on the Client Portal?
+
+Main Projects How do I change the Logo on the Client Portal?
+
+Main Projects How do I change the Logo on the Client Portal?
+
+How do I change the Logo on the Client Portal?
+
+How do I change the Logo on the Client Portal?
+
+How do I change the Logo on the Client Portal?
+
+The Client Portal in Contractor Foreman provides an easy way for clients to access project-related information, including documents, invoices, and schedules. Importantly, the logo displayed on the Client Portal is automatically synced with the main logo in the Contractor Foreman system. This means that when you update the company logo in the main settings, it will also be reflected in the Client Portal.
+
+Here’s how to change the logo in Contractor Foreman so that it updates in both the app and the Client Portal. To begin, navigate to the main Settings within Contractor Foreman. Once you are in the Settings, find and click on the Profile option. This will bring you to the Company Profile section, where you can manage various aspects of your company’s information, including the company name, address, and logo.
+
+Click on the Company Details area. Here, you will see several logo options.
+
+Logo (Main): This is the logo that will appear in the notification email, PDF, and most other places. Rectangle logos are best (apx. 320×75).
+Logo (Web Header): This is the logo that will appear at the top left of the web panel as well as within the app menu. Rectangle logos are best (apx. 320×75).
+PDF Header Image: If a header image is used, the company logo is not shown on the PDF. The header image will show at the top of each PDF page. Recommended 900×100 (Rectangle is optimal).
+PDF Footer Image: If a footer image is used, the company logo is not shown on the PDF. The footer image will show at the bottom of each PDF page. Recommended 900×100 (Rectangle is optimal).
+
+To change the relevant logo, click the upload button; a file browser will appear, allowing you to select a new image file from your computer.
+Choose a logo file from your computer. Contractor Foreman supports common image formats such as JPG and PNG.
+
+After selecting the new logo, confirm the changes by clicking Save at the bottom of the logo settings. Once the new logo is saved, it will automatically be updated in all areas where the logo is displayed within Contractor Foreman, including the Client Portal.
+
+The Client Portal in Contractor Foreman provides an easy way for clients to access project-related information, including documents, invoices, and schedules. Importantly, the logo displayed on the Client Portal is automatically synced with the main logo in the Contractor Foreman system. This means that when you update the company logo in the main settings, it will also be reflected in the Client Portal.
+
+Here’s how to change the logo in Contractor Foreman so that it updates in both the app and the Client Portal. To begin, navigate to the main Settings within Contractor Foreman. Once you are in the Settings, find and click on the Profile option. This will bring you to the Company Profile section, where you can manage various aspects of your company’s information, including the company name, address, and logo.
+
+Click on the Company Details area. Here, you will see several logo options.
+
+Logo (Main): This is the logo that will appear in the notification email, PDF, and most other places. Rectangle logos are best (apx. 320×75).
+Logo (Web Header): This is the logo that will appear at the top left of the web panel as well as within the app menu. Rectangle logos are best (apx. 320×75).
+PDF Header Image: If a header image is used, the company logo is not shown on the PDF. The header image will show at the top of each PDF page. Recommended 900×100 (Rectangle is optimal).
+PDF Footer Image: If a footer image is used, the company logo is not shown on the PDF. The footer image will show at the bottom of each PDF page. Recommended 900×100 (Rectangle is optimal).
+
+To change the relevant logo, click the upload button; a file browser will appear, allowing you to select a new image file from your computer.
+Choose a logo file from your computer. Contractor Foreman supports common image formats such as JPG and PNG.
+
+After selecting the new logo, confirm the changes by clicking Save at the bottom of the logo settings. Once the new logo is saved, it will automatically be updated in all areas where the logo is displayed within Contractor Foreman, including the Client Portal.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

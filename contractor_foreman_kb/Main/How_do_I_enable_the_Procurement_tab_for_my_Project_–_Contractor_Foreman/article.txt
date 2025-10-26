@@ -1,0 +1,96 @@
+Title: How do I enable the Procurement tab for my Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-enable-the-procurement-tab-for-my-project/
+Module: Main
+================================================================================
+
+How do I enable the Procurement tab for my Project?
+< All Topics
+Main Projects How do I enable the Procurement tab for my Project?
+
+How do I enable the Procurement tab for my Project?
+< All Topics
+Main Projects How do I enable the Procurement tab for my Project?
+
+How do I enable the Procurement tab for my Project?
+< All Topics
+Main Projects How do I enable the Procurement tab for my Project?
+
+How do I enable the Procurement tab for my Project?
+
+How do I enable the Procurement tab for my Project?
+
+Main Projects How do I enable the Procurement tab for my Project?
+
+Main Projects How do I enable the Procurement tab for my Project?
+
+How do I enable the Procurement tab for my Project?
+
+How do I enable the Procurement tab for my Project?
+
+How do I enable the Procurement tab for my Project?
+
+In Contractor Foreman, the process of enabling the Procurement tab begins once the Estimate is approved. Here’s a breakdown of how it works:
+
+Assigning Vendors or Subcontractors: While creating your Estimate, you have the option to assign specific Vendors or Subcontractors to line items. You can do this directly when inputting details into the Estimate or by using the Bid Manager. If you prefer, the Bid Manager feature allows you to create bid packages to solicit bids from your Vendors or Subcontractors. This feature helps streamline the process of receiving competitive pricing and ensures you have the right partners in place before moving forward.
+
+Populating the “Assigned to” Column: As soon as you finalize your Estimate and assign Vendors or Subcontractors to relevant line items (via either method), the “Assigned to” column in the Estimate Module gets populated. This step is important because if this field is populated, at the moment the Project is created, the Procurement tab gets enabled. If the column assigned to is not populated, the Procurement tab will not be shown in your project.
+
+In Contractor Foreman, the process of enabling the Procurement tab begins once the Estimate is approved. Here’s a breakdown of how it works:
+
+Assigning Vendors or Subcontractors: While creating your Estimate, you have the option to assign specific Vendors or Subcontractors to line items. You can do this directly when inputting details into the Estimate or by using the Bid Manager. If you prefer, the Bid Manager feature allows you to create bid packages to solicit bids from your Vendors or Subcontractors. This feature helps streamline the process of receiving competitive pricing and ensures you have the right partners in place before moving forward.
+
+Populating the “Assigned to” Column: As soon as you finalize your Estimate and assign Vendors or Subcontractors to relevant line items (via either method), the “Assigned to” column in the Estimate Module gets populated. This step is important because if this field is populated, at the moment the Project is created, the Procurement tab gets enabled. If the column assigned to is not populated, the Procurement tab will not be shown in your project.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

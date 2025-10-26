@@ -1,0 +1,272 @@
+Title: How is Retention (Retainage) held and released? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-is-retention-held-and-released/
+Module: Main
+================================================================================
+
+How is Retention (Retainage) held and released?
+< All Topics
+Main Invoicing How is Retention (Retainage) held and released?
+
+How is Retention (Retainage) held and released?
+< All Topics
+Main Invoicing How is Retention (Retainage) held and released?
+
+How is Retention (Retainage) held and released?
+< All Topics
+Main Invoicing How is Retention (Retainage) held and released?
+
+How is Retention (Retainage) held and released?
+
+How is Retention (Retainage) held and released?
+
+Main Invoicing How is Retention (Retainage) held and released?
+
+Main Invoicing How is Retention (Retainage) held and released?
+
+How is Retention (Retainage) held and released?
+
+How is Retention (Retainage) held and released?
+
+How is Retention (Retainage) held and released?
+
+How is Retention Held and Released?
+How is Retention Held?
+
+Once you have set up your Retention in a New Project, every invoice that you create will automatically hold the percentage defined in your Project settings.
+
+Example:
+
+In this example, the Project value is $10,000.00 USD, and the Retention is set to 10%.
+
+You can access this view from:
+Projects Module > Select your Project > Details (left panel)
+
+ 
+
+Under Additional Details, you will find the Project Details section, which includes the Contract Amount and Retention percentage.
+
+Step 1: Create the Schedule of Values (SOV)
+
+Once Retention is set, the next step is to create your Schedule of Values (SOV).
+
+Read this article for more information: [Basics of Schedule of Values (SOV)]
+
+To create the SOV:
+
+Go to your Project.
+
+From the left panel, select Schedule of Values.
+
+Click on Add Item to SOV.
+
+Choose Manual Project Item.
+
+Enter the description “Total Value of the Project” and set the total amount to $10,000.00 USD.
+
+Step 2: Create an Invoice
+
+Go to the Invoices Module.
+
+Click Add New Invoice.
+
+Choose to Import Items from SOV.
+
+Select the “Total Value of the Project” item you created earlier.
+
+Click Save & Close.
+
+When you enter the percentage to bill for this project, Contractor Foreman will automatically apply and hold the 10% Retention set up in your Project.
+
+How Do We Release the Retention?
+
+At the end of the Project, you can release the held Retention by creating a final invoice.
+
+Go to the Invoices Module.
+
+Click Add New Invoice.
+
+Click on the menu Add Item to Invoice.
+
+Select Add Retainage (Partial or Full) for Payment.
+
+A pop-up window will appear. Here, you can enter the percentage of Retention you wish to release.
+
+In our example:
+
+The Project Retention was 10% of $10,000.00 = $1,000.00 USD.
+
+Enter “0” in the box to release all retained funds
+
+Result:
+
+A new line item labeled “Retention Invoice” will appear in your final invoice, showing the total amount of Retention that was held and now released.
+
+How is Retention Held and Released?
+
+How is Retention Held?
+
+Once you have set up your Retention in a New Project, every invoice that you create will automatically hold the percentage defined in your Project settings.
+
+In this example, the Project value is $10,000.00 USD, and the Retention is set to 10%.
+
+You can access this view from:
+Projects Module > Select your Project > Details (left panel)
+
+Under Additional Details, you will find the Project Details section, which includes the Contract Amount and Retention percentage.
+
+Step 1: Create the Schedule of Values (SOV)
+
+Once Retention is set, the next step is to create your Schedule of Values (SOV).
+
+Read this article for more information: [Basics of Schedule of Values (SOV)]
+
+To create the SOV:
+
+Go to your Project.
+
+Go to your Project.
+
+From the left panel, select Schedule of Values.
+
+From the left panel, select Schedule of Values.
+
+Click on Add Item to SOV.
+
+Click on Add Item to SOV.
+
+Choose Manual Project Item.
+
+Choose Manual Project Item.
+
+Enter the description “Total Value of the Project” and set the total amount to $10,000.00 USD.
+
+Enter the description “Total Value of the Project” and set the total amount to $10,000.00 USD.
+
+Step 2: Create an Invoice
+
+Go to the Invoices Module.
+
+Go to the Invoices Module.
+
+Click Add New Invoice.
+
+Click Add New Invoice.
+
+Choose to Import Items from SOV.
+
+Choose to Import Items from SOV.
+
+Select the “Total Value of the Project” item you created earlier.
+
+Select the “Total Value of the Project” item you created earlier.
+
+Click Save & Close.
+
+Click Save & Close.
+
+When you enter the percentage to bill for this project, Contractor Foreman will automatically apply and hold the 10% Retention set up in your Project.
+
+How Do We Release the Retention?
+
+At the end of the Project, you can release the held Retention by creating a final invoice.
+
+Go to the Invoices Module.
+
+Go to the Invoices Module.
+
+Click Add New Invoice.
+
+Click Add New Invoice.
+
+Click on the menu Add Item to Invoice.
+
+Click on the menu Add Item to Invoice.
+
+Select Add Retainage (Partial or Full) for Payment.
+
+Select Add Retainage (Partial or Full) for Payment.
+
+A pop-up window will appear. Here, you can enter the percentage of Retention you wish to release.
+
+The Project Retention was 10% of $10,000.00 = $1,000.00 USD.
+
+The Project Retention was 10% of $10,000.00 = $1,000.00 USD.
+
+Enter “0” in the box to release all retained funds
+
+Enter “0” in the box to release all retained funds
+
+A new line item labeled “Retention Invoice” will appear in your final invoice, showing the total amount of Retention that was held and now released.
+
+Was this article helpful?
+    
+Tags:
+Holding Retention
+Invoice for Retention
+Invoices
+Release Retention
+Retention
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Holding Retention
+Invoice for Retention
+Invoices
+Release Retention
+Retention
+
+Holding Retention
+
+Invoice for Retention
+
+Release Retention
+

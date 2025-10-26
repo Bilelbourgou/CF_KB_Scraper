@@ -1,0 +1,102 @@
+Title: How do I track calls and meetings with a lead? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-track-calls-and-meetings-with-a-lead/
+Module: Main
+================================================================================
+
+How do I track calls and meetings with a lead?
+< All Topics
+Main Leads How do I track calls and meetings with a lead?
+
+How do I track calls and meetings with a lead?
+< All Topics
+Main Leads How do I track calls and meetings with a lead?
+
+How do I track calls and meetings with a lead?
+< All Topics
+Main Leads How do I track calls and meetings with a lead?
+
+How do I track calls and meetings with a lead?
+
+How do I track calls and meetings with a lead?
+
+Main Leads How do I track calls and meetings with a lead?
+
+Main Leads How do I track calls and meetings with a lead?
+
+How do I track calls and meetings with a lead?
+
+How do I track calls and meetings with a lead?
+
+How do I track calls and meetings with a lead?
+
+Go to the Leads Module and select or pick any of Lead you wish to track the calls for. You just need to click on the pencil icon associated with the Lead of interest.
+
+ 
+
+Once inside the Lead’s profile, click on the Sales tab and at the bottom, you will see the Activity panel. You can Add a New Activity and choose the type as “call” to track the calls.
+
+When you click on the Add New Activity, a pop-up window will show up and you will be able to enter information related to the call you want to record. Notice there are other Activity Types, for example: Appointment, Call, Deadline, Email, Mailing, Meeting and Task. This makes easy managing your potential customers.
+
+If there is an upcoming activity, it will show it in the dashboard of the Leads module (Lead Tasks)
+
+Go to the Leads Module and select or pick any of Lead you wish to track the calls for. You just need to click on the pencil icon associated with the Lead of interest.
+
+Once inside the Lead’s profile, click on the Sales tab and at the bottom, you will see the Activity panel. You can Add a New Activity and choose the type as “call” to track the calls.
+
+When you click on the Add New Activity, a pop-up window will show up and you will be able to enter information related to the call you want to record. Notice there are other Activity Types, for example: Appointment, Call, Deadline, Email, Mailing, Meeting and Task. This makes easy managing your potential customers.
+
+If there is an upcoming activity, it will show it in the dashboard of the Leads module (Lead Tasks)
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

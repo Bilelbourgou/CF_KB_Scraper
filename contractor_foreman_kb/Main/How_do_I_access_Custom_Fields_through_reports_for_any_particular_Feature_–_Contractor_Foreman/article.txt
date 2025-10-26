@@ -1,0 +1,87 @@
+Title: How do I access Custom Fields through reports for any particular Feature? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-access-custom-fields-through-reports-for-any-particular-feature/
+Module: Main
+================================================================================
+
+How do I access Custom Fields through reports for any particular Feature?
+< All Topics
+Main Reports How do I access Custom Fields through reports for any particular Feature?
+
+How do I access Custom Fields through reports for any particular Feature?
+< All Topics
+Main Reports How do I access Custom Fields through reports for any particular Feature?
+
+How do I access Custom Fields through reports for any particular Feature?
+< All Topics
+Main Reports How do I access Custom Fields through reports for any particular Feature?
+
+How do I access Custom Fields through reports for any particular Feature?
+
+How do I access Custom Fields through reports for any particular Feature?
+
+Main Reports How do I access Custom Fields through reports for any particular Feature?
+
+Main Reports How do I access Custom Fields through reports for any particular Feature?
+
+How do I access Custom Fields through reports for any particular Feature?
+
+How do I access Custom Fields through reports for any particular Feature?
+
+How do I access Custom Fields through reports for any particular Feature?
+
+Custom Fields allow you to track information that isn’t tracked by default. Our Custom Reports allow you to create reports that include the Custom Fields. The Custom Fields will be visible in the Add Column section when compiling the report.
+
+Custom Fields allow you to track information that isn’t tracked by default. Our Custom Reports allow you to create reports that include the Custom Fields. The Custom Fields will be visible in the Add Column section when compiling the report.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

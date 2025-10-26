@@ -1,0 +1,104 @@
+Title: Attachments vs Associated Files: What is the difference? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/attachments-vs-associated-files-what-is-the-difference/?seq_no=2
+Module: Main
+================================================================================
+
+Attachments vs Associated Files: What is the difference?
+< All Topics
+Main Projects Attachments vs Associated Files: What is the difference?
+
+Attachments vs Associated Files: What is the difference?
+< All Topics
+Main Projects Attachments vs Associated Files: What is the difference?
+
+Attachments vs Associated Files: What is the difference?
+< All Topics
+Main Projects Attachments vs Associated Files: What is the difference?
+
+Attachments vs Associated Files: What is the difference?
+
+Attachments vs Associated Files: What is the difference?
+
+Main Projects Attachments vs Associated Files: What is the difference?
+
+Main Projects Attachments vs Associated Files: What is the difference?
+
+Attachments vs Associated Files: What is the difference?
+
+Attachments vs Associated Files: What is the difference?
+
+Attachments vs Associated Files: What is the difference?
+
+Simply put, Attachments are files added directly to a Project.  This is most commonly done by going to Project > Files > Add Attachment.  Associated Files are files that were added to a specific record.
+
+Files also get added within a module such as Estimate, Bill, Expense, Change Order, and so on.  Any file that that was added to one of these modules, will appear within the Project as an Associated file.  Meaning, it is a file linked to the Project but associated with another module.
+
+Limitations
+
+Because the Associated File was added to another record (such as an Expense), it cannot be deleted from the Project > Files tab.  Instead, it has to be deleted from the source.  That prevents the accidental deletion of a file that doesn’t look important, but may be necessary for a particular record.
+
+Original Source
+
+To easily find the transaction where the file was originally used, view the attachment details and click View Original Location.  Clicking this will open the record in a new tab.
+
+Simply put, Attachments are files added directly to a Project.  This is most commonly done by going to Project > Files > Add Attachment.  Associated Files are files that were added to a specific record.
+
+Files also get added within a module such as Estimate, Bill, Expense, Change Order, and so on.  Any file that that was added to one of these modules, will appear within the Project as an Associated file.  Meaning, it is a file linked to the Project but associated with another module.
+
+Because the Associated File was added to another record (such as an Expense), it cannot be deleted from the Project > Files tab.  Instead, it has to be deleted from the source.  That prevents the accidental deletion of a file that doesn’t look important, but may be necessary for a particular record.
+
+To easily find the transaction where the file was originally used, view the attachment details and click View Original Location.  Clicking this will open the record in a new tab.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

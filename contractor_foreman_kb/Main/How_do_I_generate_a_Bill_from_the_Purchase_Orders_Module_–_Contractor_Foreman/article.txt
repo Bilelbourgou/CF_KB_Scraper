@@ -1,0 +1,126 @@
+Title: How do I generate a Bill from the Purchase Orders Module? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-generate-a-bill-from-the-purchase-orders-module/
+Module: Main
+================================================================================
+
+How do I generate a Bill from the Purchase Orders Module?
+< All Topics
+Main Purchase Orders How do I generate a Bill from the Purchase Orders Module?
+
+How do I generate a Bill from the Purchase Orders Module?
+< All Topics
+Main Purchase Orders How do I generate a Bill from the Purchase Orders Module?
+
+How do I generate a Bill from the Purchase Orders Module?
+< All Topics
+Main Purchase Orders How do I generate a Bill from the Purchase Orders Module?
+
+How do I generate a Bill from the Purchase Orders Module?
+
+How do I generate a Bill from the Purchase Orders Module?
+
+Main Purchase Orders How do I generate a Bill from the Purchase Orders Module?
+
+Main Purchase Orders How do I generate a Bill from the Purchase Orders Module?
+
+How do I generate a Bill from the Purchase Orders Module?
+
+How do I generate a Bill from the Purchase Orders Module?
+
+How do I generate a Bill from the Purchase Orders Module?
+
+To generate a Bill from a Purchase Order, go to the Main Menu, under the Financial Section click on the Purchase Orders module.
+
+Then select the Purchase Order that you want to generate a Bill for.
+
+Click the 3-dot icon on the right side of the screen and select Generate a Bill.
+
+After clicking on “Generate a Bill” a window will popup with the list of all the items in your Purchase Order. You just have to select the amount of materials that you have been charged for. After putting there the right amounts we will click on the blue button Generate.
+
+Then we will be taken to the Bills Module and it will include all the items we selected in the previous step.
+
+Also, read the article: Bills (Overview)
+
+To generate a Bill from a Purchase Order, go to the Main Menu, under the Financial Section click on the Purchase Orders module.
+
+Then select the Purchase Order that you want to generate a Bill for.
+
+Click the 3-dot icon on the right side of the screen and select Generate a Bill.
+
+After clicking on “Generate a Bill” a window will popup with the list of all the items in your Purchase Order. You just have to select the amount of materials that you have been charged for. After putting there the right amounts we will click on the blue button Generate.
+
+Then we will be taken to the Bills Module and it will include all the items we selected in the previous step.
+
+Also, read the article: Bills (Overview)
+
+Was this article helpful?
+    
+Tags:
+PO
+PO bills
+Purchase Order
+Purchase Order Bills
+Supplier Bills
+Vendor bills
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.8 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+PO
+PO bills
+Purchase Order
+Purchase Order Bills
+Supplier Bills
+Vendor bills
+
+Purchase Order Bills
+

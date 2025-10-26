@@ -1,0 +1,181 @@
+Title: How do I add or modify line items and quantities to a Work Order if it has already been Approved? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-or-modify-line-items-and-quantities-to-a-work-order-if-it-has-already-been-approved/
+Module: Main
+================================================================================
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+< All Topics
+Main Work Orders How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+< All Topics
+Main Work Orders How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+< All Topics
+Main Work Orders How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+Main Work Orders How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+Main Work Orders How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+How do I add or modify line items and quantities to a Work Order if it has already been Approved?
+
+Once a Work Order has been approved, it becomes locked to preserve accuracy and prevent accidental changes. This ensures that both your team and the client are working from the same agreed-upon scope. However, projects are dynamic, and sometimes revisions are necessary, such as when a client requests additional work associated to the work order, or when there was an error in the scope that needs to be corrected.
+
+How to revise an approved Work Order
+
+Open the Work Order you need to modify.
+
+Change the status of the Work Order from Approved to either Open or Estimating.
+
+This unlocks the Work Order for editing.
+
+Scroll down to the Work Order Items section.
+
+To update an item inline:
+
+Double-click on the quantity to change it.
+
+You can also edit the item name, cost codes, unit cost, and unit the same way.
+
+For more detailed edits, click on the eyeball icon next to the line item to open full item details.
+
+Once your changes are complete, resubmit the Work Order to the client for approval.
+
+Why revise a Work Order?
+
+Revisions are often needed when:
+
+The client adds new tasks or requests changes in the middle of the job.
+
+The scope of work evolves due to site conditions or unforeseen issues.
+
+Errors or omissions were discovered in the original Work Order.
+
+By adjusting the status and editing the details, you ensure the Work Order remains accurate, up to date, and transparent for all parties involved.
+
+Once a Work Order has been approved, it becomes locked to preserve accuracy and prevent accidental changes. This ensures that both your team and the client are working from the same agreed-upon scope. However, projects are dynamic, and sometimes revisions are necessary, such as when a client requests additional work associated to the work order, or when there was an error in the scope that needs to be corrected.
+
+How to revise an approved Work Order
+
+Open the Work Order you need to modify.
+
+Open the Work Order you need to modify.
+
+Change the status of the Work Order from Approved to either Open or Estimating.
+
+This unlocks the Work Order for editing.
+
+Change the status of the Work Order from Approved to either Open or Estimating.
+
+This unlocks the Work Order for editing.
+
+This unlocks the Work Order for editing.
+
+Scroll down to the Work Order Items section.
+
+Scroll down to the Work Order Items section.
+
+To update an item inline:
+
+Double-click on the quantity to change it.
+
+You can also edit the item name, cost codes, unit cost, and unit the same way.
+
+To update an item inline:
+
+Double-click on the quantity to change it.
+
+Double-click on the quantity to change it.
+
+You can also edit the item name, cost codes, unit cost, and unit the same way.
+
+You can also edit the item name, cost codes, unit cost, and unit the same way.
+
+For more detailed edits, click on the eyeball icon next to the line item to open full item details.
+
+For more detailed edits, click on the eyeball icon next to the line item to open full item details.
+
+Once your changes are complete, resubmit the Work Order to the client for approval.
+
+Once your changes are complete, resubmit the Work Order to the client for approval.
+
+Why revise a Work Order?
+
+Revisions are often needed when:
+
+The client adds new tasks or requests changes in the middle of the job.
+
+The client adds new tasks or requests changes in the middle of the job.
+
+The scope of work evolves due to site conditions or unforeseen issues.
+
+The scope of work evolves due to site conditions or unforeseen issues.
+
+Errors or omissions were discovered in the original Work Order.
+
+Errors or omissions were discovered in the original Work Order.
+
+By adjusting the status and editing the details, you ensure the Work Order remains accurate, up to date, and transparent for all parties involved.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

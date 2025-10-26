@@ -1,0 +1,116 @@
+Title: How do I make Schedule tasks visible to the Schedule tab within the Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-make-schedule-tasks-visible-to-the-schedule-tab-within-the-project/
+Module: Main
+================================================================================
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+< All Topics
+Main Schedule How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+< All Topics
+Main Schedule How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+< All Topics
+Main Schedule How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+Main Schedule How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+Main Schedule How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+How do I make Schedule tasks visible to the Schedule tab within the Project?
+
+Once you have created a project schedule in the Schedule Module, it will automatically become visible in the Schedule Tab within the Project Module.
+
+To ensure your tasks appear in the Schedule Tab of a project, you have to initiate the schedule from the schedule module first.
+
+Open Contractor Foreman and navigate to the Schedule Module from the Main Menu. Click the “Select Project” or “Projects” button within the Schedule Module.
+
+Choose the project you want to create a schedule for and click Save. If this is the first time you are creating a schedule for the project, you will be prompted to enter a start date and end date.
+
+A Gantt chart will be created with a sample task spanning the selected dates.
+
+Now you can add and modify your tasks of the Gantt chart from the schedule module and the schedule tab of the project.
+
+To View the Schedule in the Project Module, go to the Project Module and open the Relevant Project. Within the project, go to the Schedule Tab and switch to the Gantt chart.
+
+You will see the same Gantt chart and schedule tasks that were created in the Schedule Module.
+
+Once you have created a project schedule in the Schedule Module, it will automatically become visible in the Schedule Tab within the Project Module.
+
+To ensure your tasks appear in the Schedule Tab of a project, you have to initiate the schedule from the schedule module first.
+
+Open Contractor Foreman and navigate to the Schedule Module from the Main Menu. Click the “Select Project” or “Projects” button within the Schedule Module.
+
+Choose the project you want to create a schedule for and click Save. If this is the first time you are creating a schedule for the project, you will be prompted to enter a start date and end date.
+
+A Gantt chart will be created with a sample task spanning the selected dates.
+
+Now you can add and modify your tasks of the Gantt chart from the schedule module and the schedule tab of the project.
+
+To View the Schedule in the Project Module, go to the Project Module and open the Relevant Project. Within the project, go to the Schedule Tab and switch to the Gantt chart.
+
+You will see the same Gantt chart and schedule tasks that were created in the Schedule Module.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

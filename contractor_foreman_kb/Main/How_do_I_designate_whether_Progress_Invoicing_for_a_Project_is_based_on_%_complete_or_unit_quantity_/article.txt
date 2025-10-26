@@ -1,0 +1,122 @@
+Title: How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-designate-whether-progress-invoicing-for-a-project-is-based-on-complete-or-unit-quantity/
+Module: Main
+================================================================================
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+< All Topics
+Main Invoicing How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+< All Topics
+Main Invoicing How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+< All Topics
+Main Invoicing How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+Main Invoicing How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+Main Invoicing How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity? And how to enable Over Billing?
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity?
+
+First, we need to enable the Unit Billing in the Settings>System Settings>Financials. Make sure that the Unit Cost Progress Billing is “On” as shown below.
+
+Once the Unit Cost Progress Billing has been enabled, then in every Project you will have the option to select Progress Billing type; “Percentage Billing” or “Unit Billing”. This option can be found in the Financial section of the Project as shown below.
+
+It is important to select the Progress Billing type before you generate the first invoice. Once an invoice has been created, you will not be able to change the Progress Billing type.
+
+This feature applies only to the SOV items.
+
+Also, you can read this article How do I generate an Invoice from the Schedule of Values?
+
+ 
+
+How to enable Over Billing?
+
+Right on the Financial section of our Project, we have the option to “Allow Invoices to Exceed Contract”, you just have to click on it and select “Yes” as shown below. It is important to enable the “Unit Billing” first, in order to have this option available in our Projects.
+
+Check out the short video for all the steps shown above.
+
+How do I designate whether Progress Invoicing for a Project is based on % complete or unit quantity?
+
+First, we need to enable the Unit Billing in the Settings>System Settings>Financials. Make sure that the Unit Cost Progress Billing is “On” as shown below.
+
+Once the Unit Cost Progress Billing has been enabled, then in every Project you will have the option to select Progress Billing type; “Percentage Billing” or “Unit Billing”. This option can be found in the Financial section of the Project as shown below.
+
+It is important to select the Progress Billing type before you generate the first invoice. Once an invoice has been created, you will not be able to change the Progress Billing type.
+
+This feature applies only to the SOV items.
+
+Also, you can read this article How do I generate an Invoice from the Schedule of Values?
+
+How to enable Over Billing?
+
+Right on the Financial section of our Project, we have the option to “Allow Invoices to Exceed Contract”, you just have to click on it and select “Yes” as shown below. It is important to enable the “Unit Billing” first, in order to have this option available in our Projects.
+
+Check out the short video for all the steps shown above.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

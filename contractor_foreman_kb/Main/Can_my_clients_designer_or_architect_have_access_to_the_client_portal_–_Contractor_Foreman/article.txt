@@ -1,0 +1,134 @@
+Title: Can my clients designer or architect have access to the client portal? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-my-clients-designer-or-architect-have-access-to-the-client-portal/
+Module: Main
+================================================================================
+
+Can my clients designer or architect have access to the client portal?
+< All Topics
+Main Client Portal Can my clients designer or architect have access to the client portal?
+
+Can my clients designer or architect have access to the client portal?
+< All Topics
+Main Client Portal Can my clients designer or architect have access to the client portal?
+
+Can my clients designer or architect have access to the client portal?
+< All Topics
+Main Client Portal Can my clients designer or architect have access to the client portal?
+
+Can my clients designer or architect have access to the client portal?
+
+Can my clients designer or architect have access to the client portal?
+
+Main Client Portal Can my clients designer or architect have access to the client portal?
+
+Main Client Portal Can my clients designer or architect have access to the client portal?
+
+Can my clients designer or architect have access to the client portal?
+
+Can my clients designer or architect have access to the client portal?
+
+Can my clients designer or architect have access to the client portal?
+
+Yes, it is possible to create multiple Client Portal accounts for the same Project with different accesses so the designer can also see the Client Portal.
+
+On the screenshot below, we can see how the customer has been set up to have access to the Client Portal. Also, we can notice that “Chris Aarons”, the customer, is the only person on the list. We will see how to add the designer.
+
+First, we have to go to the Directory and go to the Customer’s profile, in this case, that is Chris’s profile. Once on their profile, click on the green pencil (Edit Button) right below the Customer’s picture, we will find a couple of blanks. Right below the Payment Terms, you will find a section called “Additional Contacts”. Click on the button “Add Additional Contact”.
+
+Once you have clicked on the “Add Additional Contact”, a small window will pop up. Here you will enter the information pertaining to the Designer or Architect who then can have access to the Client Access.
+
+Once you have populated all the fields, save it and return to your Project, Client Access. You will see that the new contact is on the list of people that can have access to the Project.
+
+The rest is easy, click on the check box for the Architect or Designer, in this case it is John and make sure that you give them Full Access or Read Only Access, also, send them their log in details.
+
+Watch on this video all the steps followed on this article
+
+Video Player
+00:00
+00:00
+1. GMT20240728-140806_Clip_Can my client's designer or architect have access to the client portal?
+1:55
+
+Yes, it is possible to create multiple Client Portal accounts for the same Project with different accesses so the designer can also see the Client Portal.
+
+On the screenshot below, we can see how the customer has been set up to have access to the Client Portal. Also, we can notice that “Chris Aarons”, the customer, is the only person on the list. We will see how to add the designer.
+
+First, we have to go to the Directory and go to the Customer’s profile, in this case, that is Chris’s profile. Once on their profile, click on the green pencil (Edit Button) right below the Customer’s picture, we will find a couple of blanks. Right below the Payment Terms, you will find a section called “Additional Contacts”. Click on the button “Add Additional Contact”.
+
+Once you have clicked on the “Add Additional Contact”, a small window will pop up. Here you will enter the information pertaining to the Designer or Architect who then can have access to the Client Access.
+
+Once you have populated all the fields, save it and return to your Project, Client Access. You will see that the new contact is on the list of people that can have access to the Project.
+
+The rest is easy, click on the check box for the Architect or Designer, in this case it is John and make sure that you give them Full Access or Read Only Access, also, send them their log in details.
+
+Watch on this video all the steps followed on this article
+
+Video Player
+00:00
+00:00
+1. GMT20240728-140806_Clip_Can my client's designer or architect have access to the client portal?
+1:55
+
+Use Up/Down Arrow keys to increase or decrease volume.
+
+1. GMT20240728-140806_Clip_Can my client's designer or architect have access to the client portal?
+1:55
+
+1. GMT20240728-140806_Clip_Can my client's designer or architect have access to the client portal?
+1:55
+
+GMT20240728-140806_Clip_Can my client's designer or architect have access to the client portal?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

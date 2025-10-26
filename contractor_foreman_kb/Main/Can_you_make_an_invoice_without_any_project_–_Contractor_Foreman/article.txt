@@ -1,0 +1,96 @@
+Title: Can you make an invoice without any project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-you-make-an-invoice-without-any-project/
+Module: Main
+================================================================================
+
+Can you make an invoice without any project?
+< All Topics
+Main Invoicing Can you make an invoice without any project?
+
+Can you make an invoice without any project?
+< All Topics
+Main Invoicing Can you make an invoice without any project?
+
+Can you make an invoice without any project?
+< All Topics
+Main Invoicing Can you make an invoice without any project?
+
+Can you make an invoice without any project?
+
+Can you make an invoice without any project?
+
+Main Invoicing Can you make an invoice without any project?
+
+Main Invoicing Can you make an invoice without any project?
+
+Can you make an invoice without any project?
+
+Can you make an invoice without any project?
+
+Can you make an invoice without any project?
+
+Yes, you can create an invoice in Contractor Foreman without associating it with a project. The Project field is not mandatory for generating an invoice. However, it is important to note that a Customer is required to proceed with invoice creation. An example of this is to create an Invoice for a Service Ticket.
+
+The fields associated with a * are required. Others are optional.
+
+Click here to see how to create an invoice.
+
+Yes, you can create an invoice in Contractor Foreman without associating it with a project. The Project field is not mandatory for generating an invoice. However, it is important to note that a Customer is required to proceed with invoice creation. An example of this is to create an Invoice for a Service Ticket.
+
+The fields associated with a * are required. Others are optional.
+
+Click here to see how to create an invoice.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.1 out of 5 stars
+			6 ratings		 					
+						5 Stars
+						 							
+						
+						17%
+					 					
+						4 Stars
+						 							
+						
+						33%
+					 					
+						3 Stars
+						 							
+						
+						17%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						33%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,104 @@
+Title: What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-difference-between-the-billing-rate-and-the-burden-rate-in-employee-timecard-reporting/
+Module: Main
+================================================================================
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+< All Topics
+Main Settings What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+< All Topics
+Main Settings What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+< All Topics
+Main Settings What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+Main Settings What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+Main Settings What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+What is the difference between the Billing rate and the Burden rate in Employee Timecard reporting?
+
+The different rates that Contractor Foreman has are always in hours and the definitions are found below:
+
+Wage Rate: The wage rate refers to the base amount paid to a worker or employee for their time, usually calculated per hour, day, or project. It represents the cost of labor without accounting for any additional overheads or benefits.
+
+Burden Rate: The burden rate refers to the additional costs associated with an employee’s wages, such as taxes, insurance, benefits, and other overhead expenses. It is often expressed as a percentage added to the wage rate to reflect the true cost of employing that person.
+
+Billing Rate: The billing rate is the amount charged to the customer for labor services. It includes not only the wage rate and burden rate but also any additional markup or overhead charges, and can vary based on the type of service, project, or client agreement.
+
+In Contractor Foreman, the Burden Rate is the summary of the Wage rate + the Burden rate. This is the Actual cost of an employee per hour.
+
+The different rates that Contractor Foreman has are always in hours and the definitions are found below:
+
+Wage Rate: The wage rate refers to the base amount paid to a worker or employee for their time, usually calculated per hour, day, or project. It represents the cost of labor without accounting for any additional overheads or benefits.
+
+Burden Rate: The burden rate refers to the additional costs associated with an employee’s wages, such as taxes, insurance, benefits, and other overhead expenses. It is often expressed as a percentage added to the wage rate to reflect the true cost of employing that person.
+
+Billing Rate: The billing rate is the amount charged to the customer for labor services. It includes not only the wage rate and burden rate but also any additional markup or overhead charges, and can vary based on the type of service, project, or client agreement.
+
+In Contractor Foreman, the Burden Rate is the summary of the Wage rate + the Burden rate. This is the Actual cost of an employee per hour.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.8 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

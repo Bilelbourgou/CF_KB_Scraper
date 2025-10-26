@@ -1,0 +1,130 @@
+Title: How do I see a list or display of all of my open Service tickets? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-see-a-list-or-display-of-all-of-my-open-service-tickets/
+Module: Main
+================================================================================
+
+How do I see a list or display of all of my open Service tickets?
+< All Topics
+Main Service Tickets How do I see a list or display of all of my open Service tickets?
+
+How do I see a list or display of all of my open Service tickets?
+< All Topics
+Main Service Tickets How do I see a list or display of all of my open Service tickets?
+
+How do I see a list or display of all of my open Service tickets?
+< All Topics
+Main Service Tickets How do I see a list or display of all of my open Service tickets?
+
+How do I see a list or display of all of my open Service tickets?
+
+How do I see a list or display of all of my open Service tickets?
+
+Main Service Tickets How do I see a list or display of all of my open Service tickets?
+
+Main Service Tickets How do I see a list or display of all of my open Service tickets?
+
+How do I see a list or display of all of my open Service tickets?
+
+How do I see a list or display of all of my open Service tickets?
+
+How do I see a list or display of all of my open Service tickets?
+
+Being able to quickly view all your open Service Tickets is essential to keep track of ongoing work, prioritize tasks, and ensure that no service call slips through the cracks. Contractor Foreman makes this easy through the Service Tickets Dashboard.
+
+How to View All Open Service Tickets
+Go to the Menu and select the Service Tickets module.
+Once inside, you’ll be taken to the Service Tickets Dashboard.
+At the top of the dashboard, you’ll see several tabs that categorize your tickets.
+Click on the “Open” tab to display a complete list of all open Service Tickets across your company.
+
+Why This Matters
+
+Viewing all open tickets in one place allows you to:
+
+Stay organized by seeing exactly what’s still in progress.
+Manage scheduling efficiently, ensuring that urgent tickets are prioritized.
+Coordinate your team better, making sure technicians know their assignments.
+Maintain visibility over your service workload for better decision-making.
+
+ 
+
+By regularly checking the Open Service Tickets tab, you’ll have a clear snapshot of your company’s active service operations at any given time.
+
+Being able to quickly view all your open Service Tickets is essential to keep track of ongoing work, prioritize tasks, and ensure that no service call slips through the cracks. Contractor Foreman makes this easy through the Service Tickets Dashboard.
+
+How to View All Open Service Tickets
+
+Go to the Menu and select the Service Tickets module.
+
+Once inside, you’ll be taken to the Service Tickets Dashboard.
+
+At the top of the dashboard, you’ll see several tabs that categorize your tickets.
+
+Click on the “Open” tab to display a complete list of all open Service Tickets across your company.
+
+Why This Matters
+
+Viewing all open tickets in one place allows you to:
+
+Stay organized by seeing exactly what’s still in progress.
+
+Manage scheduling efficiently, ensuring that urgent tickets are prioritized.
+
+Coordinate your team better, making sure technicians know their assignments.
+
+Maintain visibility over your service workload for better decision-making.
+
+By regularly checking the Open Service Tickets tab, you’ll have a clear snapshot of your company’s active service operations at any given time.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

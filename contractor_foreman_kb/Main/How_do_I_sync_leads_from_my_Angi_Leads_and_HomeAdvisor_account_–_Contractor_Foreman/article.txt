@@ -1,0 +1,99 @@
+Title: How do I sync leads from my Angi Leads and HomeAdvisor account? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-i-sync-leads-from-my-angi-leads-and-homeadvisor-account/
+Module: Main
+================================================================================
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+< All Topics
+Main Leads How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+< All Topics
+Main Leads How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+< All Topics
+Main Leads How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+Main Leads How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+Main Leads How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+How do I sync leads from my Angi Leads and HomeAdvisor account?
+
+We make it easy to sync leads from your Angi Leads account to Contractor Foreman.  To do so, log into your Angi Leads account and select Account.  Then click on the Statement Tab.  Half way down the page you will see your Account number.
+
+With this number copied to your clipboard, go to Contractor Foreman and click on the Menu and select Settings.  Then click on the Integrations tab.  On the new page, click on Angi Leads.  You will need to paste/type the Account Number into the field and submit it.
+
+That’s it.  Angi Leads and our team will take care of the rest within 48-72 hours.
+
+If you do not start receiving leads into your Contractor Foreman account after time time frame, please email support@conttractorforeman.com and let us know and provide a screenshot of the lead details.
+
+We make it easy to sync leads from your Angi Leads account to Contractor Foreman.  To do so, log into your Angi Leads account and select Account.  Then click on the Statement Tab.  Half way down the page you will see your Account number.
+
+With this number copied to your clipboard, go to Contractor Foreman and click on the Menu and select Settings.  Then click on the Integrations tab.  On the new page, click on Angi Leads.  You will need to paste/type the Account Number into the field and submit it.
+
+That’s it.  Angi Leads and our team will take care of the rest within 48-72 hours.
+
+If you do not start receiving leads into your Contractor Foreman account after time time frame, please email support@conttractorforeman.com and let us know and provide a screenshot of the lead details.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

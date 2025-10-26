@@ -1,0 +1,96 @@
+Title: How do I convert a Change Order Request to a Change Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-convert-a-change-order-request-to-a-change-order/
+Module: Main
+================================================================================
+
+How do I convert a Change Order Request to a Change Order?
+< All Topics
+Main Change Orders How do I convert a Change Order Request to a Change Order?
+
+How do I convert a Change Order Request to a Change Order?
+< All Topics
+Main Change Orders How do I convert a Change Order Request to a Change Order?
+
+How do I convert a Change Order Request to a Change Order?
+< All Topics
+Main Change Orders How do I convert a Change Order Request to a Change Order?
+
+How do I convert a Change Order Request to a Change Order?
+
+How do I convert a Change Order Request to a Change Order?
+
+Main Change Orders How do I convert a Change Order Request to a Change Order?
+
+Main Change Orders How do I convert a Change Order Request to a Change Order?
+
+How do I convert a Change Order Request to a Change Order?
+
+How do I convert a Change Order Request to a Change Order?
+
+How do I convert a Change Order Request to a Change Order?
+
+In Contractor Foreman, it is not possible to convert a Change Order Request directly (COR) into a Change Order (CO). However, you can easily import items from an existing Change Order Request into a new Change Order. This allows you to streamline the process and avoid having to recreate items that were already outlined in the Change Order Request.
+
+To import items from a Change Order Request into a Change Order, create a new Change Order and look for the “Add Items to Change Order” dropdown. In this dropdown, you will find an option to “Import from Change Order Request”. After selecting Import from Change Order Request, a list of available Change Order Requests for the project will appear. Choose the COR(s) that you want to import items from and click “Add.”
+
+After importing the items, review the details of the Change Order to ensure everything is correct.
+
+In Contractor Foreman, it is not possible to convert a Change Order Request directly (COR) into a Change Order (CO). However, you can easily import items from an existing Change Order Request into a new Change Order. This allows you to streamline the process and avoid having to recreate items that were already outlined in the Change Order Request.
+
+To import items from a Change Order Request into a Change Order, create a new Change Order and look for the “Add Items to Change Order” dropdown. In this dropdown, you will find an option to “Import from Change Order Request”. After selecting Import from Change Order Request, a list of available Change Order Requests for the project will appear. Choose the COR(s) that you want to import items from and click “Add.”
+
+After importing the items, review the details of the Change Order to ensure everything is correct.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

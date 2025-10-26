@@ -1,0 +1,141 @@
+Title: How do I choose what syncs with QuickBooks? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-choose-what-syncs-with-quickbooks/
+Module: Main
+================================================================================
+
+How do I choose what syncs with QuickBooks?
+< All Topics
+Main QuickBooks How do I choose what syncs with QuickBooks?
+
+How do I choose what syncs with QuickBooks?
+< All Topics
+Main QuickBooks How do I choose what syncs with QuickBooks?
+
+How do I choose what syncs with QuickBooks?
+< All Topics
+Main QuickBooks How do I choose what syncs with QuickBooks?
+
+How do I choose what syncs with QuickBooks?
+
+How do I choose what syncs with QuickBooks?
+
+Main QuickBooks How do I choose what syncs with QuickBooks?
+
+Main QuickBooks How do I choose what syncs with QuickBooks?
+
+How do I choose what syncs with QuickBooks?
+
+How do I choose what syncs with QuickBooks?
+
+How do I choose what syncs with QuickBooks?
+
+The Contractor Foreman integration with QuickBooks and QuickBooks Desktop allows you to specify which types of records should sync and if it should be a one-way sync or a two-way sync.  The sync preferences shown below can be configured during integration and after integration.  For the purpose of this article, we are assuming you have already completed the integration.
+
+QuickBooks
+
+Menu > Settings > QuickBooks > Advanced Configuration.  From there you will see the screen below that allows you to select the modules that should be sycned.
+
+If the module is not checked, no transactions will sync
+Do not Send to QuickBooks = The Transaction will import from QuickBooks but changes (or new records) will not sync to QuickBooks
+Send to QuickBooks = Records will be sent to QuickBooks but new records created in QuickBooks will not sync to Contractor Foreman
+Sync Both Ways = This is the most popular option as it synces updates both ways so that the records on both systems match.
+Sync Existing Entries to QuickBooks = If selected, this will sync existing entries within Contractor Foreman to QuickBooks.
+
+Changes made in Contractor Foreman typically sync to QuickBooks within a few seconds but changes made in QuickBooks can take up to 5 minutes.  In both cases, give the system at least 5 minutes to sync.  If the item does not sync, refer to the Menu > Transaction Log for error details.
+
+ 
+
+QuickBooks Desktop
+
+Connector > Settings > Sync Preference.  From there you will see the screen below that allows you to select the modules that should be sycned.
+
+If the module is not checked, no transactions will sync
+Do Not Send to Contractor Foreman = Records will be sent to QuickBooks but new records created in QuickBooks will not sync to Contractor Foreman
+Send to Contractor Foreman = The Transaction will import from QuickBooks but changes (or new records) will not sync to QuickBooks
+Sync Both Ways = This is the most popular option as it synces updates both ways so that the records on both systems match.
+
+Changes made in QuickBooks Desktop or within Contractor Foreman require a sync to be initiated before the data will transfer.  This can be done by clicking the Sync option on the connector and running a manual sync or a scheduled sync.  If the item does not sync, refer to the Connector > Log for error details.
+
+The Contractor Foreman integration with QuickBooks and QuickBooks Desktop allows you to specify which types of records should sync and if it should be a one-way sync or a two-way sync.  The sync preferences shown below can be configured during integration and after integration.  For the purpose of this article, we are assuming you have already completed the integration.
+
+Menu > Settings > QuickBooks > Advanced Configuration.  From there you will see the screen below that allows you to select the modules that should be sycned.
+
+If the module is not checked, no transactions will sync
+
+Do not Send to QuickBooks = The Transaction will import from QuickBooks but changes (or new records) will not sync to QuickBooks
+
+Send to QuickBooks = Records will be sent to QuickBooks but new records created in QuickBooks will not sync to Contractor Foreman
+
+Sync Both Ways = This is the most popular option as it synces updates both ways so that the records on both systems match.
+
+Sync Existing Entries to QuickBooks = If selected, this will sync existing entries within Contractor Foreman to QuickBooks.
+
+Changes made in Contractor Foreman typically sync to QuickBooks within a few seconds but changes made in QuickBooks can take up to 5 minutes.  In both cases, give the system at least 5 minutes to sync.  If the item does not sync, refer to the Menu > Transaction Log for error details.
+
+QuickBooks Desktop
+
+Connector > Settings > Sync Preference.  From there you will see the screen below that allows you to select the modules that should be sycned.
+
+If the module is not checked, no transactions will sync
+
+Do Not Send to Contractor Foreman = Records will be sent to QuickBooks but new records created in QuickBooks will not sync to Contractor Foreman
+
+Send to Contractor Foreman = The Transaction will import from QuickBooks but changes (or new records) will not sync to QuickBooks
+
+Sync Both Ways = This is the most popular option as it synces updates both ways so that the records on both systems match.
+
+Changes made in QuickBooks Desktop or within Contractor Foreman require a sync to be initiated before the data will transfer.  This can be done by clicking the Sync option on the connector and running a manual sync or a scheduled sync.  If the item does not sync, refer to the Connector > Log for error details.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

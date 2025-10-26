@@ -1,0 +1,91 @@
+Title: How to remove a Custom Field from being used within a Feature? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-remove-a-custom-field-from-being-used-within-a-feature/
+Module: Main
+================================================================================
+
+How to remove a Custom Field from being used within a Feature?
+< All Topics
+Main Settings How to remove a Custom Field from being used within a Feature?
+
+How to remove a Custom Field from being used within a Feature?
+< All Topics
+Main Settings How to remove a Custom Field from being used within a Feature?
+
+How to remove a Custom Field from being used within a Feature?
+< All Topics
+Main Settings How to remove a Custom Field from being used within a Feature?
+
+How to remove a Custom Field from being used within a Feature?
+
+How to remove a Custom Field from being used within a Feature?
+
+Main Settings How to remove a Custom Field from being used within a Feature?
+
+Main Settings How to remove a Custom Field from being used within a Feature?
+
+How to remove a Custom Field from being used within a Feature?
+
+How to remove a Custom Field from being used within a Feature?
+
+How to remove a Custom Field from being used within a Feature?
+
+To remove a Custom Field from being used, you would need to disable it. Whichever module you are in, go to the gear icon on the top right of that module’s list view which goes into the Settings of that module. Scroll down to Custom Fields.
+
+Here, the Custom Fields can be edited or completely removed.
+
+To remove a Custom Field from being used, you would need to disable it. Whichever module you are in, go to the gear icon on the top right of that module’s list view which goes into the Settings of that module. Scroll down to Custom Fields.
+
+Here, the Custom Fields can be edited or completely removed.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

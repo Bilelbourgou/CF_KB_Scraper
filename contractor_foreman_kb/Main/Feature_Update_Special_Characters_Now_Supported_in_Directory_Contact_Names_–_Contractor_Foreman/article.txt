@@ -1,0 +1,271 @@
+Title: Feature Update: Special Characters Now Supported in Directory Contact Names – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/special-characters-now-supported-in-directory-contact-names/
+Module: Main
+================================================================================
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+< All Topics
+Main Directory & Contacts Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+< All Topics
+Main Directory & Contacts Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+< All Topics
+Main Directory & Contacts Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Main Directory & Contacts Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Main Directory & Contacts Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Directory & Contacts
+
+Directory & Contacts
+
+Directory & Contacts
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Summary:
+
+The Directory feature now supports special characters in contact names. This allows for more accurate and flexible data entry, particularly when names require formatting, branding, or international characters.
+
+You can now use special characters such as:
+
+! @ / _ & – + # ( ) * ~
+
+This applies across all contact types, including Vendor, Customer, Contractor, Employee, Lead, and Misc Contact.
+
+How to Access the Directory:
+
+From the main dashboard, click on “Menu”.
+
+
+
+
+Select “Directory”.
+
+
+
+
+At the bottom of the Directory screen, you’ll see a list of existing contacts.
+
+Each contact in the list includes the following information:
+
+Company
+Name
+Phone
+Cell
+Address
+Type (Vendor, Customer, Contractor, Employee, Lead, Misc Contact)
+
+
+
+
+How to Add or Edit a Contact with Special Characters:
+
+You can now add special characters when creating a new contact or editing an existing one.
+
+To add a new contact:
+
+Click the “+ Contact” button.
+Choose a contact type, such as:
+Contractor
+Vendor
+Customer
+Employee
+Lead
+Misc Contact
+
+
+
+
+In the Name field, enter the contact’s name using special characters as needed.
+
+Examples:
+
+Taha_Qureshi
+John Smith / Partner @ ACME
+Lucia Pérez – International Lead
+Amir-Khan (Contractor)
+
+
+
+
+Fill in the rest of the form as needed.
+Click “Save”.
+
+To edit an existing contact:
+
+Click on the name of the contact you want to update.
+In the Name field, modify the name to include special characters.
+Click “Save”.
+
+Use Case Examples:
+
+Old Name: John Smith
+New Name: John Smith / Partner @ ACME
+
+Old Name: Amir Khan
+New Name: Amir_Khan #1 (Lead)
+
+Old Name: ACME Vendor
+New Name: ACME-Vendor_International
+
+These formatting changes help better reflect branding, roles, or structured naming conventions.
+
+Additional Notes:
+
+This change only affects the contact name field in the Directory module.
+All modern browsers and mobile interfaces support the updated input.
+The system will no longer block or remove supported special characters.
+Unsupported characters such as emojis or non-standard symbols are still not allowed.
+
+Need Support?
+
+If you encounter any issues or have questions, contact the product or support team directly or message in the internal Slack channel for Directory-related questions.
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+Feature Update: Special Characters Now Supported in Directory Contact Names
+
+The Directory feature now supports special characters in contact names. This allows for more accurate and flexible data entry, particularly when names require formatting, branding, or international characters.
+
+You can now use special characters such as:
+
+! @ / _ & – + # ( ) * ~
+
+This applies across all contact types, including Vendor, Customer, Contractor, Employee, Lead, and Misc Contact.
+
+How to Access the Directory:
+
+From the main dashboard, click on “Menu”.
+
+Select “Directory”.
+
+At the bottom of the Directory screen, you’ll see a list of existing contacts.
+
+Each contact in the list includes the following information:
+
+Type (Vendor, Customer, Contractor, Employee, Lead, Misc Contact)
+
+How to Add or Edit a Contact with Special Characters:
+
+You can now add special characters when creating a new contact or editing an existing one.
+
+To add a new contact:
+
+Click the “+ Contact” button.
+
+Choose a contact type, such as:
+Contractor
+Vendor
+Customer
+Employee
+Lead
+Misc Contact
+
+In the Name field, enter the contact’s name using special characters as needed.
+
+John Smith / Partner @ ACME
+
+Lucia Pérez – International Lead
+
+Amir-Khan (Contractor)
+
+Fill in the rest of the form as needed.
+
+To edit an existing contact:
+
+Click on the name of the contact you want to update.
+
+In the Name field, modify the name to include special characters.
+
+Use Case Examples:
+
+Old Name: John Smith
+New Name: John Smith / Partner @ ACME
+
+Old Name: Amir Khan
+New Name: Amir_Khan #1 (Lead)
+
+Old Name: ACME Vendor
+New Name: ACME-Vendor_International
+
+These formatting changes help better reflect branding, roles, or structured naming conventions.
+
+Additional Notes:
+
+This change only affects the contact name field in the Directory module.
+
+All modern browsers and mobile interfaces support the updated input.
+
+The system will no longer block or remove supported special characters.
+
+Unsupported characters such as emojis or non-standard symbols are still not allowed.
+
+If you encounter any issues or have questions, contact the product or support team directly or message in the internal Slack channel for Directory-related questions.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

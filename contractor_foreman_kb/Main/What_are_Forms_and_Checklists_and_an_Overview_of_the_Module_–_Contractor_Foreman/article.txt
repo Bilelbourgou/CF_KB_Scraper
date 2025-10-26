@@ -1,0 +1,129 @@
+Title: What are Forms and Checklists and an Overview of the Module – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basics-of-forms-checklists/
+Module: Main
+================================================================================
+
+What are Forms and Checklists and an Overview of the Module
+< All Topics
+Main Forms & Checklists What are Forms and Checklists and an Overview of the Module
+
+What are Forms and Checklists and an Overview of the Module
+< All Topics
+Main Forms & Checklists What are Forms and Checklists and an Overview of the Module
+
+What are Forms and Checklists and an Overview of the Module
+< All Topics
+Main Forms & Checklists What are Forms and Checklists and an Overview of the Module
+
+What are Forms and Checklists and an Overview of the Module
+
+What are Forms and Checklists and an Overview of the Module
+
+Main Forms & Checklists What are Forms and Checklists and an Overview of the Module
+
+Main Forms & Checklists What are Forms and Checklists and an Overview of the Module
+
+Forms & Checklists
+
+Forms & Checklists
+
+Forms & Checklists
+
+What are Forms and Checklists and an Overview of the Module
+
+What are Forms and Checklists and an Overview of the Module
+
+What are Forms and Checklists and an Overview of the Module
+
+Contractor Foreman provides a powerful Forms and Checklists module that helps you streamline project management with a library of pre-loaded ready-to-use forms and checklists, covering essential areas like safety, inspections, project updates, and more. In addition to using these pre-made templates, you can easily revise or create your own custom forms to fit your specific business needs.
+
+It’s important to note that Forms and Checklists in Contractor Foreman can only be filled out by Users (Employees and Contractors that have their own account under your company) in Contractor Foreman. Non-users will not have access to the system to complete these forms digitally, though you can print them out for manual use.
+
+When you navigate to the Forms and Checklists module, you will see three widgets on top which show your Recently Submitted Forms, Recent Forms which you’ve created or modified, and your Favorite Forms.
+
+Below those widgets, you’ll see a list of forms that are categorized as Used forms and Company forms.
+
+Used forms: These are the forms you have used by either assigning a form to someone or by submitting a form.
+Company forms: Once you switch to company forms, you’ll see another filter on the right side called “All” and “Company”.
+
+All: Here, you will find useful templates that Contractor Foreman offers for you to get started on creating your own company forms. You can use these forms as they are or modify these and save them into your company forms for easy access.
+Company: Any form you’ve customized, or any form you’ve created from scratch, will appear here in company forms.
+
+You can use any of the forms either in “All” or in “Company” by clicking the “Use This Form” button to the left of each form. When you click that button, you will be directed to the form where you can fill out the form and submit it, or assign it to someone else so they can fill out the form by logging into their Contractor Foreman account. Also, you can link it to a project if it’s related to a particular project. Despite it is not mandatory, as a best practice we recommend to always select it.
+
+ 
+
+Let’s see how to use Forms and Checklists by considering an example. Imagine you have a Quality Control officer who does site visits and quality checks of the tasks that have been completed. In this case, you can create Forms for various activities to assess the quality of tasks and record them. Let’s say for plumbing, you can create a form for quality check for plumbing works and include which items need to be checked for quality assurance, such as if pipes are installed correctly without any leaks, any unused pipes have been sealed off properly, water pressure is adequate, and so on. So the QC officer can use this form to check and record these factors easily.
+
+Contractor Foreman provides a powerful Forms and Checklists module that helps you streamline project management with a library of pre-loaded ready-to-use forms and checklists, covering essential areas like safety, inspections, project updates, and more. In addition to using these pre-made templates, you can easily revise or create your own custom forms to fit your specific business needs.
+
+It’s important to note that Forms and Checklists in Contractor Foreman can only be filled out by Users (Employees and Contractors that have their own account under your company) in Contractor Foreman. Non-users will not have access to the system to complete these forms digitally, though you can print them out for manual use.
+
+When you navigate to the Forms and Checklists module, you will see three widgets on top which show your Recently Submitted Forms, Recent Forms which you’ve created or modified, and your Favorite Forms.
+
+Below those widgets, you’ll see a list of forms that are categorized as Used forms and Company forms.
+
+Used forms: These are the forms you have used by either assigning a form to someone or by submitting a form.
+Company forms: Once you switch to company forms, you’ll see another filter on the right side called “All” and “Company”.
+
+All: Here, you will find useful templates that Contractor Foreman offers for you to get started on creating your own company forms. You can use these forms as they are or modify these and save them into your company forms for easy access.
+
+Company: Any form you’ve customized, or any form you’ve created from scratch, will appear here in company forms.
+
+You can use any of the forms either in “All” or in “Company” by clicking the “Use This Form” button to the left of each form. When you click that button, you will be directed to the form where you can fill out the form and submit it, or assign it to someone else so they can fill out the form by logging into their Contractor Foreman account. Also, you can link it to a project if it’s related to a particular project. Despite it is not mandatory, as a best practice we recommend to always select it.
+
+Let’s see how to use Forms and Checklists by considering an example. Imagine you have a Quality Control officer who does site visits and quality checks of the tasks that have been completed. In this case, you can create Forms for various activities to assess the quality of tasks and record them. Let’s say for plumbing, you can create a form for quality check for plumbing works and include which items need to be checked for quality assurance, such as if pipes are installed correctly without any leaks, any unused pipes have been sealed off properly, water pressure is adequate, and so on. So the QC officer can use this form to check and record these factors easily.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.5 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						25%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						75%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

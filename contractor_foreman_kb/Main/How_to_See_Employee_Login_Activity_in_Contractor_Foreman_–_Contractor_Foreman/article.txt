@@ -1,0 +1,115 @@
+Title: How to See Employee Login Activity in Contractor Foreman – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-see-employee-login-activity-in-contractor-forman/
+Module: Main
+================================================================================
+
+Contractor Foreman allows administrators and managers to track employee login activity, including when users log in, log out, or perform actions in different modules. This helps maintain accountability and provides visibility into user activity.
+
+All employee login and activity records are stored under the Logs section in Settings.
+
+Go to Settings
+From the main menu, open Settings.
+
+From the main menu, open Settings.
+
+Open Logs
+In the Settings menu, select Logs.
+
+In the Settings menu, select Logs.
+
+Filter and Search
+Use the filters at the top to narrow results:
+User – Select a specific employee.
+Module – Filter by module activity (e.g., Daily Logs, Time Cards, To-Do).
+Date Range – Select a custom range to view activity within specific dates.
+
+Use the filters at the top to narrow results:
+User – Select a specific employee.
+Module – Filter by module activity (e.g., Daily Logs, Time Cards, To-Do).
+Date Range – Select a custom range to view activity within specific dates.
+
+User – Select a specific employee.
+
+Module – Filter by module activity (e.g., Daily Logs, Time Cards, To-Do).
+
+Date Range – Select a custom range to view activity within specific dates.
+
+User – The employee name.
+
+Module Name – Where the action took place (e.g., Time Cards, Daily Logs).
+
+Record ID – The system reference number.
+
+Date & Time – When the action occurred.
+
+Export Data (Optional)
+Click Export to CSV (top right of the log table) to download activity records for reporting or auditing purposes.
+
+Click Export to CSV (top right of the log table) to download activity records for reporting or auditing purposes.
+
+Example Use Case
+
+You can confirm if an employee logged in at the start of their shift.
+
+You can verify when they logged out or if they updated a Daily Log or Time Card.
+
+You can export the data for project managers or HR for compliance and accountability.
+
+To track employee logins and activity:
+
+Menu > Settings > Logs > Filter by User/Module/Date > Review or Export
+
+This gives you full visibility into employee access and usage within Contractor Foreman.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

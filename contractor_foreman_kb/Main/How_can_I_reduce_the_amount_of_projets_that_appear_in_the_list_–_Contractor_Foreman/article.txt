@@ -1,0 +1,144 @@
+Title: How can I reduce the amount of projets that appear in the list? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-reduce-the-amount-of-projets-that-appear-in-the-list/
+Module: Main
+================================================================================
+
+How can I reduce the amount of projets that appear in the list?
+< All Topics
+Main Crew Schedule How can I reduce the amount of projets that appear in the list?
+
+How can I reduce the amount of projets that appear in the list?
+< All Topics
+Main Crew Schedule How can I reduce the amount of projets that appear in the list?
+
+How can I reduce the amount of projets that appear in the list?
+< All Topics
+Main Crew Schedule How can I reduce the amount of projets that appear in the list?
+
+How can I reduce the amount of projets that appear in the list?
+
+How can I reduce the amount of projets that appear in the list?
+
+Main Crew Schedule How can I reduce the amount of projets that appear in the list?
+
+Main Crew Schedule How can I reduce the amount of projets that appear in the list?
+
+How can I reduce the amount of projets that appear in the list?
+
+How can I reduce the amount of projets that appear in the list?
+
+How can I reduce the amount of projets that appear in the list?
+
+You can easily control which projects are displayed in your Crew Schedule Module by updating the module’s general settings. Follow these steps:
+
+Access the Crew Schedule Module
+From the Main Menu, go to Crew Schedule.
+Open the Module Settings
+Click on the Gear Icon located in the upper-right corner of the screen to open the Module Settings.
+
+Edit General Settings
+In the settings window, click on the green pencil icon to edit the General Settings for the Crew Schedule, as shown in the image below.
+
+Filter Projects by Status
+Under the Projects Shown section, select only the Project Statuses that you consider active and want to make available for scheduling.
+Save and Apply
+Once saved, your Crew Schedule will display only the projects under the selected statuses.
+
+Note:
+The available statuses in this list are determined by what you have enabled in the Projects Module. Make sure your active project statuses are properly set there to ensure accurate filtering in your Crew Schedule.
+
+You can easily control which projects are displayed in your Crew Schedule Module by updating the module’s general settings. Follow these steps:
+
+Access the Crew Schedule Module
+From the Main Menu, go to Crew Schedule.
+
+Open the Module Settings
+Click on the Gear Icon located in the upper-right corner of the screen to open the Module Settings.
+
+Edit General Settings
+In the settings window, click on the green pencil icon to edit the General Settings for the Crew Schedule, as shown in the image below.
+
+Filter Projects by Status
+Under the Projects Shown section, select only the Project Statuses that you consider active and want to make available for scheduling.
+
+Save and Apply
+Once saved, your Crew Schedule will display only the projects under the selected statuses.
+
+Note:
+The available statuses in this list are determined by what you have enabled in the Projects Module. Make sure your active project statuses are properly set there to ensure accurate filtering in your Crew Schedule.
+
+Was this article helpful?
+    
+Tags:
+Crew People
+Crew Schedule
+Dispatch
+Field Force Calendar
+List of projects
+List of projects shown
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						50%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Crew People
+Crew Schedule
+Dispatch
+Field Force Calendar
+List of projects
+List of projects shown
+
+Field Force Calendar
+
+List of projects
+
+List of projects shown
+

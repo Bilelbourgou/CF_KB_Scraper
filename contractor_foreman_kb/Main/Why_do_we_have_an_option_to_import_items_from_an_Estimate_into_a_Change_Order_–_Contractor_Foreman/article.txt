@@ -1,0 +1,92 @@
+Title: Why do we have an option to import items from an Estimate into a Change Order? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/why-do-we-have-an-option-to-import-items-from-an-estimate-into-a-change-order/
+Module: Main
+================================================================================
+
+Why do we have an option to import items from an Estimate into a Change Order?
+< All Topics
+Main Change Orders Why do we have an option to import items from an Estimate into a Change Order?
+
+Why do we have an option to import items from an Estimate into a Change Order?
+< All Topics
+Main Change Orders Why do we have an option to import items from an Estimate into a Change Order?
+
+Why do we have an option to import items from an Estimate into a Change Order?
+< All Topics
+Main Change Orders Why do we have an option to import items from an Estimate into a Change Order?
+
+Why do we have an option to import items from an Estimate into a Change Order?
+
+Why do we have an option to import items from an Estimate into a Change Order?
+
+Main Change Orders Why do we have an option to import items from an Estimate into a Change Order?
+
+Main Change Orders Why do we have an option to import items from an Estimate into a Change Order?
+
+Why do we have an option to import items from an Estimate into a Change Order?
+
+Why do we have an option to import items from an Estimate into a Change Order?
+
+Why do we have an option to import items from an Estimate into a Change Order?
+
+In Contractor Foreman, the option to import items from an Estimate into a Change Order exists to simplify and streamline the process of creating accurate Change Orders, especially when the items related to the Change Order have already been detailed in the original Estimate, users can save time and reduce errors by importing these items directly into the Change Order. This prevents the need to recreate each item from scratch manually, ensuring that all details such as unit costs and descriptions are consistent with the original project Estimate.
+
+While importing from an Estimate is a useful tool, it is not mandatory. Users have the flexibility to add items manually or adjust them as needed, allowing for a fully customized Change Order. This option gives project managers the freedom to handle different situations, whether they are dealing with predefined work from the Estimate or entirely new tasks that have come up during the project.
+
+In Contractor Foreman, the option to import items from an Estimate into a Change Order exists to simplify and streamline the process of creating accurate Change Orders, especially when the items related to the Change Order have already been detailed in the original Estimate, users can save time and reduce errors by importing these items directly into the Change Order. This prevents the need to recreate each item from scratch manually, ensuring that all details such as unit costs and descriptions are consistent with the original project Estimate.
+
+While importing from an Estimate is a useful tool, it is not mandatory. Users have the flexibility to add items manually or adjust them as needed, allowing for a fully customized Change Order. This option gives project managers the freedom to handle different situations, whether they are dealing with predefined work from the Estimate or entirely new tasks that have come up during the project.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.7 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						33%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						67%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

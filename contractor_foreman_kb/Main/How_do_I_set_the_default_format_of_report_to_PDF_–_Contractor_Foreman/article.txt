@@ -1,0 +1,91 @@
+Title: How do I set the default format of report to PDF? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-set-the-default-format-of-report-to-pdf/
+Module: Main
+================================================================================
+
+How do I set the default format of report to PDF?
+< All Topics
+Main Reports How do I set the default format of report to PDF?
+
+How do I set the default format of report to PDF?
+< All Topics
+Main Reports How do I set the default format of report to PDF?
+
+How do I set the default format of report to PDF?
+< All Topics
+Main Reports How do I set the default format of report to PDF?
+
+How do I set the default format of report to PDF?
+
+How do I set the default format of report to PDF?
+
+Main Reports How do I set the default format of report to PDF?
+
+Main Reports How do I set the default format of report to PDF?
+
+How do I set the default format of report to PDF?
+
+How do I set the default format of report to PDF?
+
+How do I set the default format of report to PDF?
+
+Report formats can be set right before generating a report to Excel, CSV or PDF. Whenever you choose the criteria for the report, you should find a radio button on the bottom that asks if it is a PDF, Excel or CSV and you can make the choice there.
+
+To go to reports, please go to the Menu and choose Reports.
+
+Report formats can be set right before generating a report to Excel, CSV or PDF. Whenever you choose the criteria for the report, you should find a radio button on the bottom that asks if it is a PDF, Excel or CSV and you can make the choice there.
+
+To go to reports, please go to the Menu and choose Reports.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

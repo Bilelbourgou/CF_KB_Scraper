@@ -1,0 +1,168 @@
+Title: Zapier Integration – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/zapier-integration/
+Module: Main
+================================================================================
+
+Zapier Integration
+< All Topics
+Main Getting Started Zapier Integration
+
+Zapier Integration
+< All Topics
+Main Getting Started Zapier Integration
+
+Zapier Integration
+< All Topics
+Main Getting Started Zapier Integration
+
+Zapier Integration
+
+Zapier Integration
+
+Main Getting Started Zapier Integration
+
+Main Getting Started Zapier Integration
+
+Zapier Integration
+
+Zapier Integration
+
+Zapier Integration
+
+The integration with Zapier makes it easy for you to send data from Contractor Foreman to other systems (such as MailChimp, Constant Contact, Zoho, Dropbox, OneDrive, and more). Although this process is fairly easy, we are unable to provide support for any settings or configuration outside of our system. Zapier will be able to assist with those questions.
+
+Getting Started: If you do not already have an account, you will need to create a free Zapier account at https://zapier.com/sign-up
+
+From your Contractor Foreman account, go to Menu > Settings > Integration > Zapier
+From there, click on the Integration URL
+Shortly after you’ll be asked to copy the API key displayed on the screen.
+Click on the Zapier App link given there
+Accept Invitation
+Go to Zapier.com and login (or create a free account if you do not have one)
+Click on New Zaps (on the left) and then click Create Zap (on the right)
+In the Trigger box, search for and select Contractor Foreman.
+Select “Lead” from the Trigger Event list.
+Click Continue
+Click “Sign in to Contractor Foreman”
+Paste the API Key copied earlier into the popup.
+Click “Test Trigger”
+If you see, sample Lead details – You’re almost done.
+Now continue and select Action.
+Search “MailChimp”
+Selection Action (Create New Lead or Update)
+Sign into MailChimp
+Map the fields
+
+The step below are the same as the ones above but with visual references.
+
+Step 7
+
+Step 8
+
+Step 10
+
+Step 11
+
+Step 12
+
+Step 13
+
+Step 15
+
+Step 16
+
+Step 17
+
+The integration with Zapier makes it easy for you to send data from Contractor Foreman to other systems (such as MailChimp, Constant Contact, Zoho, Dropbox, OneDrive, and more). Although this process is fairly easy, we are unable to provide support for any settings or configuration outside of our system. Zapier will be able to assist with those questions.
+
+Getting Started: If you do not already have an account, you will need to create a free Zapier account at https://zapier.com/sign-up
+
+From your Contractor Foreman account, go to Menu > Settings > Integration > Zapier
+
+From there, click on the Integration URL
+
+Shortly after you’ll be asked to copy the API key displayed on the screen.
+
+Click on the Zapier App link given there
+
+Accept Invitation
+
+Go to Zapier.com and login (or create a free account if you do not have one)
+
+Click on New Zaps (on the left) and then click Create Zap (on the right)
+
+In the Trigger box, search for and select Contractor Foreman.
+
+Select “Lead” from the Trigger Event list.
+
+Click “Sign in to Contractor Foreman”
+
+Paste the API Key copied earlier into the popup.
+
+Click “Test Trigger”
+
+If you see, sample Lead details – You’re almost done.
+
+Now continue and select Action.
+
+Search “MailChimp”
+
+Selection Action (Create New Lead or Update)
+
+Sign into MailChimp
+
+The step below are the same as the ones above but with visual references.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.8 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						50%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

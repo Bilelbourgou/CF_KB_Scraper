@@ -1,0 +1,187 @@
+Title: How do I resend or download a generated/sent document? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-resend-or-download-a-generated-sent-document/
+Module: Main
+================================================================================
+
+How do I resend or download a generated/sent document?
+< All Topics
+Main Document Writer How do I resend or download a generated/sent document?
+
+How do I resend or download a generated/sent document?
+< All Topics
+Main Document Writer How do I resend or download a generated/sent document?
+
+How do I resend or download a generated/sent document?
+< All Topics
+Main Document Writer How do I resend or download a generated/sent document?
+
+How do I resend or download a generated/sent document?
+
+How do I resend or download a generated/sent document?
+
+Main Document Writer How do I resend or download a generated/sent document?
+
+Main Document Writer How do I resend or download a generated/sent document?
+
+How do I resend or download a generated/sent document?
+
+How do I resend or download a generated/sent document?
+
+How do I resend or download a generated/sent document?
+
+Resending or Downloading a Sent Document
+
+Purpose:
+
+To explain how to locate, resend, or download a document that has already been generated and sent using the Document Writer.
+
+Overview:
+
+Once a document has been created and merged using the Document Writer and then sent, it is no longer stored within the Document Writer interface itself. However, a record of the sent document is retained in the system and can be accessed through the List View.
+
+Steps to Resend or Download a Document:
+
+1. Access the List View:
+
+Navigate to the Document Writer module from the main menu.
+
+Click on List View to see a history of previously created and sent documents.
+
+2. Locate the Document:
+
+Use the search bar or available filters to narrow down results by:
+Document name
+Project
+Date sent
+Customer or recipient name
+
+3. Resend the Document:
+
+Once you find the document in the list:
+Click the three-dot icon (⋯) on the far right of the document row.
+
+Choose “View/Email PDF”.
+Enter the recipient’s information or adjust the message as needed.
+Click Send to resend the document.
+
+4. Download the Document:
+
+From the same three-dot menu, select “Download” to save a copy of the document to your device.
+
+Important Notes:
+
+Edits to the original document are not available once it has been merged and sent. To make changes, you will need to create a new version from the Document Writer.
+Sent documents are stored for recordkeeping and can be accessed anytime through the List View.
+
+Summary:
+
+To resend or download a document, go to the Document Writer’s List View, locate the desired file, and use the action menu to email or download it. Documents are not editable after being merged and sent but can be regenerated if needed.
+
+Resending or Downloading a Sent Document
+
+Resending or Downloading a Sent Document
+
+To explain how to locate, resend, or download a document that has already been generated and sent using the Document Writer.
+
+Once a document has been created and merged using the Document Writer and then sent, it is no longer stored within the Document Writer interface itself. However, a record of the sent document is retained in the system and can be accessed through the List View.
+
+Steps to Resend or Download a Document:
+
+1. Access the List View:
+
+Navigate to the Document Writer module from the main menu.
+
+Click on List View to see a history of previously created and sent documents.
+
+2. Locate the Document:
+
+Use the search bar or available filters to narrow down results by:
+Document name
+Project
+Date sent
+Customer or recipient name
+
+Customer or recipient name
+
+3. Resend the Document:
+
+Once you find the document in the list:
+Click the three-dot icon (⋯) on the far right of the document row.
+
+Click the three-dot icon (⋯) on the far right of the document row.
+
+Choose “View/Email PDF”.
+Enter the recipient’s information or adjust the message as needed.
+Click Send to resend the document.
+
+Choose “View/Email PDF”.
+
+Enter the recipient’s information or adjust the message as needed.
+
+Click Send to resend the document.
+
+4. Download the Document:
+
+From the same three-dot menu, select “Download” to save a copy of the document to your device.
+
+Important Notes:
+
+Edits to the original document are not available once it has been merged and sent. To make changes, you will need to create a new version from the Document Writer.
+
+Sent documents are stored for recordkeeping and can be accessed anytime through the List View.
+
+To resend or download a document, go to the Document Writer’s List View, locate the desired file, and use the action menu to email or download it. Documents are not editable after being merged and sent but can be regenerated if needed.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,174 @@
+Title: How do we create a bid package from an Estimate? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-we-create-a-bid-package-from-an-estimate/
+Module: Main
+================================================================================
+
+How do we create a bid package from an Estimate?
+< All Topics
+Main Bid Manager How do we create a bid package from an Estimate?
+
+How do we create a bid package from an Estimate?
+< All Topics
+Main Bid Manager How do we create a bid package from an Estimate?
+
+How do we create a bid package from an Estimate?
+< All Topics
+Main Bid Manager How do we create a bid package from an Estimate?
+
+How do we create a bid package from an Estimate?
+
+How do we create a bid package from an Estimate?
+
+Main Bid Manager How do we create a bid package from an Estimate?
+
+Main Bid Manager How do we create a bid package from an Estimate?
+
+How do we create a bid package from an Estimate?
+
+How do we create a bid package from an Estimate?
+
+How do we create a bid package from an Estimate?
+
+How to Create a Bid Package from an Estimate
+
+To create a Bid Package from an Estimate:
+
+Open the Estimate in question.
+
+Select the Bidding tab.
+
+Select +Bid Package to get started.
+
+Entering Itemized Bids on Behalf of Subcontractors
+
+If you want to manually enter bids on behalf of your subcontractors, the correct way to handle this is by using the Invite to Bid option.
+
+Go to Settings > Notifications.
+
+Enable the option that sends a notification to the subcontractor once the Invite to Bid has been sent.
+
+At this point, you can add the name of an employee who will be responsible for entering the subcontractor’s bid information.
+
+This setting applies system-wide (company-wide), not per estimate, estimator, or salesperson.
+
+The designated employee will receive a copy of the Invite to Bid notification and can then fill in the required fields on behalf of the subcontractor.
+
+This works as a workaround to ensure bid information is captured even if the subcontractor does not complete the form directly.
+
+Key Points
+
+Subcontractors are notified automatically when an Invite to Bid is sent.
+
+An employee can be assigned to input bid details on the subcontractor’s behalf.
+
+This ensures all required information is collected accurately, without relying on the subcontractor to enter it themselves.
+
+How to Create a Bid Package from an Estimate
+
+To create a Bid Package from an Estimate:
+
+Open the Estimate in question.
+
+Open the Estimate in question.
+
+Select the Bidding tab.
+
+Select the Bidding tab.
+
+Select +Bid Package to get started.
+
+Select +Bid Package to get started.
+
+Entering Itemized Bids on Behalf of Subcontractors
+
+If you want to manually enter bids on behalf of your subcontractors, the correct way to handle this is by using the Invite to Bid option.
+
+Go to Settings > Notifications.
+
+Go to Settings > Notifications.
+
+Enable the option that sends a notification to the subcontractor once the Invite to Bid has been sent.
+
+Enable the option that sends a notification to the subcontractor once the Invite to Bid has been sent.
+
+At this point, you can add the name of an employee who will be responsible for entering the subcontractor’s bid information.
+
+At this point, you can add the name of an employee who will be responsible for entering the subcontractor’s bid information.
+
+This setting applies system-wide (company-wide), not per estimate, estimator, or salesperson.
+
+This setting applies system-wide (company-wide), not per estimate, estimator, or salesperson.
+
+The designated employee will receive a copy of the Invite to Bid notification and can then fill in the required fields on behalf of the subcontractor.
+
+The designated employee will receive a copy of the Invite to Bid notification and can then fill in the required fields on behalf of the subcontractor.
+
+This works as a workaround to ensure bid information is captured even if the subcontractor does not complete the form directly.
+
+This works as a workaround to ensure bid information is captured even if the subcontractor does not complete the form directly.
+
+Subcontractors are notified automatically when an Invite to Bid is sent.
+
+Subcontractors are notified automatically when an Invite to Bid is sent.
+
+An employee can be assigned to input bid details on the subcontractor’s behalf.
+
+An employee can be assigned to input bid details on the subcontractor’s behalf.
+
+This ensures all required information is collected accurately, without relying on the subcontractor to enter it themselves.
+
+This ensures all required information is collected accurately, without relying on the subcontractor to enter it themselves.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			4 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

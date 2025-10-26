@@ -1,0 +1,97 @@
+Title: How do I add or change markups to multiple line items in the Cost Items Database? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-or-change-markups-to-multiple-line-items-in-the-cost-items-database/
+Module: Main
+================================================================================
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+< All Topics
+Main Cost Items Database How do I add or change markups to multiple line items in the Cost Items Database?
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+< All Topics
+Main Cost Items Database How do I add or change markups to multiple line items in the Cost Items Database?
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+< All Topics
+Main Cost Items Database How do I add or change markups to multiple line items in the Cost Items Database?
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+
+Main Cost Items Database How do I add or change markups to multiple line items in the Cost Items Database?
+
+Main Cost Items Database How do I add or change markups to multiple line items in the Cost Items Database?
+
+Cost Items Database
+
+Cost Items Database
+
+Cost Items Database
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+
+How do I add or change markups to multiple line items in the Cost Items Database?
+
+To change markups to multiple line items in the Cost Items Database, go to the Menu and select Cost Items Database.
+
+Find the drop down on the top right and choose Automatic/ Bulk Markup and fill in the details and it should apply the Markup to all the items in Bulk.
+
+To change markups to multiple line items in the Cost Items Database, go to the Menu and select Cost Items Database.
+
+Find the drop down on the top right and choose Automatic/ Bulk Markup and fill in the details and it should apply the Markup to all the items in Bulk.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

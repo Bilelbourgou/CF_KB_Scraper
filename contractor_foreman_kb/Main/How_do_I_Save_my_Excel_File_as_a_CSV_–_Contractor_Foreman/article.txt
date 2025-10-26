@@ -1,0 +1,133 @@
+Title: How do I Save my Excel File as a CSV? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/save-excel-file-csv/
+Module: Main
+================================================================================
+
+How do I Save my Excel File as a CSV?
+< All Topics
+Main Directory & Contacts How do I Save my Excel File as a CSV?
+
+How do I Save my Excel File as a CSV?
+< All Topics
+Main Directory & Contacts How do I Save my Excel File as a CSV?
+
+How do I Save my Excel File as a CSV?
+< All Topics
+Main Directory & Contacts How do I Save my Excel File as a CSV?
+
+How do I Save my Excel File as a CSV?
+
+How do I Save my Excel File as a CSV?
+
+Main Directory & Contacts How do I Save my Excel File as a CSV?
+
+Main Directory & Contacts How do I Save my Excel File as a CSV?
+
+Directory & Contacts
+
+Directory & Contacts
+
+Directory & Contacts
+
+How do I Save my Excel File as a CSV?
+
+How do I Save my Excel File as a CSV?
+
+How do I Save my Excel File as a CSV?
+
+Importing data is the best way to quickly get information into Contractor Foreman. If this is new to you, start small with just a couple lines of data before importing everything.
+
+Open the Excel file
+Go to File > Save As
+Excel will default to “Excel Workbook (*.xlsx)”
+Click this option to see a list of additional formats.
+About half-way down you will see “CSV (comma delimited) (*.csv)”
+Use this option. Do not use the other CSV options that are available.
+Save the file and then close it.
+Now you can import the file. You will be able to verify the data prior to it importing.
+
+Importing data is the best way to quickly get information into Contractor Foreman. If this is new to you, start small with just a couple lines of data before importing everything.
+
+Open the Excel file
+
+Go to File > Save As
+
+Excel will default to “Excel Workbook (*.xlsx)”
+
+Click this option to see a list of additional formats.
+
+About half-way down you will see “CSV (comma delimited) (*.csv)”
+
+Use this option. Do not use the other CSV options that are available.
+
+Save the file and then close it.
+
+Now you can import the file. You will be able to verify the data prior to it importing.
+
+Was this article helpful?
+    
+Tags:
+CSV File
+Importing
+Importing Contacts
+Uploading
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+CSV File
+Importing
+Importing Contacts
+Uploading
+
+Importing Contacts
+

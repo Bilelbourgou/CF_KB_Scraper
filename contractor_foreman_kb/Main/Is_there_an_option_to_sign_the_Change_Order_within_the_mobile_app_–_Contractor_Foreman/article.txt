@@ -1,0 +1,100 @@
+Title: Is there an option to sign the Change Order within the mobile app? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/is-there-an-option-to-sign-the-change-order-within-the-mobile-app/
+Module: Main
+================================================================================
+
+Is there an option to sign the Change Order within the mobile app?
+< All Topics
+Main Change Orders Is there an option to sign the Change Order within the mobile app?
+
+Is there an option to sign the Change Order within the mobile app?
+< All Topics
+Main Change Orders Is there an option to sign the Change Order within the mobile app?
+
+Is there an option to sign the Change Order within the mobile app?
+< All Topics
+Main Change Orders Is there an option to sign the Change Order within the mobile app?
+
+Is there an option to sign the Change Order within the mobile app?
+
+Is there an option to sign the Change Order within the mobile app?
+
+Main Change Orders Is there an option to sign the Change Order within the mobile app?
+
+Main Change Orders Is there an option to sign the Change Order within the mobile app?
+
+Is there an option to sign the Change Order within the mobile app?
+
+Is there an option to sign the Change Order within the mobile app?
+
+Is there an option to sign the Change Order within the mobile app?
+
+Yes, Contractor Foreman offers the option to capture an owner’s approval for a Change Order directly within the mobile app, whether you’re using Android or iOS. To sign a Change Order within the mobile app, open the Contractor Foreman mobile app on your Android or iOS device. Navigate to the Change Order you want to have signed.
+
+Go to the edit mode by clicking the pencil icon, and scroll down to find the “Add Signature” option. Click on that, and you will be prompted to sign and save the signature.
+
+Contractor Foreman Mobile App – Collecting Owner’s signature in my Change Order
+
+This feature makes it easier to get approval for changes on the go, ensuring that you can streamline your processes even when working remotely or on-site. If you print the PDF Version of the Change Order you will find the Owner’s signature there.
+
+Yes, Contractor Foreman offers the option to capture an owner’s approval for a Change Order directly within the mobile app, whether you’re using Android or iOS. To sign a Change Order within the mobile app, open the Contractor Foreman mobile app on your Android or iOS device. Navigate to the Change Order you want to have signed.
+
+Go to the edit mode by clicking the pencil icon, and scroll down to find the “Add Signature” option. Click on that, and you will be prompted to sign and save the signature.
+
+Contractor Foreman Mobile App – Collecting Owner’s signature in my Change Order
+
+This feature makes it easier to get approval for changes on the go, ensuring that you can streamline your processes even when working remotely or on-site. If you print the PDF Version of the Change Order you will find the Owner’s signature there.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

@@ -1,0 +1,150 @@
+Title: File and Photo Upload Limits – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/file-and-photo-upload-limits/
+Module: Main
+================================================================================
+
+File and Photo Upload Limits
+< All Topics
+Main Files and Photos File and Photo Upload Limits
+
+File and Photo Upload Limits
+< All Topics
+Main Files and Photos File and Photo Upload Limits
+
+File and Photo Upload Limits
+< All Topics
+Main Files and Photos File and Photo Upload Limits
+
+File and Photo Upload Limits
+
+File and Photo Upload Limits
+
+Main Files and Photos File and Photo Upload Limits
+
+Main Files and Photos File and Photo Upload Limits
+
+Files and Photos
+
+Files and Photos
+
+Files and Photos
+
+File and Photo Upload Limits
+
+File and Photo Upload Limits
+
+File and Photo Upload Limits
+
+File and Photo Upload Limits
+
+When working with files and photos in the system, there are two different types of limits to be aware of:
+
+1. Files Displayed in PDF Templates (Forms, Estimates, Daily Logs, Invoices, etc.)
+
+The current limit is 120 files that can be shown or displayed on a single PDF.
+Exceeding this limit may cause errors when viewing, downloading, or emailing the PDF.
+Example: If you attach more than 120 photos to a Daily Log, the system may fail when generating the PDF.
+
+2. Uploading Files and Photos into the System (Files and Photos Modules)
+
+Uploads are subject to two limits:
+File size limit: 150 MB per upload.
+File count limit: Maximum of 50 files per upload.
+If either limit is exceeded, the upload will fail.
+Example: If you try to upload 75 photos at once, the system will not accept the upload.
+
+Key Takeaways
+
+Files in PDFs: Maximum of 120 files per PDF (e.g., daily logs, estimates, invoices).
+Uploads into system: Max 50 files per upload and 150 MB total.
+
+We recommend keeping within these limits to ensure smooth uploading, viewing, and PDF generation.
+
+Do you want me to also reformat this into a polished article layout (with headings, spacing, and bullet hierarchy) like a knowledge base article, or keep it as plain text like this?
+
+File and Photo Upload Limits
+
+When working with files and photos in the system, there are two different types of limits to be aware of:
+
+1. Files Displayed in PDF Templates (Forms, Estimates, Daily Logs, Invoices, etc.)
+
+The current limit is 120 files that can be shown or displayed on a single PDF.
+
+Exceeding this limit may cause errors when viewing, downloading, or emailing the PDF.
+
+Example: If you attach more than 120 photos to a Daily Log, the system may fail when generating the PDF.
+
+2. Uploading Files and Photos into the System (Files and Photos Modules)
+
+Uploads are subject to two limits:
+File size limit: 150 MB per upload.
+File count limit: Maximum of 50 files per upload.
+
+File size limit: 150 MB per upload.
+
+File count limit: Maximum of 50 files per upload.
+
+If either limit is exceeded, the upload will fail.
+
+Example: If you try to upload 75 photos at once, the system will not accept the upload.
+
+Files in PDFs: Maximum of 120 files per PDF (e.g., daily logs, estimates, invoices).
+
+Uploads into system: Max 50 files per upload and 150 MB total.
+
+We recommend keeping within these limits to ensure smooth uploading, viewing, and PDF generation.
+
+Do you want me to also reformat this into a polished article layout (with headings, spacing, and bullet hierarchy) like a knowledge base article, or keep it as plain text like this?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

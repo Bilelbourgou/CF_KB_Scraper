@@ -1,0 +1,105 @@
+Title: Can I keep the opportunity details after creating an estimate? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-i-keep-the-opportunity-details-after-creating-an-estimate/
+Module: Main
+================================================================================
+
+Can I keep the opportunity details after creating an estimate?
+< All Topics
+Main Opportunities Can I keep the opportunity details after creating an estimate?
+
+Can I keep the opportunity details after creating an estimate?
+< All Topics
+Main Opportunities Can I keep the opportunity details after creating an estimate?
+
+Can I keep the opportunity details after creating an estimate?
+< All Topics
+Main Opportunities Can I keep the opportunity details after creating an estimate?
+
+Can I keep the opportunity details after creating an estimate?
+
+Can I keep the opportunity details after creating an estimate?
+
+Main Opportunities Can I keep the opportunity details after creating an estimate?
+
+Main Opportunities Can I keep the opportunity details after creating an estimate?
+
+Can I keep the opportunity details after creating an estimate?
+
+Can I keep the opportunity details after creating an estimate?
+
+Can I keep the opportunity details after creating an estimate?
+
+Yes — all your Opportunity details remain intact after creating an Estimate. When you create an Estimate from within an Opportunity, the system simply links the Estimate to that Opportunity record. Nothing is removed or altered.
+
+Your Opportunity — including its details, attachments, notes, photos, and any other information — stays exactly as it is.
+
+However, once the Estimate is approved, the Opportunity will automatically convert into a Project. When that happens, all the information from the Opportunity (notes, files, estimate, etc.) will seamlessly transfer over to the new Project record, ensuring that no data is lost in the process.
+
+In short:
+
+Creating an Estimate does not affect your Opportunity details.
+Approving the Estimate simply converts your Opportunity into a Project — keeping all your data connected and organized.
+
+Yes — all your Opportunity details remain intact after creating an Estimate. When you create an Estimate from within an Opportunity, the system simply links the Estimate to that Opportunity record. Nothing is removed or altered.
+
+Your Opportunity — including its details, attachments, notes, photos, and any other information — stays exactly as it is.
+
+However, once the Estimate is approved, the Opportunity will automatically convert into a Project. When that happens, all the information from the Opportunity (notes, files, estimate, etc.) will seamlessly transfer over to the new Project record, ensuring that no data is lost in the process.
+
+Creating an Estimate does not affect your Opportunity details.
+
+Approving the Estimate simply converts your Opportunity into a Project — keeping all your data connected and organized.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

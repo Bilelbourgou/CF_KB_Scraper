@@ -1,0 +1,148 @@
+Title: How is Labor Calculated – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-is-labor-calculated/?seq_no=2
+Module: Main
+================================================================================
+
+How is Labor Calculated
+< All Topics
+Main Time Cards How is Labor Calculated
+
+How is Labor Calculated
+< All Topics
+Main Time Cards How is Labor Calculated
+
+How is Labor Calculated
+< All Topics
+Main Time Cards How is Labor Calculated
+
+How is Labor Calculated
+
+How is Labor Calculated
+
+Main Time Cards How is Labor Calculated
+
+Main Time Cards How is Labor Calculated
+
+How is Labor Calculated
+
+How is Labor Calculated
+
+How is Labor Calculated
+
+Contractor Foreman makes it easy to add your estimated labor amounts as well as track labor and calculate your costs.
+
+Estimated
+
+When creating an estimate, add a Labor item to your Estimate (or Schedule of Values) and associate the appropriate cost code to it. In order for labor to be calculated correctly, make sure to enter it as an hourly rate and not as a lumpsum rate.
+
+Example
+Item Type: Labor
+Item Name: Framing
+Cost Code: 06110-515 – Framing, Columns
+QTY: 14
+Unit: Hours
+Price: $75
+
+Using the example above, our estimated labor for cost code “06110-515 – Framing, Columns” will be 14*75=$1050.
+
+NOTE: Currently the rate is taken from the hour rate associated with the cost code. Another option is to calculate the rate based on the Employees wage, billing rate, or burden rate.
+
+Tracking Labor
+
+Contractor Foreman provides several different time card solutions that your team can use to easily track the time spent on a project and performing each task. The key to correct labor tracking is making sure that your crew selects the correct Project and the correct Cost Code each time they they clock in.
+
+Example
+Time Card: 17 Hours
+Cost Code: 06110-515 – Framing, Columns
+
+Using the example above, our committed labor for cost code “06110-515 – Framing, Columns” will be 17*75=$1275.
+
+Calculating Labor Cost
+
+When you correctly setup your labor items in your Estimate (or SOV) and when your crew correctly selects the project and cost code while performing work, the labor costs will be quickly available in the Financial tab of the project as well as in the Labor reports.
+
+In the report, it will show an over/under of $1050 – $1275= ($225). So here, we underestimated and over spent.
+
+Contractor Foreman makes it easy to add your estimated labor amounts as well as track labor and calculate your costs.
+
+When creating an estimate, add a Labor item to your Estimate (or Schedule of Values) and associate the appropriate cost code to it. In order for labor to be calculated correctly, make sure to enter it as an hourly rate and not as a lumpsum rate.
+
+Example
+Item Type: Labor
+Item Name: Framing
+Cost Code: 06110-515 – Framing, Columns
+QTY: 14
+Unit: Hours
+Price: $75
+
+Using the example above, our estimated labor for cost code “06110-515 – Framing, Columns” will be 14*75=$1050.
+
+NOTE: Currently the rate is taken from the hour rate associated with the cost code. Another option is to calculate the rate based on the Employees wage, billing rate, or burden rate.
+
+Contractor Foreman provides several different time card solutions that your team can use to easily track the time spent on a project and performing each task. The key to correct labor tracking is making sure that your crew selects the correct Project and the correct Cost Code each time they they clock in.
+
+Example
+Time Card: 17 Hours
+Cost Code: 06110-515 – Framing, Columns
+
+Using the example above, our committed labor for cost code “06110-515 – Framing, Columns” will be 17*75=$1275.
+
+Calculating Labor Cost
+
+When you correctly setup your labor items in your Estimate (or SOV) and when your crew correctly selects the project and cost code while performing work, the labor costs will be quickly available in the Financial tab of the project as well as in the Labor reports.
+
+In the report, it will show an over/under of $1050 – $1275= ($225). So here, we underestimated and over spent.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.4 out of 5 stars
+			7 ratings		 					
+						5 Stars
+						 							
+						
+						43%
+					 					
+						4 Stars
+						 							
+						
+						14%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						14%
+					 					
+						1 Stars
+						 							
+						
+						29%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

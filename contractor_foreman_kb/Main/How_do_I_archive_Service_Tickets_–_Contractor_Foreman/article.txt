@@ -1,0 +1,151 @@
+Title: How do I archive Service Tickets? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-archive-service-tickets/
+Module: Main
+================================================================================
+
+How do I archive Service Tickets?
+< All Topics
+Main Service Tickets How do I archive Service Tickets?
+
+How do I archive Service Tickets?
+< All Topics
+Main Service Tickets How do I archive Service Tickets?
+
+How do I archive Service Tickets?
+< All Topics
+Main Service Tickets How do I archive Service Tickets?
+
+How do I archive Service Tickets?
+
+How do I archive Service Tickets?
+
+Main Service Tickets How do I archive Service Tickets?
+
+Main Service Tickets How do I archive Service Tickets?
+
+How do I archive Service Tickets?
+
+How do I archive Service Tickets?
+
+How do I archive Service Tickets?
+
+Archiving Service Tickets is a great way to keep your dashboard organized and focus only on active or pending items, while still keeping records accessible for future reference.
+
+Step 1: Open the Service Ticket
+Go to the Service Tickets module from the main menu.
+Open the specific Service Ticket you want to archive.
+Step 2: Archive the Service Ticket
+Click on the three-dot icon (⋯) in the top-right corner of the screen to open the action menu.
+Look for the file/archive icon and click “Archive.”
+The Service Ticket will now be moved out of your active list and stored in the archived records.
+
+Archiving is useful when a service ticket has been fully completed and invoiced, or simply when you no longer need to display it on your active dashboard but still want to keep a record of it.
+
+Step 3: View or Unarchive Archived Service Tickets
+
+If you ever need to retrieve or review an archived Service Ticket:
+
+Go to the Service Tickets dashboard.
+Click on the funnel (filter) icon at the top of the screen.
+Under Record Status, switch from Active to Archived or All.
+Once you locate the archived Service Ticket, open it and use the three-dot icon again to Unarchive it if needed.
+
+This makes it easy to bring archived records back into the active list if they require follow-up or reactivation.
+
+Why Archiving Matters
+Keeps your dashboard clean and organized.
+Ensures you don’t accidentally delete important records.
+Makes it easy to backtrack past service history for audits, disputes, or customer follow-ups.
+
+Archiving Service Tickets is a great way to keep your dashboard organized and focus only on active or pending items, while still keeping records accessible for future reference.
+
+Step 1: Open the Service Ticket
+
+Go to the Service Tickets module from the main menu.
+
+Open the specific Service Ticket you want to archive.
+
+Step 2: Archive the Service Ticket
+
+Click on the three-dot icon (⋯) in the top-right corner of the screen to open the action menu.
+
+Look for the file/archive icon and click “Archive.”
+
+The Service Ticket will now be moved out of your active list and stored in the archived records.
+
+Archiving is useful when a service ticket has been fully completed and invoiced, or simply when you no longer need to display it on your active dashboard but still want to keep a record of it.
+
+Step 3: View or Unarchive Archived Service Tickets
+
+If you ever need to retrieve or review an archived Service Ticket:
+
+Go to the Service Tickets dashboard.
+
+Click on the funnel (filter) icon at the top of the screen.
+
+Under Record Status, switch from Active to Archived or All.
+
+Once you locate the archived Service Ticket, open it and use the three-dot icon again to Unarchive it if needed.
+
+This makes it easy to bring archived records back into the active list if they require follow-up or reactivation.
+
+Why Archiving Matters
+
+Keeps your dashboard clean and organized.
+
+Ensures you don’t accidentally delete important records.
+
+Makes it easy to backtrack past service history for audits, disputes, or customer follow-ups.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

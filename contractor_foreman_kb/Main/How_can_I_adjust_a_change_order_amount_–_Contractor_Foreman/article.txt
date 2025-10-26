@@ -1,0 +1,98 @@
+Title: How can I adjust a change order amount? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-can-i-adjust-a-change-order-amount/
+Module: Main
+================================================================================
+
+How can I adjust a change order amount?
+< All Topics
+Main Change Orders How can I adjust a change order amount?
+
+How can I adjust a change order amount?
+< All Topics
+Main Change Orders How can I adjust a change order amount?
+
+How can I adjust a change order amount?
+< All Topics
+Main Change Orders How can I adjust a change order amount?
+
+How can I adjust a change order amount?
+
+How can I adjust a change order amount?
+
+Main Change Orders How can I adjust a change order amount?
+
+Main Change Orders How can I adjust a change order amount?
+
+How can I adjust a change order amount?
+
+How can I adjust a change order amount?
+
+How can I adjust a change order amount?
+
+Change Orders in Contractor Foreman are used to document and manage additional work that was not initially included in the original contract. There are times when you may need to adjust the amount on a Change Order, and this can only be done when the Change Order status is set to Open. Below are the steps to guide you through adjusting the amount of a Change Order.
+
+Navigate to the Change Orders Module, find and select the Change Order that you need to adjust from the list of Change Orders. Once inside the selected Change Order, you can edit existing items, remove items, and add new items to the change order.
+If the Change Order’s status is set to Pending Approval, Approved, or Billed, you will not be able to change your change order amount.
+
+Just click on the QTY or Unit Cost for easy and quick changes or click on the Eyeball icon to open the whole cost card and edit more values. Note this is per line item as shown below. Also, you can click on the “Add Item to Change Order” to add a complete new line item to the Change Order.
+
+Change Orders in Contractor Foreman are used to document and manage additional work that was not initially included in the original contract. There are times when you may need to adjust the amount on a Change Order, and this can only be done when the Change Order status is set to Open. Below are the steps to guide you through adjusting the amount of a Change Order.
+
+Navigate to the Change Orders Module, find and select the Change Order that you need to adjust from the list of Change Orders. Once inside the selected Change Order, you can edit existing items, remove items, and add new items to the change order.
+If the Change Order’s status is set to Pending Approval, Approved, or Billed, you will not be able to change your change order amount.
+
+Just click on the QTY or Unit Cost for easy and quick changes or click on the Eyeball icon to open the whole cost card and edit more values. Note this is per line item as shown below. Also, you can click on the “Add Item to Change Order” to add a complete new line item to the Change Order.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+4 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

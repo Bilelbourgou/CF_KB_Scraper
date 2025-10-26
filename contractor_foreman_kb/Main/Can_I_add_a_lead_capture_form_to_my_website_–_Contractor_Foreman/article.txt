@@ -1,0 +1,114 @@
+Title: Can I add a lead capture form to my website? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-i-add-a-lead-capture-form-to-my-website/
+Module: Main
+================================================================================
+
+Can I add a lead capture form to my website?
+< All Topics
+Main Leads Can I add a lead capture form to my website?
+
+Can I add a lead capture form to my website?
+< All Topics
+Main Leads Can I add a lead capture form to my website?
+
+Can I add a lead capture form to my website?
+< All Topics
+Main Leads Can I add a lead capture form to my website?
+
+Can I add a lead capture form to my website?
+
+Can I add a lead capture form to my website?
+
+Main Leads Can I add a lead capture form to my website?
+
+Main Leads Can I add a lead capture form to my website?
+
+Can I add a lead capture form to my website?
+
+Can I add a lead capture form to my website?
+
+Can I add a lead capture form to my website?
+
+Yes, it is possible to add a lead capture form onto the website. You can generate an API key from Contractor Foreman and have your website developer add it to your website.
+
+The first thing you need to do is to go to the Lead Module and then click on the Gear Icon to open the Module Settings. This Gear Icon is located at the top right corner of your screen, right below the user name. Or you can click here to get there (Settings>Module Settings>Leads).
+
+Then, under the Lead General Settings make sure to enable the Lead Form, by clicking where it says “Yes”.
+
+Select the information you would like to get from your leads, from your website and click on the blue button “Save”. Then you will see right below the “Lead Form” that you can use on your Website.
+
+Yes, it is possible to add a lead capture form onto the website. You can generate an API key from Contractor Foreman and have your website developer add it to your website.
+
+The first thing you need to do is to go to the Lead Module and then click on the Gear Icon to open the Module Settings. This Gear Icon is located at the top right corner of your screen, right below the user name. Or you can click here to get there (Settings>Module Settings>Leads).
+
+Then, under the Lead General Settings make sure to enable the Lead Form, by clicking where it says “Yes”.
+
+Select the information you would like to get from your leads, from your website and click on the blue button “Save”. Then you will see right below the “Lead Form” that you can use on your Website.
+
+Was this article helpful?
+    
+Tags:
+Capture Form
+intake form
+Lead Capture
+lead form
+Website form
+
+Was this article helpful?
+
+Was this article helpful?
+
+1.7 out of 5 stars
+			5 ratings		 					
+						5 Stars
+						 							
+						
+						20%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						20%
+					 					
+						1 Stars
+						 							
+						
+						60%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Capture Form
+intake form
+Lead Capture
+lead form
+Website form
+

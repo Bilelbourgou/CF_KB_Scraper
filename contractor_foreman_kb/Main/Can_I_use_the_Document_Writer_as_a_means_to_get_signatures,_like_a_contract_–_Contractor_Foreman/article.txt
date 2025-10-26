@@ -1,0 +1,211 @@
+Title: Can I use the Document Writer as a means to get signatures, like a contract? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/can-i-use-the-document-writer-as-a-means-to-get-signatures-like-a-contract/
+Module: Main
+================================================================================
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+< All Topics
+Main Document Writer Can I use the Document Writer as a means to get signatures, like a contract?
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+< All Topics
+Main Document Writer Can I use the Document Writer as a means to get signatures, like a contract?
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+< All Topics
+Main Document Writer Can I use the Document Writer as a means to get signatures, like a contract?
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+
+Main Document Writer Can I use the Document Writer as a means to get signatures, like a contract?
+
+Main Document Writer Can I use the Document Writer as a means to get signatures, like a contract?
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+
+Can I use the Document Writer as a means to get signatures, like a contract?
+
+Overview of Functionality:
+
+The Document Writer in Contractor Foreman is designed to assist users in drafting, customizing, and storing professional documents. While it offers several formatting tools and merge field capabilities, its current functionality is not intended for collecting electronic signatures directly within the platform.
+
+Current Capabilities:
+
+1. Merge Fields:
+
+The system allows you to insert merge fields (placeholders that auto-fill with project-specific data).
+These can include names, addresses, company information, job titles, and other details pulled from project records.
+Example fields that can be inserted:
+Contractor Name
+Customer Name
+Project Title
+Project Address
+
+2. Manual Signature Lines:
+
+You can manually create a signature section within a document by using underlines or spacing to designate signature areas.
+For example:
+
+markdown
+
+CopyEdit
+
+_________________________
+
+Customer Signature
+
+_________________________
+
+Contractor Signature
+
+These lines are intended for printing and physical signing, or for offline digital signature workflows (e.g., signing a PDF in another tool).
+
+What Document Writer Cannot Do (Currently):
+
+Electronic signature capture is not supported directly within the Document Writer.
+There is no built-in tool for drawing, inserting, or authenticating digital signatures inside the module.
+Signatures cannot be requested or submitted electronically from within the platform at this time.
+
+Suggested Alternatives:
+
+If you require signature capture, consider the following options:
+
+Export as PDF:
+Use the “View/Export PDF” option in the Document Writer.
+After downloading the document, send it via third-party platforms like:
+DocuSign
+Adobe Acrobat Sign
+HelloSign
+Upload Signed Document:
+Once signed externally (physically or digitally), the document can be uploaded back into Contractor Foreman under the appropriate project folder or Files tab for recordkeeping.
+
+Summary:
+
+While you can use the Document Writer to prepare contracts or signature-ready documents using merge fields and manual signature lines, it is not currently possible to capture or insert electronic signatures directly within the tool.
+
+Overview of Functionality:
+
+Overview of Functionality:
+
+The Document Writer in Contractor Foreman is designed to assist users in drafting, customizing, and storing professional documents. While it offers several formatting tools and merge field capabilities, its current functionality is not intended for collecting electronic signatures directly within the platform.
+
+Current Capabilities:
+
+1. Merge Fields:
+
+The system allows you to insert merge fields (placeholders that auto-fill with project-specific data).
+
+These can include names, addresses, company information, job titles, and other details pulled from project records.
+
+Example fields that can be inserted:
+Contractor Name
+Customer Name
+Project Title
+Project Address
+
+2. Manual Signature Lines:
+
+You can manually create a signature section within a document by using underlines or spacing to designate signature areas.
+
+_________________________
+
+Customer Signature
+
+_________________________
+
+Contractor Signature
+
+These lines are intended for printing and physical signing, or for offline digital signature workflows (e.g., signing a PDF in another tool).
+
+What Document Writer Cannot Do (Currently):
+
+Electronic signature capture is not supported directly within the Document Writer.
+
+There is no built-in tool for drawing, inserting, or authenticating digital signatures inside the module.
+
+Signatures cannot be requested or submitted electronically from within the platform at this time.
+
+Suggested Alternatives:
+
+If you require signature capture, consider the following options:
+
+Export as PDF:
+Use the “View/Export PDF” option in the Document Writer.
+After downloading the document, send it via third-party platforms like:
+DocuSign
+Adobe Acrobat Sign
+HelloSign
+
+Use the “View/Export PDF” option in the Document Writer.
+
+After downloading the document, send it via third-party platforms like:
+DocuSign
+Adobe Acrobat Sign
+HelloSign
+
+Adobe Acrobat Sign
+
+Upload Signed Document:
+Once signed externally (physically or digitally), the document can be uploaded back into Contractor Foreman under the appropriate project folder or Files tab for recordkeeping.
+
+Once signed externally (physically or digitally), the document can be uploaded back into Contractor Foreman under the appropriate project folder or Files tab for recordkeeping.
+
+While you can use the Document Writer to prepare contracts or signature-ready documents using merge fields and manual signature lines, it is not currently possible to capture or insert electronic signatures directly within the tool.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+2.7 out of 5 stars
+			5 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						40%
+					 					
+						3 Stars
+						 							
+						
+						20%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						40%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

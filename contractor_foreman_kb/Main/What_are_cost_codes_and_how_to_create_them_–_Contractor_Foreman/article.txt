@@ -1,0 +1,168 @@
+Title: What are cost codes and how to create them? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-are-cost-codes-and-how-to-create-them/
+Module: Main
+================================================================================
+
+What are cost codes and how to create them?
+< All Topics
+Main Cost Codes What are cost codes and how to create them?
+
+What are cost codes and how to create them?
+< All Topics
+Main Cost Codes What are cost codes and how to create them?
+
+What are cost codes and how to create them?
+< All Topics
+Main Cost Codes What are cost codes and how to create them?
+
+What are cost codes and how to create them?
+
+What are cost codes and how to create them?
+
+Main Cost Codes What are cost codes and how to create them?
+
+Main Cost Codes What are cost codes and how to create them?
+
+What are cost codes and how to create them?
+
+What are cost codes and how to create them?
+
+What are cost codes and how to create them?
+
+In Contractor Foreman a Cost Code helps categorize costs in your estimates and projects. This is primarily used for tracking costs (budget vs. actual) and linking financial data to QuickBooks.
+
+Example:
+
+01010 – Site Preparation
+04000 – Masonry
+09300 – Tiling
+
+A Cost Code consists of two parts:
+
+Cost Code Number → The numeric or alphanumeric identifier (e.g., 01010)
+Cost Code Name (or Description) → The work category it represents (e.g., Site Preparation)
+Together, they form a Cost Code.
+
+How to Set Up Cost Codes from Scratch?
+
+1. Navigate to the Cost Code Settings
+Click Menu → Go to Settings → Select Cost Codes
+
+2. Choose One of Three Options to Add Cost Codes at the dropdown menu located at the top left hand side.
+
+Option 1: Add Manually
+
+Click the Action button → Select Add Parent Code (Division Code and Name) if it doesn’t already exist.
+Once the Division is created, click the Add (+) button under the Action column.
+Enter the CSI Code (Cost Code Number) and CSI Name (Cost Code Name).
+Click Save.
+
+Option 2: Import from CSI or NAHB
+
+Click the Action button → Select Import from CSI or NAHB.
+Choose your preferred database.
+Select the cost codes that apply to your projects.
+
+Option 3: Import Using a CSV File
+
+Download the import template by selecting “View Import Template“.
+Fill in the CSV file with your custom cost codes.
+Ensure the format matches the “CSV format” structure above following the NAHB or CSI format.
+Use the Import from File option to upload your cost codes.
+
+Also, feel free to watch this video that explains Cost Codes in Contractor Foreman.
+
+In Contractor Foreman a Cost Code helps categorize costs in your estimates and projects. This is primarily used for tracking costs (budget vs. actual) and linking financial data to QuickBooks.
+
+01010 – Site Preparation
+04000 – Masonry
+09300 – Tiling
+
+A Cost Code consists of two parts:
+
+Cost Code Number → The numeric or alphanumeric identifier (e.g., 01010)
+Cost Code Name (or Description) → The work category it represents (e.g., Site Preparation)
+Together, they form a Cost Code.
+
+How to Set Up Cost Codes from Scratch?
+
+1. Navigate to the Cost Code Settings
+Click Menu → Go to Settings → Select Cost Codes
+
+2. Choose One of Three Options to Add Cost Codes at the dropdown menu located at the top left hand side.
+
+Option 1: Add Manually
+
+Click the Action button → Select Add Parent Code (Division Code and Name) if it doesn’t already exist.
+Once the Division is created, click the Add (+) button under the Action column.
+Enter the CSI Code (Cost Code Number) and CSI Name (Cost Code Name).
+Click Save.
+
+Option 2: Import from CSI or NAHB
+
+Click the Action button → Select Import from CSI or NAHB.
+Choose your preferred database.
+Select the cost codes that apply to your projects.
+
+Option 3: Import Using a CSV File
+
+Download the import template by selecting “View Import Template“.
+Fill in the CSV file with your custom cost codes.
+Ensure the format matches the “CSV format” structure above following the NAHB or CSI format.
+Use the Import from File option to upload your cost codes.
+
+Also, feel free to watch this video that explains Cost Codes in Contractor Foreman.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0.5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						100%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

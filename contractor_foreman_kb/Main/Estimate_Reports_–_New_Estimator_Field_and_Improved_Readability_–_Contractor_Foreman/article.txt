@@ -1,0 +1,143 @@
+Title: Estimate Reports – New Estimator Field & Improved Readability – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/estimate-reports-new-estimator-field-improved-readability/
+Module: Main
+================================================================================
+
+Estimate Reports – New Estimator Field & Improved Readability
+< All Topics
+Main Estimates Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+< All Topics
+Main Estimates Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+< All Topics
+Main Estimates Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+
+Main Estimates Estimate Reports – New Estimator Field & Improved Readability
+
+Main Estimates Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+
+Estimate Reports – New Estimator Field & Improved Readability
+
+We’ve introduced a new feature in Estimate Reports to help you track and review estimates more effectively.
+
+What’s New?
+
+Estimator Field
+A new field has been added to Estimate Reports so you can always see which estimator prepared the report. This helps with tracking accountability and monitoring estimator performance.
+
+Indented Descriptions
+Descriptions in the Estimate Template are now indented, making it easier for approvers and reviewers to read through line items clearly.
+
+ 
+
+Why This Matters
+
+These updates ensure better communication and transparency within your project team. Approvers can quickly understand estimates, and managers can track who prepared them.
+
+How to Use It
+
+View Estimate Reports with Estimator Field
+
+From the top menu, click Estimates.
+Choose an estimate from the list and generate the report.
+Click the 3 green dots.
+Select View/Email PDF.
+Select Detailed w/Descriptions.
+
+Best Practice
+
+Always confirm that the correct Estimator name is selected when preparing estimates. This small step helps maintain accuracy in reporting and accountability across your projects.
+
+Estimate Reports – New Estimator Field & Improved Readability
+
+We’ve introduced a new feature in Estimate Reports to help you track and review estimates more effectively.
+
+Estimator Field
+A new field has been added to Estimate Reports so you can always see which estimator prepared the report. This helps with tracking accountability and monitoring estimator performance.
+
+Indented Descriptions
+Descriptions in the Estimate Template are now indented, making it easier for approvers and reviewers to read through line items clearly.
+
+Why This Matters
+
+These updates ensure better communication and transparency within your project team. Approvers can quickly understand estimates, and managers can track who prepared them.
+
+View Estimate Reports with Estimator Field
+
+From the top menu, click Estimates.
+
+Choose an estimate from the list and generate the report.
+
+Click the 3 green dots.
+
+Select View/Email PDF.
+
+Select Detailed w/Descriptions.
+
+Always confirm that the correct Estimator name is selected when preparing estimates. This small step helps maintain accuracy in reporting and accountability across your projects.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

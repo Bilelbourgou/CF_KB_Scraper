@@ -1,0 +1,110 @@
+Title: How to add employees to a Daily Log? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-to-add-employees-to-a-daily-log/
+Module: Main
+================================================================================
+
+How to add employees to a Daily Log?
+< All Topics
+Main Daily Logs How to add employees to a Daily Log?
+
+How to add employees to a Daily Log?
+< All Topics
+Main Daily Logs How to add employees to a Daily Log?
+
+How to add employees to a Daily Log?
+< All Topics
+Main Daily Logs How to add employees to a Daily Log?
+
+How to add employees to a Daily Log?
+
+How to add employees to a Daily Log?
+
+Main Daily Logs How to add employees to a Daily Log?
+
+Main Daily Logs How to add employees to a Daily Log?
+
+How to add employees to a Daily Log?
+
+How to add employees to a Daily Log?
+
+How to add employees to a Daily Log?
+
+The great thing about the Daily Logs is that you can add as many employees or Subs as you want to a Project. To add an employee or Subs to Daily Logs you can do so by going to the Daily Logs Module and open the daily log to which you would like to add your employees or subcontractors.
+
+Then go to the People section of your daily log and click on the blank space “Select/View Employees” of the Employees on Site Field.
+
+ 
+
+Then select all the employees you would like to add, add the Employee Work Notes and if you had visitors on site and their respective note.
+
+When it comes to add subcontractors you only have to click on the “Assign Subs to Jobsite” button, select the subs that were on your site and click on Save.
+
+Right after selecting your subcontractors, you will see them under the “Subs on Jobsite”. Go ahead and add the number of Sub’s employees, the number of hours they were working and the Notes of what they did.
+
+Remember that in order to populate the Employee or Subcontractors Time Cards, they (your employees or subs) need to have access to Contractor Foreman as users and use the time card module to clock in and out.
+
+The great thing about the Daily Logs is that you can add as many employees or Subs as you want to a Project. To add an employee or Subs to Daily Logs you can do so by going to the Daily Logs Module and open the daily log to which you would like to add your employees or subcontractors.
+
+Then go to the People section of your daily log and click on the blank space “Select/View Employees” of the Employees on Site Field.
+
+Then select all the employees you would like to add, add the Employee Work Notes and if you had visitors on site and their respective note.
+
+When it comes to add subcontractors you only have to click on the “Assign Subs to Jobsite” button, select the subs that were on your site and click on Save.
+
+Right after selecting your subcontractors, you will see them under the “Subs on Jobsite”. Go ahead and add the number of Sub’s employees, the number of hours they were working and the Notes of what they did.
+
+Remember that in order to populate the Employee or Subcontractors Time Cards, they (your employees or subs) need to have access to Contractor Foreman as users and use the time card module to clock in and out.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.8 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						50%
+					 					
+						3 Stars
+						 							
+						
+						50%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

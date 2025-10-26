@@ -1,0 +1,92 @@
+Title: How do I keep the Change Order amount from affecting the overall Contract Value of the Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-keep-the-change-order-amount-from-affecting-the-overall-contract-value-of-the-project/
+Module: Main
+================================================================================
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+< All Topics
+Main Change Orders How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+< All Topics
+Main Change Orders How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+< All Topics
+Main Change Orders How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+Main Change Orders How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+Main Change Orders How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+How do I keep the Change Order amount from affecting the overall Contract Value of the Project?
+
+In Contractor Foreman, you have the flexibility to handle different types of Change Orders, including those that don’t impact the overall contract value of a project. This is particularly useful when you have a “No Cost” Change Order, where the work is performed but does not result in any additional charges to the client. To ensure that the Change Order amount does not affect the overall contract value, when you are creating or editing the Change Order, there is a checkbox labelled “No Cost Change Order” in the bottom right corner of the change order. By selecting this option, the Change Order will not contribute to the overall contract value for the project.
+
+Also, the No Cost Change Order helps to start the process of creating a Subcontract Change Order. We recommend you reading this article; How do I generate a Change Order for a Subcontractor?
+
+In Contractor Foreman, you have the flexibility to handle different types of Change Orders, including those that don’t impact the overall contract value of a project. This is particularly useful when you have a “No Cost” Change Order, where the work is performed but does not result in any additional charges to the client. To ensure that the Change Order amount does not affect the overall contract value, when you are creating or editing the Change Order, there is a checkbox labelled “No Cost Change Order” in the bottom right corner of the change order. By selecting this option, the Change Order will not contribute to the overall contract value for the project.
+
+Also, the No Cost Change Order helps to start the process of creating a Subcontract Change Order. We recommend you reading this article; How do I generate a Change Order for a Subcontractor?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3.2 out of 5 stars
+			3 ratings		 					
+						5 Stars
+						 							
+						
+						33%
+					 					
+						4 Stars
+						 							
+						
+						33%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						33%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

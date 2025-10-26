@@ -1,0 +1,104 @@
+Title: How do I create a new User? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-create-a-new-user/
+Module: Main
+================================================================================
+
+How do I create a new User?
+< All Topics
+Main Settings How do I create a new User?
+
+How do I create a new User?
+< All Topics
+Main Settings How do I create a new User?
+
+How do I create a new User?
+< All Topics
+Main Settings How do I create a new User?
+
+How do I create a new User?
+
+How do I create a new User?
+
+Main Settings How do I create a new User?
+
+Main Settings How do I create a new User?
+
+How do I create a new User?
+
+How do I create a new User?
+
+How do I create a new User?
+
+To create a new User, you need to create a new Employee. Go to the Menu and then choose Directory. From here, select Add a New Employee option and create a new Employee (the dropdown menu is located at the top left side of the screen as shown below).
+
+Once this box is checked, you can assign a user name and password. Also, you can set in here the type of “Role” you want to assign to this employee. Only on the settings you can customize the roles, create them, edit them and determine to which functions they will have access to in your Contractor Foreman Account. Read this article to see how to Adding, Editing & Assigning Roles.
+
+***If the user has been already created, go the profile of the user and click on the edit button to get to this screen and check the box “Authorize”.
+
+Was this article helpful?
+    
+Tags:
+Adding a new user
+Adding an Employee
+Roles
+
+Was this article helpful?
+
+Was this article helpful?
+
+4.5 out of 5 stars
+			2 ratings		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						100%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Adding a new user
+Adding an Employee
+Roles
+
+Adding a new user
+
+Adding an Employee
+

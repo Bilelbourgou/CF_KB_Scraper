@@ -1,0 +1,91 @@
+Title: How do I track my Labor Costs against my Estimated Labor Costs? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-track-my-labor-costs-against-my-estimated-labor-costs/
+Module: Main
+================================================================================
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+< All Topics
+Main Time Cards How do I track my Labor Costs against my Estimated Labor Costs?
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+< All Topics
+Main Time Cards How do I track my Labor Costs against my Estimated Labor Costs?
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+< All Topics
+Main Time Cards How do I track my Labor Costs against my Estimated Labor Costs?
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+
+Main Time Cards How do I track my Labor Costs against my Estimated Labor Costs?
+
+Main Time Cards How do I track my Labor Costs against my Estimated Labor Costs?
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+
+How do I track my Labor Costs against my Estimated Labor Costs?
+
+To track Actual Labor Costs against Estimated Labor Costs, you can go to the Project from where you would like to see that information. Once you have opened the project, on the left panel there is a menu of sections, click on the one at the bottom, Reports and then open the drop down menu located at the top right corner and click on the “Budget vs Actual Labor Report”.
+
+Once here, you will see a list of Parent codes set up by you in the Approved Estimate, Change Order(s) &/or Work Order(s) of this Project. Once you expand the Parent Code, you will see the Child Code and here it is where you will find the detailed information; How many hours did we budget vs how many hours have our employees used in this Project?
+
+To track Actual Labor Costs against Estimated Labor Costs, you can go to the Project from where you would like to see that information. Once you have opened the project, on the left panel there is a menu of sections, click on the one at the bottom, Reports and then open the drop down menu located at the top right corner and click on the “Budget vs Actual Labor Report”.
+
+Once here, you will see a list of Parent codes set up by you in the Approved Estimate, Change Order(s) &/or Work Order(s) of this Project. Once you expand the Parent Code, you will see the Child Code and here it is where you will find the detailed information; How many hours did we budget vs how many hours have our employees used in this Project?
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

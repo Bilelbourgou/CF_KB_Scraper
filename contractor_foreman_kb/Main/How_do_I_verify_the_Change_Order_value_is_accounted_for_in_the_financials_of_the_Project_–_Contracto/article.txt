@@ -1,0 +1,106 @@
+Title: How do I verify the Change Order value is accounted for in the financials of the Project? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-verify-the-change-order-value-is-accounted-for-in-the-financials-of-the-project/
+Module: Main
+================================================================================
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+< All Topics
+Main Change Orders How do I verify the Change Order value is accounted for in the financials of the Project?
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+< All Topics
+Main Change Orders How do I verify the Change Order value is accounted for in the financials of the Project?
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+< All Topics
+Main Change Orders How do I verify the Change Order value is accounted for in the financials of the Project?
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+
+Main Change Orders How do I verify the Change Order value is accounted for in the financials of the Project?
+
+Main Change Orders How do I verify the Change Order value is accounted for in the financials of the Project?
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+
+How do I verify the Change Order value is accounted for in the financials of the Project?
+
+To ensure that the value of a Change Order is correctly reflected in the financials of a project within Contractor Foreman, first, navigate to the Project associated with the Change Order. Once inside the project, click on the Summary tab on the left panel. Here you will find a widget called Project Summary which shows the Original Contract Amount (w/Tax), Change Orders (w/Tax), and the Total Project Amount (w/Tax).
+
+Additionally, if you need to see your change orders in detail, click the Financial tab in the left panel and scroll down until you see all change orders you have made so far for the project. Simply click on the preview button to preview any change order in detail.
+
+*** No Cost Change Orders come are tagged or marked with an exclamation mark icon, when hovering your cursor over the top of it a legend that says “This CO is not included in the Contract Amount based on checkbox selected within the CO.” will be displayed.
+
+Further, you can also check your change order values with items in the Schedule of Values of your project. Click on the Schedule of Values tab in the left panel and expand change orders to see your change orders with items and their values.
+
+If you need more detailed information regarding the financial impact of the Change Order, you can generate a report through Contractor Foreman’s Report Module. The
+Report Module offers prebuilt reports, including Change Order (CO) Reports, that provide a more granular view of how the Change Orders affect the financials You can also try building a Change Order Custom report on the top right side of the screen. These reports can break down individual Change Orders, displaying how each one contributes to the revised contract total and offering insights into their status (approved, pending, or on hold).
+
+To ensure that the value of a Change Order is correctly reflected in the financials of a project within Contractor Foreman, first, navigate to the Project associated with the Change Order. Once inside the project, click on the Summary tab on the left panel. Here you will find a widget called Project Summary which shows the Original Contract Amount (w/Tax), Change Orders (w/Tax), and the Total Project Amount (w/Tax).
+
+Additionally, if you need to see your change orders in detail, click the Financial tab in the left panel and scroll down until you see all change orders you have made so far for the project. Simply click on the preview button to preview any change order in detail.
+
+*** No Cost Change Orders come are tagged or marked with an exclamation mark icon, when hovering your cursor over the top of it a legend that says “This CO is not included in the Contract Amount based on checkbox selected within the CO.” will be displayed.
+
+Further, you can also check your change order values with items in the Schedule of Values of your project. Click on the Schedule of Values tab in the left panel and expand change orders to see your change orders with items and their values.
+
+If you need more detailed information regarding the financial impact of the Change Order, you can generate a report through Contractor Foreman’s Report Module. The
+Report Module offers prebuilt reports, including Change Order (CO) Reports, that provide a more granular view of how the Change Orders affect the financials You can also try building a Change Order Custom report on the top right side of the screen. These reports can break down individual Change Orders, displaying how each one contributes to the revised contract total and offering insights into their status (approved, pending, or on hold).
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+3 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						100%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

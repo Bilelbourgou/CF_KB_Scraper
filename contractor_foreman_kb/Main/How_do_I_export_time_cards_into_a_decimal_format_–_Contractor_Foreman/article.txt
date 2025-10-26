@@ -1,0 +1,121 @@
+Title: How do I export time cards into a decimal format? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-export-time-cards-into-a-decimal-format/?seq_no=2
+Module: Main
+================================================================================
+
+How do I export time cards into a decimal format?
+< All Topics
+Main Time Cards How do I export time cards into a decimal format?
+
+How do I export time cards into a decimal format?
+< All Topics
+Main Time Cards How do I export time cards into a decimal format?
+
+How do I export time cards into a decimal format?
+< All Topics
+Main Time Cards How do I export time cards into a decimal format?
+
+How do I export time cards into a decimal format?
+
+How do I export time cards into a decimal format?
+
+Main Time Cards How do I export time cards into a decimal format?
+
+Main Time Cards How do I export time cards into a decimal format?
+
+How do I export time cards into a decimal format?
+
+How do I export time cards into a decimal format?
+
+How do I export time cards into a decimal format?
+
+Go to the Reports Module, at the bottom of the screen you will see the “Time Card Report” section, expand it and click on the “Time Activity (Most Popular)” option.
+
+After you click on the blue button “View”, you will see a pop-up window like the one below. In order to get your report in decimals, make sure you select the second option for the Hours Format.
+
+When creating reports, you have the option to export time in a decimal format as we showed you above.  When viewing the Weekly Sheet summary you also have the option to change the view to see times in a decimal format.
+
+Use the chart below to help with manual conversions.  Once converted to a decimal format, 12:34 would become 12.57.
+
+Minute	Decimal	Minute	Decimal	Minute	Decimal
+1	0.02	21	0.35	41	0.68
+2	0.03	22	0.37	42	0.7
+3	0.05	23	0.38	43	0.72
+4	0.07	24	0.4	44	0.73
+5	0.08	25	0.42	45	0.75
+6	0.1	26	0.43	46	0.77
+7	0.12	27	0.45	47	0.78
+8	0.13	28	0.47	48	0.8
+9	0.15	29	0.48	49	0.82
+10	0.17	30	0.5	50	0.83
+11	0.18	31	0.52	51	0.85
+12	0.2	32	0.53	52	0.87
+13	0.22	33	0.55	53	0.88
+14	0.23	34	0.57	54	0.9
+15	0.25	35	0.58	55	0.92
+16	0.27	36	0.6	56	0.93
+17	0.28	37	0.62	57	0.95
+18	0.3	38	0.63	58	0.97
+19	0.32	39	0.65	59	0.98
+20	0.33	40	0.67	60	1
+
+Go to the Reports Module, at the bottom of the screen you will see the “Time Card Report” section, expand it and click on the “Time Activity (Most Popular)” option.
+
+After you click on the blue button “View”, you will see a pop-up window like the one below. In order to get your report in decimals, make sure you select the second option for the Hours Format.
+
+When creating reports, you have the option to export time in a decimal format as we showed you above.  When viewing the Weekly Sheet summary you also have the option to change the view to see times in a decimal format.
+
+Use the chart below to help with manual conversions.  Once converted to a decimal format, 12:34 would become 12.57.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

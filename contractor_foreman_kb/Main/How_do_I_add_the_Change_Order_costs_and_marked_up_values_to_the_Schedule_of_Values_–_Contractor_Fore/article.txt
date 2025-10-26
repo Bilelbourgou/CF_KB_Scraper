@@ -1,0 +1,93 @@
+Title: How do I add the Change Order costs and marked up values to the Schedule of Values? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/how-do-i-add-the-change-order-costs-and-marked-up-values-to-the-schedule-of-values/
+Module: Main
+================================================================================
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+< All Topics
+Main Schedule of Values How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+< All Topics
+Main Schedule of Values How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+< All Topics
+Main Schedule of Values How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+Main Schedule of Values How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+Main Schedule of Values How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+Schedule of Values
+
+Schedule of Values
+
+Schedule of Values
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+How do I add the Change Order costs and marked up values to the Schedule of Values?
+
+Change Orders can be added two ways. They can be added manually by clicking the dropdown for Add Items to SOV or by Clicking the Gear Button in Top right Corner of screen while in safe mode and clicking green pencil in second section and turning on Add CO’ automatically when Approved Option.
+
+Change Orders can be added two ways. They can be added manually by clicking the dropdown for Add Items to SOV or by Clicking the Gear Button in Top right Corner of screen while in safe mode and clicking green pencil in second section and turning on Add CO’ automatically when Approved Option.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

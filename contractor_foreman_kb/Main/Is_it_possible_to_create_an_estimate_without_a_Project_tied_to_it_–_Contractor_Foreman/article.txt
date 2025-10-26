@@ -1,0 +1,100 @@
+Title: Is it possible to create an estimate without a Project tied to it? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/is-it-possible-to-create-an-estimate-without-a-project-tied-to-it/
+Module: Main
+================================================================================
+
+Is it possible to create an estimate without a Project tied to it?
+< All Topics
+Main Estimates Is it possible to create an estimate without a Project tied to it?
+
+Is it possible to create an estimate without a Project tied to it?
+< All Topics
+Main Estimates Is it possible to create an estimate without a Project tied to it?
+
+Is it possible to create an estimate without a Project tied to it?
+< All Topics
+Main Estimates Is it possible to create an estimate without a Project tied to it?
+
+Is it possible to create an estimate without a Project tied to it?
+
+Is it possible to create an estimate without a Project tied to it?
+
+Main Estimates Is it possible to create an estimate without a Project tied to it?
+
+Main Estimates Is it possible to create an estimate without a Project tied to it?
+
+Is it possible to create an estimate without a Project tied to it?
+
+Is it possible to create an estimate without a Project tied to it?
+
+Is it possible to create an estimate without a Project tied to it?
+
+Yes, it is possible to create an estimate without being tied to a specific project. However, the estimate must be tied to either a Customer or Lead.  
+
+The project field is not mandatory. But the customer field is mandatory as it’s represented with a “*”.
+
+Click here to view more on how to create an Estimate
+
+This provides flexibility when you need to generate an estimate without having a fully defined project, while still keeping it linked to relevant client information for easy management.
+
+Yes, it is possible to create an estimate without being tied to a specific project. However, the estimate must be tied to either a Customer or Lead.
+
+The project field is not mandatory. But the customer field is mandatory as it’s represented with a “*”.
+
+Click here to view more on how to create an Estimate
+
+This provides flexibility when you need to generate an estimate without having a fully defined project, while still keeping it linked to relevant client information for easy management.
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+

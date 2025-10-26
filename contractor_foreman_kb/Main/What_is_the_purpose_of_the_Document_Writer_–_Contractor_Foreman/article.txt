@@ -1,0 +1,118 @@
+Title: What is the purpose of the Document Writer? – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/what-is-the-purpose-of-the-document-writer/
+Module: Main
+================================================================================
+
+What is the purpose of the Document Writer?
+< All Topics
+Main Document Writer What is the purpose of the Document Writer?
+
+What is the purpose of the Document Writer?
+< All Topics
+Main Document Writer What is the purpose of the Document Writer?
+
+What is the purpose of the Document Writer?
+< All Topics
+Main Document Writer What is the purpose of the Document Writer?
+
+What is the purpose of the Document Writer?
+
+What is the purpose of the Document Writer?
+
+Main Document Writer What is the purpose of the Document Writer?
+
+Main Document Writer What is the purpose of the Document Writer?
+
+What is the purpose of the Document Writer?
+
+What is the purpose of the Document Writer?
+
+What is the purpose of the Document Writer?
+
+The Document Writer is used to create documents for the purpose of merging in existing data that is within your account.
+
+It can be used to populate fields within a contract, agreements, lien waivers, estimating proposals, warranties, notices, human resource forms, and much more. 
+
+It works similar to mail merge; you create the document, insert a merge field handle, and select the record that should be used to populate the merge fields.  The training video provides a step-by-step guide of how a document can be created and populated.
+
+There is a wide use of purposes where the Document Writer will serve as the perfect solution.
+
+The Document Writer is used to create documents for the purpose of merging in existing data that is within your account.
+
+It can be used to populate fields within a contract, agreements, lien waivers, estimating proposals, warranties, notices, human resource forms, and much more.
+
+It works similar to mail merge; you create the document, insert a merge field handle, and select the record that should be used to populate the merge fields.  The training video provides a step-by-step guide of how a document can be created and populated.
+
+There is a wide use of purposes where the Document Writer will serve as the perfect solution.
+
+Was this article helpful?
+    
+Tags:
+Contract
+Contract for Estimates
+Document Writer
+Documents
+Subcontract Documents
+
+Was this article helpful?
+
+Was this article helpful?
+
+5 out of 5 stars
+			1 rating		 					
+						5 Stars
+						 							
+						
+						100%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
+Tags:
+Contract
+Contract for Estimates
+Document Writer
+Documents
+Subcontract Documents
+
+Contract for Estimates
+
+Subcontract Documents
+

@@ -1,0 +1,233 @@
+Title: Basics of Correspondence – Contractor Foreman
+URL: https://kb.contractorforeman.com/knowledge-base/basics-of-correspondence/
+Module: Main
+================================================================================
+
+Basics of Correspondence
+< All Topics
+Main RFI & Notices Basics of Correspondence
+
+Basics of Correspondence
+< All Topics
+Main RFI & Notices Basics of Correspondence
+
+Basics of Correspondence
+< All Topics
+Main RFI & Notices Basics of Correspondence
+
+Basics of Correspondence
+
+Basics of Correspondence
+
+Main RFI & Notices Basics of Correspondence
+
+Main RFI & Notices Basics of Correspondence
+
+Basics of Correspondence
+
+Basics of Correspondence
+
+Basics of Correspondence
+
+Purpose:
+
+To Create a Correspondence.
+
+Background:
+
+In Contractor Foreman, Correspondence is broken down into three categories.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click the blue Submit button.
+
+To edit the record, click the green pencil icon in the upper right corner.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a Correspondence need to be Deleted, you can do so by clicking on the Action button at the bottom of the page on the right.
+
+Steps to Create a New Correspondence:
+Navigate to Main Menu.
+Click on Correspondence
+Click on blue button Create a New Schedule Notice Create a New Compliance Notice Create a New RFI (Request for Information) on the left.
+Enterthe followinginformation:
+Create a New Schedule Notice:
+Project: (Mandatory) Select from System List.
+To: (Mandatory) Select from System List.
+From: Select from Drop-down.
+Date/Time:
+Items #: Save to View.
+Notice Type: (Mandatory) Select from Drop-down.
+# Of Days Delayed:
+Notes:
+Create a New Compliance Notice:
+Compliance Type: (Mandatory) Select from Drop-down.
+Project: (Mandatory) Select from System List.
+Date/Time: (Mandatory)
+To: (Mandatory) Select from System List.
+From: Select from Drop-down.
+Item #: Save to View.
+Description of Issue:
+Resolution Date:
+Resolution or Response:
+Status:
+Add an Attachment: Upload all Photos & Files in link to this Project. (On the phone or Tab this would be a Camera button so just click away & it will upload here automatically)
+Create a New RFI (Request for Information):
+Project: (Mandatory) Select from System List.
+Date/Time: (Mandatory)
+To: (Mandatory) Select from System List.
+From: Select from Drop-down.
+Item #: Save to View.
+Information Requested: (Mandatory)
+Referenced Area in Question:
+Change Order: Select from Drop-down.
+Plan Sheet Number:
+Response Needed By:
+Response Received:
+Response:
+Status:
+Add an Attachment: Upload all Photos & Files in link to this Project. (On the phone or Tab this would be a Camera button so just click away & it will upload here automatically)
+
+To Create a Correspondence.
+
+In Contractor Foreman, Correspondence is broken down into three categories.
+
+Points to Remember:
+
+Required fields are marked with an Asterisk (*.)
+
+To save your work, click the blue Submit button.
+
+To edit the record, click the green pencil icon in the upper right corner.
+
+Deleting Items can only be done by a person with Admin Rights or if you are given access to do so.
+
+If a Correspondence need to be Deleted, you can do so by clicking on the Action button at the bottom of the page on the right.
+
+Steps to Create a New Correspondence:
+
+Navigate to Main Menu.
+
+Click on Correspondence
+
+Click on blue button Create a New Schedule Notice Create a New Compliance Notice Create a New RFI (Request for Information) on the left.
+
+Enterthe followinginformation:
+
+Create a New Schedule Notice:
+
+Project: (Mandatory) Select from System List.
+
+To: (Mandatory) Select from System List.
+
+From: Select from Drop-down.
+
+Items #: Save to View.
+
+Notice Type: (Mandatory) Select from Drop-down.
+
+# Of Days Delayed:
+
+Create a New Compliance Notice:
+
+Compliance Type: (Mandatory) Select from Drop-down.
+
+Project: (Mandatory) Select from System List.
+
+Date/Time: (Mandatory)
+
+To: (Mandatory) Select from System List.
+
+From: Select from Drop-down.
+
+Item #: Save to View.
+
+Description of Issue:
+
+Resolution Date:
+
+Resolution or Response:
+
+Add an Attachment: Upload all Photos & Files in link to this Project. (On the phone or Tab this would be a Camera button so just click away & it will upload here automatically)
+
+Create a New RFI (Request for Information):
+
+Project: (Mandatory) Select from System List.
+
+Date/Time: (Mandatory)
+
+To: (Mandatory) Select from System List.
+
+From: Select from Drop-down.
+
+Item #: Save to View.
+
+Information Requested: (Mandatory)
+
+Referenced Area in Question:
+
+Change Order: Select from Drop-down.
+
+Plan Sheet Number:
+
+Response Needed By:
+
+Response Received:
+
+Add an Attachment: Upload all Photos & Files in link to this Project. (On the phone or Tab this would be a Camera button so just click away & it will upload here automatically)
+
+Was this article helpful?
+
+Was this article helpful?
+
+Was this article helpful?
+
+0 out of 5 stars		 					
+						5 Stars
+						 							
+						
+						0%
+					 					
+						4 Stars
+						 							
+						
+						0%
+					 					
+						3 Stars
+						 							
+						
+						0%
+					 					
+						2 Stars
+						 							
+						
+						0%
+					 					
+						1 Stars
+						 							
+						
+						0%
+
+5.0
+				
+					
+				
+				Submit
+
+5.0
+				
+					
+				
+				Submit
+
+How can we improve this article?
+
+How can we improve this article?
+
+Please submit the reason for your vote so that we can improve the article.
+
+Please submit the reason for your vote so that we can improve the article.
+
